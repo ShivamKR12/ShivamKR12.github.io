@@ -1751,3 +1751,24 @@ body[data-view="games"] .nav-btn[aria-current="page"] { border-color: #d93838; }
     transition: none !important;
   }
 }
+
+/* Show More pagination */
+.load-more-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+.load-more-wrap[hidden] {
+  display: none;
+}
+.load-more-btn {
+  min-width: 220px;
+  justify-content: center;
+  padding: 9px 18px;
+  background-color: var(--surface);
+}
+.load-more-btn:hover {
+  background-color: var(--surface-hover);
+}

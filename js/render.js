@@ -2,6 +2,8 @@
 (function () {
   "use strict";
 
+  const PAGE_SIZE = 10;
+
   const LANG_COLORS = {
     Python: "#3572A5", C: "#555555", "C++": "#f34b7d", GDScript: "#355570",
     JavaScript: "#f1e05a", TypeScript: "#3178c6", Kotlin: "#A97BFF",
@@ -12,6 +14,23 @@
     return String(str || "")
       .replace(/&/g, "&amp;").replace(/</g, "&lt;")
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function setupPager(wrapId, btnId, onShowMore) {
+    const wrap = document.getElementById(wrapId);
+    const btn = document.getElementById(btnId);
+    if (btn) btn.addEventListener("click", onShowMore);
+    return function update(shownCount, totalCount) {
+      if (!wrap || !btn) return;
+      const remaining = totalCount - shownCount;
+      if (remaining <= 0) {
+        wrap.hidden = true;
+        return;
+      }
+      const nextCount = Math.min(PAGE_SIZE, remaining);
+      btn.textContent = `Show ${nextCount} more (${remaining} remaining)`;
+      wrap.hidden = false;
+    };
   }
 
   /* ==================== CODE PAGE ==================== */
@@ -25,6 +44,11 @@
     const statsGrid = document.getElementById("ghStatsGrid");
     let activeCat = "top";
     let query = "";
+    let visibleCount = PAGE_SIZE;
+    const updatePager = setupPager("repoLoadMoreWrap", "repoLoadMoreBtn", () => {
+      visibleCount += PAGE_SIZE;
+      render();
+    });
 
     if (statsGrid) {
       statsGrid.addEventListener("error", (e) => {
@@ -52,13 +76,19 @@
         );
       }
 
-      if (countEl) countEl.textContent = `${list.length} of ${data.repos.length} repositories shown`;
-      if (!list.length) {
+      const shown = list.slice(0, visibleCount);
+      if (countEl) {
+        countEl.textContent = list.length === data.repos.length
+          ? `Showing ${shown.length} of ${list.length} repositories`
+          : `Showing ${shown.length} of ${list.length} matching repositories (${data.repos.length} total)`;
+      }
+      updatePager(shown.length, list.length);
+      if (!shown.length) {
         grid.innerHTML = `<div class="empty-state">No repositories match "${esc(query)}".</div>`;
         return;
       }
 
-      grid.innerHTML = list.map((r) => {
+      grid.innerHTML = shown.map((r) => {
         const dot = LANG_COLORS[r.lang] || LANG_COLORS.Other;
         const topics = (r.topics || []).slice(0, 4).map((t) => `<span class="tag mono">${esc(t)}</span>`).join("");
         const pages = r.pages_url
@@ -89,6 +119,7 @@
     document.querySelectorAll("#repoFilterPills .filter-pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         activeCat = btn.getAttribute("data-repo-cat");
+        visibleCount = PAGE_SIZE;
         document.querySelectorAll("#repoFilterPills .filter-pill").forEach((b) => {
           const on = b === btn;
           b.classList.toggle("active", on);
@@ -98,7 +129,7 @@
       });
     });
 
-    if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; render(); });
+    if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; visibleCount = PAGE_SIZE; render(); });
     render();
   }
 
@@ -112,6 +143,11 @@
     const allPill = document.querySelector('#gameFilterPills [data-game-filter="all"]');
     if (allPill) allPill.textContent = `All (${data.games.length})`;
     let filter = "all";
+    let visibleCount = PAGE_SIZE;
+    const updatePager = setupPager("gameLoadMoreWrap", "gameLoadMoreBtn", () => {
+      visibleCount += PAGE_SIZE;
+      render();
+    });
 
     grid.addEventListener("error", (e) => {
       if (e.target.classList.contains("game-thumb-img")) {
@@ -128,13 +164,19 @@
         return true;
       });
 
-      if (countEl) countEl.textContent = `Showing ${list.length} ${list.length === 1 ? "game" : "games"}`;
-      if (!list.length) {
+      const shown = list.slice(0, visibleCount);
+      if (countEl) {
+        countEl.textContent = shown.length < list.length
+          ? `Showing ${shown.length} of ${list.length} games`
+          : `Showing ${list.length} ${list.length === 1 ? "game" : "games"}`;
+      }
+      updatePager(shown.length, list.length);
+      if (!shown.length) {
         grid.innerHTML = '<div class="empty-state">No games match this filter.</div>';
         return;
       }
 
-      grid.innerHTML = list.map((g) => {
+      grid.innerHTML = shown.map((g) => {
         const thumb = g.cover_url
           ? `<div class="game-thumb-wrap"><img class="game-thumb-img" src="${esc(g.cover_url)}" alt="${esc(g.title)} cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
           : "";
@@ -169,6 +211,7 @@
     document.querySelectorAll("#gameFilterPills .filter-pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         filter = btn.getAttribute("data-game-filter");
+        visibleCount = PAGE_SIZE;
         document.querySelectorAll("#gameFilterPills .filter-pill").forEach((b) => {
           const on = b === btn;
           b.classList.toggle("active", on);
@@ -297,7 +340,7 @@
         render();
       });
     });
-    if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; render(); });
+    if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; visibleCount = PAGE_SIZE; render(); });
     if (archivedEl) archivedEl.addEventListener("change", (e) => { showArchived = e.target.checked; render(); });
     render();
   }
