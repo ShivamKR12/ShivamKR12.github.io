@@ -1,6 +1,8 @@
-# Local data exports and the scripts that generate them
-data/
-tools/
+# Local raw text exports and generated preview artifacts
+data/*.txt
+data/achievements.json
+data/achievements-data.js
+data/hall-of-fame-preview.html
 
 # Operating system files
 .DS_Store

@@ -1,0 +1,77 @@
+{
+  "_comment": "Manual snapshot of the client-rendered Google Developer Program profile (g.dev/ShivamKR12). The profile page is JS-rendered, so tools/achievements_manager.py cannot scrape it with a plain HTTP request. Update this file by hand (or regenerate with a headless browser) when badges change.",
+  "source_url": "https://g.dev/ShivamKR12",
+  "captured": "2026-12-17",
+  "name": "Shivam Kumar",
+  "headline": "Student at Chandigarh University",
+  "location": "Sahibzada Ajit Singh Nagar, Punjab, India",
+  "plan": "Google Developer Program Premium",
+  "links": {
+    "github": "https://github.com/ShivamKR12",
+    "linkedin": "https://www.linkedin.com/in/shivam-kumar-45783a430/"
+  },
+  "interests": [
+    "AI & Machine Learning",
+    "Cloud",
+    "Gemini",
+    "Gemini for Google Cloud",
+    "Google Cloud"
+  ],
+  "badges": [
+    {
+      "name": "GDG Events",
+      "issued": "2026-11-15",
+      "category": "Events"
+    },
+    {
+      "name": "GDG on Campus Chandigarh University - Chandigarh, India Member",
+      "issued": "2026-10-22",
+      "category": "Community"
+    },
+    {
+      "name": "Google Developer Group on Campus member",
+      "issued": "2026-10-22",
+      "category": "Community"
+    },
+    {
+      "name": "Google Developer Group discovery",
+      "issued": "2026-10-22",
+      "category": "Community"
+    },
+    {
+      "name": "Google Cloud & NVIDIA community member",
+      "issued": "2026-10-22",
+      "category": "Community"
+    },
+    {
+      "name": "Google Maps Platform Innovators",
+      "issued": "2026-10-22",
+      "category": "Community"
+    },
+    {
+      "name": "Code Wiki",
+      "issued": "2026-10-22",
+      "category": "Learning"
+    },
+    {
+      "name": "Google Skills",
+      "issued": "2026-10-21",
+      "category": "Learning"
+    },
+    {
+      "name": "Arcade - GEAR",
+      "issued": "2026-10-07",
+      "category": "Program"
+    },
+    {
+      "name": "Gemini Agent Ready",
+      "issued": "2026-10-07",
+      "category": "Learning"
+    },
+    {
+      "name": "Google Developer Program premium tier",
+      "issued": "2026-06-05",
+      "category": "Program"
+    }
+  ]
+}

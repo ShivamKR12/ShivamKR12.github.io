@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community &amp; Hall of Fame — Shivam Kumar (ShivamKR12)</title>
+  <meta name="description" content="Google Developer Program, GDG on Campus Chandigarh University, Google Cloud Credly badges, and AI Boost Bites Hall of Fame." />
+  <link rel="canonical" href="https://shivamkr12.github.io/community.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2309090b'/%3E%3Crect x='3' y='3' width='58' height='58' rx='8' fill='none' stroke='%2358a6ff' stroke-width='4'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700' fill='%23fafafa'%3ESK%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-view="community">
+  <main id="main-content" class="container" tabindex="-1">
+    <div class="google-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+    <div class="gh-header-top">
+      <div>
+        <div class="eyebrow mono">g.dev/ShivamKR12 · Google Developer Ecosystem</div>
+        <h1 class="page-title">Google &amp; Developer Community</h1>
+      </div>
+      <a class="btn-solid" href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer">
+        <svg class="platform-icon" aria-hidden="true"><use href="#ico-google"/></svg><span>Google Developer Profile</span>
+      </a>
+    </div>
+
+    <p class="lead">
+      I take part in campus developer communities at Chandigarh University, exploring Google Cloud, AI tooling, and Google Developer Group chapters alongside other students.
+    </p>
+
+    <div class="community-highlights">
+      <div class="community-block">
+        <h3>GDG on Campus — Chandigarh University</h3>
+        <p>I collaborate with fellow student engineers and global GDG communities on hands-on coding sessions, cloud study jams, and open-source workflows.</p>
+        <a href="https://gdg.community.dev/u/m4uyje/#/about" target="_blank" rel="noopener noreferrer">View My GDG Profile</a>
+      </div>
+      <div class="community-block">
+        <h3>Google Student Ambassador · GID 16106</h3>
+        <p>I represent Google developer programs on campus and help peers explore Google Cloud Skills Boost (<strong data-stat="skills-points">3,547</strong> pts · Gold League) and AI tools.</p>
+        <span class="mono" style="font-size:13px; color:var(--muted);">My Ambassador ID: <strong>16106</strong></span>
+      </div>
+    </div>
+
+    <h2 class="section-heading">Top Skills Across Verified Badges</h2>
+    <div class="skills-strip" id="topSkillsStrip"></div>
+
+    <div class="filter-toolbar">
+      <div class="filter-pills" id="communityFilterPills" role="group" aria-label="Filter achievements">
+        <button type="button" class="filter-pill active" aria-pressed="true" data-comm-filter="all">All</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-comm-filter="cloud">Google Cloud (16)</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-comm-filter="ai-boost-bites">AI Boost Bites</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-comm-filter="gdev">Developer Program</button>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:12px;">
+        <input type="search" id="commSearchInput" class="search-input" placeholder="Search badges or skills..." aria-label="Search achievements" />
+        <label style="font-size:13px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; cursor:pointer;">
+          <input type="checkbox" id="commArchivedToggle" /> Show archived
+        </label>
+      </div>
+    </div>
+
+    <p class="section-sub" id="commCountLabel" aria-live="polite" style="margin-bottom:16px;"></p>
+    <div class="credentials-grid" id="credentialsGrid"></div>
+  </main>
+
+  <script src="data/achievements.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/render.js"></script>
+</body>
+</html>

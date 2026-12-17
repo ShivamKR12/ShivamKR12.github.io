@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-theme-mode="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Hall of Fame - Shivam Kumar (ShivamKR12) | Achievements Preview</title>
+  <style>
+    /* Flat solid colors only: no gradients, no glows. */
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f6f8fa;
+      --surface: #ffffff;
+      --surface-2: #f3f4f6;
+      --border: #d0d7de;
+      --border-strong: #afb8c1;
+      --text: #1f2328;
+      --muted: #59636e;
+      --accent: #0b57d0;
+      --accent-fg: #ffffff;
+      --accent-soft: #e8f0fe;
+      --link: #0b57d0;
+      --tile: #f6f8fa;
+      --ok: #137333;
+      --ok-bg: #e6f4ea;
+      --ok-border: #a8dab5;
+      --warn: #8a4b00;
+      --warn-bg: #fef3e2;
+      --warn-border: #f5c26b;
+      --focus: #0b57d0;
+      color-scheme: light;
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0d1117;
+      --bg-soft: #161b22;
+      --surface: #161b22;
+      --surface-2: #1f2630;
+      --border: #30363d;
+      --border-strong: #484f58;
+      --text: #e6edf3;
+      --muted: #9da7b3;
+      --accent: #79b8ff;
+      --accent-fg: #0d1117;
+      --accent-soft: #1b2a3f;
+      --link: #79b8ff;
+      --tile: #0d1117;
+      --ok: #56d364;
+      --ok-bg: #12301f;
+      --ok-border: #2ea043;
+      --warn: #e3b341;
+      --warn-bg: #3a2a0b;
+      --warn-border: #9e6a03;
+      --focus: #79b8ff;
+      color-scheme: dark;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    a { color: var(--link); text-underline-offset: 2px; }
+    a:hover { text-decoration-thickness: 2px; }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: -60px;
+      z-index: 20;
+      padding: 8px 12px;
+      background: var(--accent);
+      color: var(--accent-fg);
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus { top: 12px; }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    .eyebrow {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .theme-btn {
+      flex: 0 0 auto;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 38px;
+    }
+    .theme-btn:hover { background: var(--surface-2); }
+
+    main { padding-top: 28px; padding-bottom: 40px; }
+
+    .hero h1 {
+      margin: 6px 0 10px;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin: 0;
+      max-width: 72ch;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .stat {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      padding: 14px 16px;
+    }
+    .stat-value {
+      display: block;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+    }
+    .stat-label {
+      display: block;
+      margin-top: 4px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .stat-sub {
+      display: block;
+      margin-top: 2px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .skills-strip {
+      margin-top: 18px;
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+    }
+    .strip-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px 14px;
+      margin-bottom: 10px;
+    }
+    .strip-head h2 {
+      margin: 0;
+      font-size: 15px;
+      letter-spacing: -0.005em;
+    }
+    .muted { color: var(--muted); }
+    .strip-head .muted { font-size: 12.5px; }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 9px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--bg-soft);
+      font-size: 12.5px;
+      line-height: 1.35;
+    }
+    .chip-count {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 38px;
+      padding: 7px 13px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-pill:hover { background: var(--surface-2); }
+    .filter-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+    }
+    .pill-count {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--text);
+    }
+    .filter-pill.active .pill-count {
+      background: var(--accent-fg);
+      color: var(--accent);
+    }
+
+    .toolbar-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      flex: 1 1 320px;
+      justify-content: flex-end;
+    }
+    .search-label { flex: 1 1 240px; max-width: 320px; }
+    .search-input {
+      width: 100%;
+      min-height: 38px;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 13.5px;
+    }
+    .search-input::placeholder { color: var(--muted); opacity: 1; }
+    .search-input:focus-visible { border-color: var(--accent); }
+
+    .archived-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 38px;
+      font-size: 13px;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .archived-toggle input {
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .result-count {
+      margin: 14px 0 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      min-width: 0;
+    }
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-width: 0;
+    }
+    .media {
+      flex: 0 0 72px;
+      width: 72px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--tile);
+      overflow: hidden;
+    }
+    .media img {
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+    .monogram {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .card-info { min-width: 0; }
+    .issuer {
+      margin: 0;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .title {
+      margin: 3px 0 5px;
+      font-size: 15.5px;
+      line-height: 1.35;
+      letter-spacing: -0.005em;
+      overflow-wrap: anywhere;
+    }
+    .date {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 7px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+    .pill-verified {
+      color: var(--ok);
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+    }
+    .pill-archived {
+      color: var(--warn);
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+    .pill-group {
+      color: var(--muted);
+      background: var(--bg-soft);
+      border-color: var(--border);
+    }
+
+    .mini-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .mini-chip {
+      padding: 2px 7px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg-soft);
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--text);
+    }
+    .mini-chip-more {
+      color: var(--muted);
+      border-style: dashed;
+    }
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+    .card-links a { font-weight: 600; }
+    .card-links a.secondary { color: var(--muted); font-weight: 500; }
+
+    .empty {
+      margin: 0;
+      padding: 28px 16px;
+      border: 1px dashed var(--border-strong);
+      border-radius: 12px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 0 32px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .footer p { margin: 0 0 6px; }
+    .footer p:last-child { margin-bottom: 0; }
+    .footer code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    @media (max-width: 640px) {
+      main { padding-top: 20px; }
+      .toolbar-right { justify-content: flex-start; }
+      .search-label { max-width: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+  <script>
+    (function () {
+      var mode = "auto";
+      try { mode = localStorage.getItem("hof-theme") || "auto"; } catch (e) { /* storage unavailable */ }
+      var prefersDark = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      var dark = mode === "dark" || (mode === "auto" && prefersDark);
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme-mode", mode);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#hall">Skip to achievements</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <p class="eyebrow">Generated preview &middot; Hall of Fame</p>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Color theme: Auto. Activate to switch.">Theme: Auto</button>
+    </div>
+  </header>
+
+  <main id="hall" class="wrap">
+    <section class="hero" aria-labelledby="pageTitle">
+      <p class="eyebrow">Google Skills &middot; Credly &middot; Google Developer Program</p>
+      <h1 id="pageTitle">Hall of Fame</h1>
+      <p class="lead">
+        Real badges and verified credentials pulled from public profiles, with direct links to each issuer's record.
+        Built as a preview for the Community page: no hand-written claims, just the actual credentials and sources.
+      </p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="skills-strip" id="skillsStrip" aria-labelledby="skillsHeading" hidden>
+      <div class="strip-head">
+        <h2 id="skillsHeading">Skills across verified badges</h2>
+        <span class="muted" id="skillsNote"></span>
+      </div>
+      <ul class="chip-list" id="skillChips"></ul>
+    </section>
+
+    <noscript>
+      <p class="empty">This preview needs JavaScript to render the badge gallery from the embedded dataset.</p>
+    </noscript>
+
+    <section aria-label="Badge filters and results">
+      <div class="toolbar">
+        <div class="filter-pills" id="groupPills" role="group" aria-label="Filter by credential group"></div>
+        <div class="toolbar-right">
+          <label class="search-label" for="searchInput">
+            <span class="sr-only">Search badges, issuers or skills</span>
+            <input id="searchInput" class="search-input" type="search" placeholder="Search badges, issuers, skills&hellip;" autocomplete="off" spellcheck="false">
+          </label>
+          <label class="archived-toggle" for="archivedToggle">
+            <input type="checkbox" id="archivedToggle">
+            <span>Show archived (<span id="archivedCount">0</span>)</span>
+          </label>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" role="status" aria-live="polite"></p>
+      <div class="grid" id="grid" aria-label="Achievements"></div>
+      <p class="empty" id="empty" hidden>No badges match the current filters and search.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Preview generated by <code>tools/achievements_manager.py</code> &middot; <span id="generatedAt"></span></p>
+      <p>
+        Sources:
+        <a href="https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f" target="_blank" rel="noopener noreferrer">Google Skills profile</a> &middot;
+        <a href="https://www.credly.com/users/shivam-kumar.717423cd/badges/credly" target="_blank" rel="noopener noreferrer">Credly badge wallet</a> &middot;
+        <a href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer">Google Developer Program profile</a>.
+        Google Skills and Credly are fetched on sync; g.dev badges come from a manual snapshot.
+      </p>
+    </div>
+  </footer>
+
+  <script type="application/json" id="hof-data">__HOF_DATA_JSON__</script>
+  <script>
+    (function () {
+      "use strict";
+
+      var DATA;
+      try {
+        DATA = JSON.parse(document.getElementById("hof-data").textContent);
+      } catch (e) {
+        document.getElementById("grid").textContent = "Could not read the embedded achievements dataset.";
+        return;
+      }
+
+      var HOF = DATA.hall_of_fame || { totals: {}, items: [], skill_highlights: [] };
+      var ITEMS = Array.isArray(HOF.items) ? HOF.items : [];
+      var TOTALS = HOF.totals || {};
+      var SKILLS = DATA.google_skills || { profile: {}, totals: {} };
+      var SKILLS_TOTALS = SKILLS.totals || {};
+      var SKILLS_PROFILE = SKILLS.profile || {};
+      var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+      var state = { group: "all", query: "", showArchived: false };
+
+      function el(tag, className, text) {
+        var node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined && text !== null) node.textContent = String(text);
+        return node;
+      }
+
+      function formatDate(iso) {
+        var parts = String(iso || "").split("-");
+        var year = parseInt(parts[0], 10);
+        var month = parseInt(parts[1], 10);
+        var day = parseInt(parts[2], 10);
+        if (!year || !month || !day || month < 1 || month > 12) return String(iso || "");
+        return MONTHS[month - 1] + " " + day + ", " + year;
+      }
+
+      function safeUrl(value) {
+        if (typeof value !== "string" || !/^https?:\/\//i.test(value)) return null;
+        return value;
+      }
+
+      function initials(title) {
+        var stop = /^(with|and|the|of|for|in|to|a|an|on|using|your)$/i;
+        var words = String(title || "").replace(/[^A-Za-z0-9 ]+/g, " ").split(/\s+/).filter(function (w) {
+          return w && !stop.test(w);
+        });
+        var letters = words.slice(0, 2).map(function (w) { return w.charAt(0); }).join("");
+        return (letters || "?").toUpperCase();
+      }
+
+      /* ---------- Theme toggle: Auto -> Light -> Dark ---------- */
+      (function initTheme() {
+        var KEY = "hof-theme";
+        var MODES = ["auto", "light", "dark"];
+        var button = document.getElementById("themeToggle");
+        var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+        var mode = document.documentElement.getAttribute("data-theme-mode") || "auto";
+        if (MODES.indexOf(mode) === -1) mode = "auto";
+
+        function apply(persist) {
+          var dark = mode === "dark" || (mode === "auto" && !!(media && media.matches));
+          document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme-mode", mode);
+          var label = mode.charAt(0).toUpperCase() + mode.slice(1);
+          button.textContent = "Theme: " + label;
+          button.setAttribute("aria-label", "Color theme: " + label + ". Activate to switch.");
+          if (persist) {
+            try { localStorage.setItem(KEY, mode); } catch (e) { /* storage unavailable */ }
+          }
+        }
+
+        button.addEventListener("click", function () {
+          mode = MODES[(MODES.indexOf(mode) + 1) % MODES.length];
+          apply(true);
+        });
+        if (media) {
+          var onChange = function () { if (mode === "auto") apply(false); };
+          if (media.addEventListener) media.addEventListener("change", onChange);
+          else if (media.addListener) media.addListener(onChange);
+        }
+        apply(false);
+      })();
+
+      /* ---------- Header stats ---------- */
+      function renderStats() {
+        var wrap = document.getElementById("stats");
+        var archived = TOTALS.archived || 0;
+        var cards = [
+          {
+            value: TOTALS.distinct_achievements || ITEMS.length,
+            label: "distinct achievements",
+            sub: (TOTALS.active || 0) + " active" + (archived ? " \u00b7 " + archived + " archived" : "")
+          },
+          {
+            value: SKILLS_TOTALS.earned || 0,
+            label: "Google Skills badges",
+            sub: (SKILLS_PROFILE.points ? SKILLS_PROFILE.points.toLocaleString("en-US") + " pts" : "Points n/a") +
+              (SKILLS_PROFILE.league ? " \u00b7 " + SKILLS_PROFILE.league : "")
+          },
+          {
+            value: TOTALS.google_cloud_verified_on_credly || 0,
+            label: "Verified on Credly",
+            sub: "Google Cloud skill badges"
+          },
+          {
+            value: TOTALS.developer_program_badges || 0,
+            label: "Developer Program badges",
+            sub: "g.dev profile snapshot"
+          }
+        ];
+        cards.forEach(function (card) {
+          var item = el("div", "stat");
+          item.appendChild(el("span", "stat-value", card.value));
+          item.appendChild(el("span", "stat-label", card.label));
+          item.appendChild(el("span", "stat-sub", card.sub));
+          wrap.appendChild(item);
+        });
+      }
+
+      /* ---------- Skills strip (from Credly badge metadata) ---------- */
+      function renderSkills() {
+        var highlights = Array.isArray(HOF.skill_highlights) ? HOF.skill_highlights : [];
+        if (!highlights.length) return;
+        document.getElementById("skillsStrip").hidden = false;
+        var shown = highlights.slice(0, 12);
+        document.getElementById("skillsNote").textContent =
+          "Top " + shown.length + " of " + highlights.length + " skills listed across Credly badges";
+        var list = document.getElementById("skillChips");
+        shown.forEach(function (skill) {
+          var li = el("li", "chip");
+          li.appendChild(el("span", null, skill.name));
+          li.appendChild(el("span", "chip-count", "\u00d7" + skill.count));
+          list.appendChild(li);
+        });
+      }
+
+      /* ---------- Filters ---------- */
+      var GROUPS = [
+        { key: "all", label: "All" },
+        { key: "cloud", label: "Google Cloud" },
+        { key: "ai-boost-bites", label: "AI Boost Bites" },
+        { key: "gdev", label: "Developer Program" }
+      ];
+      var pillRefs = [];
+
+      function buildPills() {
+        var wrap = document.getElementById("groupPills");
+        GROUPS.forEach(function (group, index) {
+          var btn = el("button", "filter-pill");
+          btn.type = "button";
+          btn.appendChild(el("span", null, group.label));
+          var count = el("span", "pill-count", "0");
+          btn.appendChild(count);
+          btn.addEventListener("click", function () {
+            state.group = group.key;
+            render();
+          });
+          wrap.appendChild(btn);
+          pillRefs.push({ key: group.key, btn: btn, count: count, index: index });
+        });
+      }
+
+      /* ---------- Cards ---------- */
+      function buildMedia(item) {
+        var media = el("div", "media");
+        function fallback() {
+          media.textContent = "";
+          var mono = el("span", "monogram", initials(item.title));
+          mono.setAttribute("aria-hidden", "true");
+          media.appendChild(mono);
+        }
+        var src = safeUrl(item.image);
+        if (src) {
+          var img = document.createElement("img");
+          img.src = src;
+          img.alt = "";
+          img.width = 60;
+          img.height = 60;
+          img.loading = "lazy";
+          img.decoding = "async";
+          img.referrerPolicy = "no-referrer";
+          img.addEventListener("error", fallback, { once: true });
+          media.appendChild(img);
+        } else {
+          fallback();
+        }
+        return media;
+      }
+
+      function buildLink(url, label, title, className) {
+        var href = safeUrl(url);
+        if (!href || !label) return null;
+        var a = el("a", className, label);
+        a.href = href;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.setAttribute("aria-label", label + ": " + title + " (opens in a new tab)");
+        return a;
+      }
+
+      function buildCard(item) {
+        var card = el("article", "card");
+
+        var head = el("div", "card-head");
+        head.appendChild(buildMedia(item));
+
+        var info = el("div", "card-info");
+        info.appendChild(el("p", "issuer", item.issuer || item.group_label || ""));
+        info.appendChild(el("h3", "title", item.title || "Untitled badge"));
+
+        var dateP = el("p", "date");
+        dateP.appendChild(document.createTextNode("Earned "));
+        var time = document.createElement("time");
+        time.dateTime = item.issued || "";
+        time.textContent = formatDate(item.issued);
+        dateP.appendChild(time);
+        info.appendChild(dateP);
+
+        var pills = el("div", "pills");
+        if (item.verified) pills.appendChild(el("span", "pill pill-verified", "Credly verified"));
+        if (item.archived) pills.appendChild(el("span", "pill pill-archived", "Archived"));
+        if (item.group === "gdev" && item.category) pills.appendChild(el("span", "pill pill-group", item.category));
+        if (pills.childNodes.length) info.appendChild(pills);
+
+        head.appendChild(info);
+        card.appendChild(head);
+
+        if (Array.isArray(item.skills) && item.skills.length) {
+          var chips = el("ul", "mini-chips");
+          chips.setAttribute("aria-label", "Skills");
+          var max = 4;
+          item.skills.slice(0, max).forEach(function (skill) {
+            chips.appendChild(el("li", "mini-chip", skill));
+          });
+          if (item.skills.length > max) {
+            var more = el("li", "mini-chip mini-chip-more", "+" + (item.skills.length - max) + " more");
+            more.title = item.skills.slice(max).join(", ");
+            chips.appendChild(more);
+          }
+          card.appendChild(chips);
+        }
+
+        var links = el("div", "card-links");
+        var primary = buildLink(item.primary_url, item.primary_label || "Open", item.title, "primary");
+        var secondary = buildLink(item.secondary_url, item.secondary_label || "Open", item.title, "secondary");
+        if (primary) links.appendChild(primary);
+        if (secondary) links.appendChild(secondary);
+        if (links.childNodes.length) card.appendChild(links);
+
+        return card;
+      }
+
+      /* ---------- Render ---------- */
+      var grid = document.getElementById("grid");
+      var empty = document.getElementById("empty");
+      var resultCount = document.getElementById("resultCount");
+      var searchInput = document.getElementById("searchInput");
+      var archivedToggle = document.getElementById("archivedToggle");
+      document.getElementById("archivedCount").textContent = String(TOTALS.archived || 0);
+
+      function archiveVisible(item) {
+        return state.showArchived || !item.archived;
+      }
+
+      function render() {
+        var universe = ITEMS.filter(archiveVisible);
+        var query = state.query.trim().toLowerCase();
+        var tokens = query ? query.split(/\s+/) : [];
+
+        var filtered = universe.filter(function (item) {
+          if (state.group !== "all" && item.group !== state.group) return false;
+          if (!tokens.length) return true;
+          var haystack = [
+            item.title,
+            item.issuer,
+            item.group_label,
+            Array.isArray(item.skills) ? item.skills.join(" ") : "",
+            item.description || ""
+          ].join(" ").toLowerCase();
+          return tokens.every(function (token) { return haystack.indexOf(token) !== -1; });
+        });
+
+        pillRefs.forEach(function (ref) {
+          var count = ref.key === "all"
+            ? universe.length
+            : universe.filter(function (item) { return item.group === ref.key; }).length;
+          ref.count.textContent = String(count);
+          var active = state.group === ref.key;
+          ref.btn.classList.toggle("active", active);
+          ref.btn.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+
+        var fragment = document.createDocumentFragment();
+        filtered.forEach(function (item) { fragment.appendChild(buildCard(item)); });
+        grid.textContent = "";
+        grid.appendChild(fragment);
+        empty.hidden = filtered.length !== 0;
+
+        var message = "Showing " + filtered.length + " of " + universe.length +
+          (state.showArchived ? " achievements" : " active achievements");
+        if (!state.showArchived && (TOTALS.archived || 0) > 0) {
+          message += " \u00b7 " + TOTALS.archived + " archived hidden";
+        }
+        if (state.group !== "all" || tokens.length) message += " (filtered)";
+        resultCount.textContent = message;
+      }
+
+      searchInput.addEventListener("input", function (event) {
+        state.query = event.target.value || "";
+        render();
+      });
+      archivedToggle.addEventListener("change", function (event) {
+        state.showArchived = !!event.target.checked;
+        render();
+      });
+
+      /* ---------- Init ---------- */
+      document.getElementById("generatedAt").textContent = "Data generated " + String(DATA.generated_at || "");
+      renderStats();
+      renderSkills();
+      buildPills();
+      render();
+    })();
+  </script>
+</body>
+</html>

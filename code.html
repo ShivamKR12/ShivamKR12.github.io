@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code &amp; Open Source — Shivam Kumar (ShivamKR12)</title>
+  <meta name="description" content="Public GitHub repositories, live GitHub Pages demos, and open-source work by Shivam Kumar (ShivamKR12)." />
+  <link rel="canonical" href="https://shivamkr12.github.io/code.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2309090b'/%3E%3Crect x='3' y='3' width='58' height='58' rx='8' fill='none' stroke='%2358a6ff' stroke-width='4'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700' fill='%23fafafa'%3ESK%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-view="code">
+  <main id="main-content" class="container" tabindex="-1">
+    <div class="gh-header-top">
+      <div>
+        <div class="eyebrow mono">github.com/ShivamKR12</div>
+        <h1 class="page-title">Code &amp; Open Source</h1>
+      </div>
+      <a class="btn-solid" href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer">
+        <svg class="platform-icon" aria-hidden="true"><use href="#ico-github"/></svg><span>Open GitHub Profile</span>
+      </a>
+    </div>
+
+    <div class="inline-meta-row">
+      <span><strong data-stat="gh-repos">136</strong> Public Repositories</span>
+      <span><strong data-stat="gh-stars">484</strong> Total Stars</span>
+      <span><strong data-stat="gh-forks">12</strong> Forks</span>
+      <span><strong data-stat="gh-pages">34</strong> Live GitHub Pages</span>
+    </div>
+
+    <hr class="section-divider" style="margin: 24px 0 32px;" />
+
+    <div class="gh-activity-block" id="ghActivityBlock">
+      <h2 class="section-heading">Live GitHub Activity</h2>
+      <p class="section-sub">Real-time stats, top languages, and contribution streak pulled from my GitHub profile.</p>
+      <div class="gh-stats-grid" id="ghStatsGrid">
+        <div class="gh-stat-item"><img class="gh-stat-img" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=ShivamKR12&amp;show_icons=true&amp;include_all_commits=false&amp;count_private=false&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;text_color=e6edf3&amp;icon_color=3fb950&amp;border_radius=6" /></div>
+        <div class="gh-stat-item"><img class="gh-stat-img" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ShivamKR12&amp;layout=compact&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;text_color=e6edf3&amp;border_radius=6" /></div>
+        <div class="gh-stat-item"><img class="gh-stat-img" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=ShivamKR12&amp;background=161b22&amp;border=30363d&amp;ring=238636&amp;fire=3fb950&amp;currStreakLabel=58a6ff&amp;sideLabels=8b949e&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=8b949e&amp;border_radius=6" /></div>
+      </div>
+    </div>
+
+    <h2 class="section-heading">Repositories</h2>
+    <p class="section-sub" id="repoCountLabel" aria-live="polite">Loading repositories...</p>
+
+    <div class="filter-toolbar">
+      <div class="filter-pills" id="repoFilterPills" role="group" aria-label="Filter repositories">
+        <button type="button" class="filter-pill active" aria-pressed="true" data-repo-cat="top">Featured</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-repo-cat="pages">Live Pages</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-repo-cat="original">Original</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-repo-cat="all">All Repos</button>
+      </div>
+      <input type="search" id="repoSearchInput" class="search-input" placeholder="Search by name, language, topic..." aria-label="Search repositories" />
+    </div>
+
+    <div class="repo-grid" id="repoGrid"></div>
+  </main>
+
+  <script src="data/repos.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/render.js"></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+// js/render.js
+(function () {
+  "use strict";
+
+  const LANG_COLORS = {
+    Python: "#3572A5", C: "#555555", "C++": "#f34b7d", GDScript: "#355570",
+    JavaScript: "#f1e05a", TypeScript: "#3178c6", Kotlin: "#A97BFF",
+    "Jupyter Notebook": "#DA5B0B", HTML: "#e34c26", CSS: "#563d7c", Other: "#8b949e"
+  };
+
+  function esc(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  /* ==================== CODE PAGE ==================== */
+  function initCodePage() {
+    const grid = document.getElementById("repoGrid");
+    const data = window.PORTFOLIO_REPOS;
+    if (!grid || !data || !Array.isArray(data.repos)) return;
+
+    const countEl = document.getElementById("repoCountLabel");
+    const searchEl = document.getElementById("repoSearchInput");
+    const statsGrid = document.getElementById("ghStatsGrid");
+    let activeCat = "top";
+    let query = "";
+
+    if (statsGrid) {
+      statsGrid.addEventListener("error", (e) => {
+        if (!e.target.classList.contains("gh-stat-img")) return;
+        const item = e.target.closest(".gh-stat-item");
+        if (item) item.style.display = "none";
+        if (!statsGrid.querySelector(".gh-stat-item:not([style*='display: none'])")) {
+          const block = document.getElementById("ghActivityBlock");
+          if (block) block.style.display = "none";
+        }
+      }, true);
+    }
+
+    function render() {
+      const q = query.trim().toLowerCase();
+      let list = data.repos.filter((r) => {
+        if (activeCat === "top" && !q) return r.stars >= 3 || r.has_pages;
+        if (activeCat === "pages") return r.has_pages;
+        if (activeCat === "original") return !r.fork;
+        return true;
+      });
+      if (q) {
+        list = list.filter((r) =>
+          (r.name + " " + r.desc + " " + r.lang + " " + (r.topics || []).join(" ")).toLowerCase().includes(q)
+        );
+      }
+
+      if (countEl) countEl.textContent = `${list.length} of ${data.repos.length} repositories shown`;
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty-state">No repositories match "${esc(query)}".</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map((r) => {
+        const dot = LANG_COLORS[r.lang] || LANG_COLORS.Other;
+        const topics = (r.topics || []).slice(0, 4).map((t) => `<span class="tag mono">${esc(t)}</span>`).join("");
+        const pages = r.pages_url
+          ? `<a class="demo-link" href="${esc(r.pages_url)}" target="_blank" rel="noopener noreferrer">Live Pages</a>`
+          : "";
+        return `
+          <article class="project-card">
+            <div>
+              <div class="project-card-top">
+                <a class="project-name mono" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.name)}</a>
+                ${r.has_pages ? '<span class="project-badge pr">Pages</span>' : ""}
+              </div>
+              <p class="project-desc">${esc(r.desc || "No description provided.")}</p>
+              ${topics ? `<div class="repo-topics">${topics}</div>` : ""}
+            </div>
+            <div class="project-footer">
+              <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:${dot};"></span>${esc(r.lang)}</span>
+              <span class="repo-meta-right">
+                <span>&#9733; ${r.stars}</span>
+                ${r.forks ? `<span>${r.forks} ${r.forks === 1 ? "fork" : "forks"}</span>` : ""}
+                ${pages}
+              </span>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    document.querySelectorAll("#repoFilterPills .filter-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeCat = btn.getAttribute("data-repo-cat");
+        document.querySelectorAll("#repoFilterPills .filter-pill").forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", String(on));
+        });
+        render();
+      });
+    });
+
+    if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; render(); });
+    render();
+  }
+
+  /* ==================== GAMES PAGE ==================== */
+  function initGamesPage() {
+    const grid = document.getElementById("gamesGrid");
+    const data = window.PORTFOLIO_GAMES;
+    if (!grid || !data || !Array.isArray(data.games)) return;
+
+    const countEl = document.getElementById("gameCountLabel");
+    const allPill = document.querySelector('#gameFilterPills [data-game-filter="all"]');
+    if (allPill) allPill.textContent = `All (${data.games.length})`;
+    let filter = "all";
+
+    grid.addEventListener("error", (e) => {
+      if (e.target.classList.contains("game-thumb-img")) {
+        const wrap = e.target.closest(".game-thumb-wrap");
+        if (wrap) wrap.style.display = "none";
+      }
+    }, true);
+
+    function render() {
+      const list = data.games.filter((g) => {
+        if (filter === "browser") return g.type === "html" || g.platforms.includes("HTML5");
+        if (filter === "desktop") return g.platforms.some((p) => ["Windows", "macOS", "Linux"].includes(p));
+        if (filter === "android") return g.platforms.includes("Android");
+        return true;
+      });
+
+      if (countEl) countEl.textContent = `Showing ${list.length} ${list.length === 1 ? "game" : "games"}`;
+      if (!list.length) {
+        grid.innerHTML = '<div class="empty-state">No games match this filter.</div>';
+        return;
+      }
+
+      grid.innerHTML = list.map((g) => {
+        const thumb = g.cover_url
+          ? `<div class="game-thumb-wrap"><img class="game-thumb-img" src="${esc(g.cover_url)}" alt="${esc(g.title)} cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
+          : "";
+        const tags = (g.platforms || []).map((p) => `<span class="tag">${esc(p)}</span>`).join("");
+        const cta = g.type === "html" ? "Play on itch.io" : "View on itch.io";
+        return `
+          <article class="game-card">
+            ${thumb}
+            <div class="game-body">
+              <div>
+                <div class="game-title-row">
+                  <h3 class="game-title">${esc(g.title)}</h3>
+                  <span class="game-genre">${esc(g.classification)}</span>
+                </div>
+                <p class="game-desc">${esc(g.short_text || "Free indie release on itch.io.")}</p>
+              </div>
+              <div>
+                <div class="game-tags">${tags}</div>
+                <div class="game-cta-row">
+                  <span class="game-stats">${g.views} views · ${g.downloads} downloads</span>
+                  <div class="game-actions-bar">
+                    <span></span>
+                    <a class="itch-btn" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${cta}</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    document.querySelectorAll("#gameFilterPills .filter-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filter = btn.getAttribute("data-game-filter");
+        document.querySelectorAll("#gameFilterPills .filter-pill").forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", String(on));
+        });
+        render();
+      });
+    });
+    render();
+  }
+
+  /* ==================== COMMUNITY / HALL OF FAME ==================== */
+  function initCommunityPage() {
+    const grid = document.getElementById("credentialsGrid");
+    const data = window.PORTFOLIO_ACHIEVEMENTS;
+    if (!grid || !data || !data.hall_of_fame) return;
+
+    const hof = data.hall_of_fame;
+    const skillsEl = document.getElementById("topSkillsStrip");
+    const countEl = document.getElementById("commCountLabel");
+    const searchEl = document.getElementById("commSearchInput");
+    const archivedEl = document.getElementById("commArchivedToggle");
+    let group = "all";
+    let query = "";
+    let showArchived = false;
+
+    if (skillsEl && Array.isArray(hof.skill_highlights)) {
+      skillsEl.innerHTML = hof.skill_highlights.slice(0, 12)
+        .map((s) => `<span class="tag">${esc(s.name)} <strong style="color:var(--accent);">×${s.count}</strong></span>`)
+        .join("");
+    }
+
+    function initials(title) {
+      return String(title || "?").replace(/[^A-Za-z0-9 ]+/g, " ").trim().split(/\s+/).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
+    }
+
+    grid.addEventListener("error", (e) => {
+      if (e.target.tagName !== "IMG") return;
+      const media = e.target.closest(".hof-media");
+      if (!media) return;
+      const mono = document.createElement("span");
+      mono.className = "hof-monogram";
+      mono.textContent = e.target.getAttribute("data-initials") || "?";
+      media.replaceChildren(mono);
+    }, true);
+
+    function updatePillCounts() {
+      const pool = (hof.items || []).filter((item) => showArchived || !item.archived);
+      const counts = {
+        all: pool.length,
+        cloud: pool.filter((i) => i.group === "cloud").length,
+        "ai-boost-bites": pool.filter((i) => i.group === "ai-boost-bites").length,
+        gdev: pool.filter((i) => i.group === "gdev").length
+      };
+      const labels = {
+        all: "All",
+        cloud: "Google Cloud",
+        "ai-boost-bites": "AI Boost Bites",
+        gdev: "Developer Program"
+      };
+      document.querySelectorAll("#communityFilterPills .filter-pill").forEach((btn) => {
+        const key = btn.getAttribute("data-comm-filter");
+        if (key && labels[key]) {
+          btn.textContent = `${labels[key]} (${counts[key] ?? 0})`;
+        }
+      });
+    }
+
+    function render() {
+      updatePillCounts();
+      const q = query.trim().toLowerCase();
+      const list = (hof.items || []).filter((item) => {
+        if (!showArchived && item.archived) return false;
+        if (group !== "all" && item.group !== group) return false;
+        if (!q) return true;
+        return (item.title + " " + item.issuer + " " + (item.skills || []).join(" ")).toLowerCase().includes(q);
+      });
+
+      if (countEl) countEl.textContent = `Showing ${list.length} achievements`;
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty-state">No achievements match "${esc(query)}".</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map((item) => {
+        const accent = item.group === "cloud" ? "accent-blue" : item.group === "gdev" ? "accent-green" : "accent-yellow";
+        const mono = initials(item.title);
+        const media = item.image
+          ? `<div class="hof-media"><img src="${esc(item.image)}" alt="" data-initials="${esc(mono)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
+          : `<div class="hof-media"><span class="hof-monogram">${esc(mono)}</span></div>`;
+        const skills = (item.skills || []).slice(0, 3).map((s) => `<span class="tag">${esc(s)}</span>`).join("");
+        return `
+          <article class="credential-card ${accent}">
+            <div>
+              <div class="hof-head">
+                ${media}
+                <div>
+                  <div class="credential-issuer">${esc(item.issuer)}</div>
+                  <h3 class="credential-title">${esc(item.title)}</h3>
+                </div>
+              </div>
+              <div style="margin-top:10px; display:flex; flex-wrap:wrap; gap:6px;">
+                ${item.verified ? '<span class="pill-verified">Credly verified</span>' : ""}
+                ${skills}
+              </div>
+            </div>
+            <div class="credential-footer">
+              <span class="mono" style="color:var(--muted); font-size:12px;">${esc(item.issued)}</span>
+              <span style="display:inline-flex; gap:10px;">
+                ${item.secondary_url ? `<a href="${esc(item.secondary_url)}" target="_blank" rel="noopener noreferrer" style="color:var(--muted);">${esc(item.secondary_label)}</a>` : ""}
+                <a href="${esc(item.primary_url)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;">${esc(item.primary_label)}</a>
+              </span>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    document.querySelectorAll("#communityFilterPills .filter-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        group = btn.getAttribute("data-comm-filter");
+        document.querySelectorAll("#communityFilterPills .filter-pill").forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", String(on));
+        });
+        render();
+      });
+    });
+    if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; render(); });
+    if (archivedEl) archivedEl.addEventListener("change", (e) => { showArchived = e.target.checked; render(); });
+    render();
+  }
+
+  initCodePage();
+  initGamesPage();
+  initCommunityPage();
+})();

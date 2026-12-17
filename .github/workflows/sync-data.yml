@@ -1,0 +1,49 @@
+name: Sync Portfolio Data
+
+on:
+  schedule:
+    - cron: "0 3 * * 0" # Every Sunday at 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Sync GitHub repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/sync_github.py
+
+      - name: Sync itch.io games
+        env:
+          ITCH_API_KEY: ${{ secrets.ITCH_API_KEY }}
+        run: python tools/sync_itch.py
+
+      - name: Sync Google Skills & Credly badges
+        run: python tools/achievements_manager.py sync
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/repos.js data/games.js data/achievements.js
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: weekly portfolio data sync"
+            git push
+          else
+            echo "No data changes detected."
+          fi
