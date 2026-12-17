@@ -1,0 +1,4229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam Kumar (ShivamKR12) — Portfolio</title>
+  <meta name="description" content="Shivam Kumar (ShivamKR12) — B.E. Computer Science &amp; Engineering student at Chandigarh University. Voxel engines, real-time graphics, cross-platform games, AI tools, and developer communities." />
+  <link rel="canonical" href="https://shivamkr12.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shivam Kumar (ShivamKR12) — Portfolio" />
+  <meta property="og:description" content="B.E. Computer Science &amp; Engineering student at Chandigarh University exploring voxel engines, real-time graphics, cross-platform games, AI tools, and developer communities." />
+  <meta property="og:url" content="https://shivamkr12.github.io/" />
+  <meta property="og:site_name" content="Shivam Kumar (ShivamKR12)" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Shivam Kumar (ShivamKR12) — Portfolio" />
+  <meta name="twitter:description" content="Voxel engines, real-time graphics, cross-platform games, AI tools, and developer communities." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2309090b'/%3E%3Crect x='3' y='3' width='58' height='58' rx='8' fill='none' stroke='%2358a6ff' stroke-width='4'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700' fill='%23fafafa'%3ESK%3C/text%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shivam Kumar",
+    "alternateName": "ShivamKR12",
+    "url": "https://shivamkr12.github.io/",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Chandigarh University"
+    },
+    "sameAs": [
+      "https://github.com/ShivamKR12",
+      "https://shivamkr12.itch.io/",
+      "https://g.dev/ShivamKR12",
+      "https://www.linkedin.com/in/shivam-kumar-45783a430/",
+      "https://leetcode.com/u/ShivamKR12_/",
+      "https://www.hackerrank.com/profile/26bcs12772",
+      "https://www.kaggle.com/shivamkr9756",
+      "https://gdg.community.dev/u/m4uyje/#/about",
+      "https://www.credly.com/users/shivam-kumar.717423cd/badges/credly",
+      "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f"
+    ]
+  }
+  </script>
+  <style>
+    /* =========================================================
+       THEME TOKENS — FLAT SOLID COLORS ONLY (ZERO GRADIENTS, ZERO GLOWS)
+       ========================================================= */
+    :root,
+    body[data-view="home"],
+    body[data-view="about"] {
+      --bg: #09090b;
+      --surface: #121215;
+      --surface-hover: #18181c;
+      --border: #27272a;
+      --border-strong: #3f3f46;
+      --text: #fafafa;
+      --muted: #a1a1aa;
+      --accent: #fafafa;
+      --accent-fg: #09090b;
+      --link: #fafafa;
+      --link-muted: #d4d4d8;
+      --tag-bg: #18181b;
+      --tag-border: #27272a;
+      --tag-text: #d4d4d8;
+      --nav-active-bg: #27272a;
+      --nav-active-text: #fafafa;
+      --input-bg: #121215;
+      --plat-github: #58a6ff;
+      --plat-github-green: #2ea043;
+      --plat-itch: #fa5c5c;
+      --plat-google: #4285f4;
+      --plat-linkedin: #3b9eff;
+      --plat-leetcode: #ffa116;
+      --plat-hackerrank: #00ea64;
+      --plat-kaggle: #20beff;
+    }
+
+    body[data-view="code"] {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-hover: #1c2128;
+      --border: #30363d;
+      --border-strong: #484f58;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #238636;
+      --accent-fg: #ffffff;
+      --link: #58a6ff;
+      --link-muted: #79c0ff;
+      --tag-bg: #0d1117;
+      --tag-border: #30363d;
+      --tag-text: #8b949e;
+      --nav-active-bg: #21262d;
+      --nav-active-text: #e6edf3;
+      --input-bg: #0d1117;
+    }
+
+    body[data-view="games"] {
+      --bg: #f4f4f4;
+      --surface: #ffffff;
+      --surface-hover: #fafafa;
+      --border: #dadada;
+      --border-strong: #bdbdbd;
+      --text: #222222;
+      --muted: #595959;
+      --accent: #d93838;
+      --accent-fg: #ffffff;
+      --link: #c62828;
+      --link-muted: #444444;
+      --tag-bg: #f4f4f4;
+      --tag-border: #dadada;
+      --tag-text: #444444;
+      --nav-active-bg: #d93838;
+      --nav-active-text: #ffffff;
+      --input-bg: #ffffff;
+    }
+
+    body[data-view="community"] {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --surface-hover: #f1f3f4;
+      --border: #dadce0;
+      --border-strong: #bdc1c6;
+      --text: #202124;
+      --muted: #5f6368;
+      --accent: #1a73e8;
+      --accent-fg: #ffffff;
+      --link: #1a73e8;
+      --link-muted: #3c4043;
+      --tag-bg: #ffffff;
+      --tag-border: #dadce0;
+      --tag-text: #3c4043;
+      --nav-active-bg: #e8f0fe;
+      --nav-active-text: #1a73e8;
+      --input-bg: #ffffff;
+      --g-blue: #4285f4;
+      --g-red: #ea4335;
+      --g-yellow: #fbbc04;
+      --g-green: #34a853;
+    }
+
+    body[data-view="games"],
+    body[data-view="community"] {
+      --plat-github: #238636;
+      --plat-itch: #d93838;
+      --plat-google: #1a73e8;
+      --plat-linkedin: #0a66c2;
+      --plat-leetcode: #c97400;
+      --plat-hackerrank: #008a3b;
+      --plat-kaggle: #0086bd;
+    }
+
+    /* =========================================================
+       BASE & TYPOGRAPHY
+       ========================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    code, .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    h1, h2, h3, h4, p, ul, ol {
+      margin-top: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      z-index: 100;
+      background-color: var(--accent);
+      color: var(--accent-fg);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .skip-link:focus-visible {
+      left: 16px;
+      outline: 2px solid var(--text);
+      outline-offset: 2px;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    .search-input:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* =========================================================
+       SHARED TOP NAVBAR (IDENTICAL STRUCTURE ACROSS ALL VIEWS)
+       ========================================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      gap: 16px;
+    }
+
+    .brand-btn {
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .brand-handle {
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 6px 12px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .nav-btn:hover {
+      color: var(--text);
+      background-color: var(--surface-hover);
+    }
+
+    .nav-btn[aria-current="page"] {
+      background-color: var(--nav-active-bg);
+      color: var(--nav-active-text);
+      border-color: var(--border);
+    }
+
+    body[data-view="games"] .nav-btn[aria-current="page"] {
+      border-color: #d93838;
+    }
+
+    body[data-view="community"] .nav-btn[aria-current="page"] {
+      border-color: #d2e3fc;
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .mobile-nav {
+      display: none;
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+      padding: 10px 24px 14px;
+    }
+
+    .mobile-nav.open {
+      display: block;
+    }
+
+    .mobile-nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .mobile-nav-list .nav-btn {
+      width: 100%;
+      text-align: left;
+      padding: 8px 12px;
+    }
+
+    /* =========================================================
+       MAIN VIEW CONTAINER & SHARED EDITORIAL ELEMENTS
+       ========================================================= */
+    main.container {
+      flex: 1 0 auto;
+      padding: 64px 24px 80px;
+    }
+
+    .view-section {
+      display: none;
+      padding-top: 8px;
+    }
+
+    .view-section.active {
+      display: block;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .page-title {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .lead {
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+
+    .section-divider {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    .section-heading {
+      font-size: 19px;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .inline-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 20px;
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .inline-meta-row strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .btn-solid {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--accent);
+      color: var(--accent-fg);
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.14s ease;
+    }
+
+    .btn-solid:hover {
+      opacity: 0.9;
+      text-decoration: none;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--border-strong);
+      background-color: var(--surface);
+      text-decoration: none;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.35;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background-color: var(--tag-bg);
+      border: 1px solid var(--tag-border);
+      color: var(--tag-text);
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
+    .platform-icon {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    .inline-icon-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* =========================================================
+       VIEW 1: HOME (CLEAN EDITORIAL — ZERO CARDS)
+       ========================================================= */
+    .home-quote {
+      font-size: 15px;
+      color: var(--text);
+      border-left: 3px solid #58a6ff;
+      padding-left: 14px;
+      margin: 20px 0 28px;
+      max-width: 620px;
+    }
+
+    .profile-links-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 44px;
+    }
+
+    .platform-pill {
+      --p-color: var(--border-strong);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--p-color);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .platform-pill .platform-icon {
+      color: var(--p-color);
+    }
+
+    .platform-pill:hover {
+      border-color: var(--p-color);
+      background-color: var(--surface-hover);
+      text-decoration: none;
+    }
+
+    .platform-pill.compact {
+      padding: 7px 11px;
+      font-size: 12.5px;
+      gap: 6px;
+      border-radius: 5px;
+    }
+
+    .plat-github     { --p-color: var(--plat-github); }
+    .plat-itch       { --p-color: var(--plat-itch); }
+    .plat-google     { --p-color: var(--plat-google); }
+    .plat-linkedin   { --p-color: var(--plat-linkedin); }
+    .plat-leetcode   { --p-color: var(--plat-leetcode); }
+    .plat-hackerrank { --p-color: var(--plat-hackerrank); }
+    .plat-kaggle     { --p-color: var(--plat-kaggle); }
+
+    .pillars-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 24px;
+    }
+
+    .pillar-col {
+      padding-top: 18px;
+      border-top: 2px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .pillar-num {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .pillar-title {
+      font-size: 17px;
+      font-weight: 650;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .pillar-desc {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .pillar-action {
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pillar-action:hover {
+      text-decoration: underline;
+    }
+
+    .pillar-col.pillar-code {
+      border-top-color: #2ea043;
+    }
+    .pillar-col.pillar-code .pillar-num {
+      color: #3fb950;
+    }
+    .pillar-col.pillar-code .pillar-action {
+      color: #58a6ff;
+    }
+
+    .pillar-col.pillar-games {
+      border-top-color: #fa5c5c;
+    }
+    .pillar-col.pillar-games .pillar-num,
+    .pillar-col.pillar-games .pillar-action {
+      color: #fa5c5c;
+    }
+
+    .pillar-col.pillar-community {
+      border-top-color: #4285f4;
+    }
+    .pillar-col.pillar-community .pillar-num,
+    .pillar-col.pillar-community .pillar-action {
+      color: #4285f4;
+    }
+
+    .home-notes {
+      margin-top: 44px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 16px 32px;
+    }
+
+    .home-notes-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .home-notes-body {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .home-notes-body strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* =========================================================
+       VIEW 2: CODE (GITHUB DARK — CARDS ONLY FOR PROJECT/REPO ITEMS)
+       ========================================================= */
+    .gh-header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .gh-activity-block {
+      margin-bottom: 36px;
+    }
+
+    .gh-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      align-items: start;
+    }
+
+    .gh-stat-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 0;
+    }
+
+    .gh-stat-img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .gh-featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .project-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: border-color 0.14s ease;
+    }
+
+    .project-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .project-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .project-name {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--link);
+      word-break: break-word;
+    }
+
+    .project-badge {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 1px 7px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .project-badge.pr {
+      border-color: #238636;
+      color: #3fb950;
+    }
+
+    .project-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+
+    .project-highlights {
+      margin: 0 0 12px 16px;
+      padding: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .project-highlights li {
+      margin-bottom: 4px;
+    }
+
+    .project-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .lang-dot-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .lang-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .filter-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 6px;
+      padding: 5px 11px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .filter-pill:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    .filter-pill.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    .search-input {
+      background-color: var(--input-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      padding: 6px 12px;
+      min-width: 220px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--link);
+    }
+
+    .repo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+
+    .repo-topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 4px;
+    }
+
+    .repo-meta-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .demo-link {
+      color: #3fb950;
+      font-weight: 600;
+      font-size: 12px;
+      text-decoration: none;
+    }
+
+    .demo-link:hover {
+      text-decoration: underline;
+    }
+
+    .game-links-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .game-src-link {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .game-src-link:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    .game-devlog-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 8px 0 0;
+      padding-left: 8px;
+      border-left: 2px solid #fa5c5c;
+      line-height: 1.45;
+    }
+
+    .game-devlog-note a {
+      color: #da2c49;
+      font-weight: 600;
+    }
+
+    .game-stats {
+      font-size: 12px;
+      font-weight: 600;
+      color: #444444;
+    }
+
+
+    .empty-state {
+      grid-column: 1 / -1;
+      padding: 28px 16px;
+      border: 1px dashed var(--border);
+      border-radius: 6px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* =========================================================
+       VIEW 3: GAMES (ITCH.IO LIGHT STOREFRONT — CARDS ONLY FOR GAMES)
+       ========================================================= */
+    .itch-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .game-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .game-thumb-wrap {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e8e8e8;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .game-thumb-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .game-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .game-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 10px;
+      margin-bottom: 8px;
+    }
+
+    .game-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text);
+      margin: 0;
+      overflow-wrap: break-word;
+    }
+
+    .game-genre {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .game-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .game-devlog-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 10px 0 0;
+      padding-left: 8px;
+      border-left: 2px solid #fa5c5c;
+      line-height: 1.45;
+    }
+
+    .game-devlog-note a {
+      color: #da2c49;
+      font-weight: 600;
+    }
+
+    .game-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .game-cta-row {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .game-stats {
+      font-size: 12px;
+      font-weight: 600;
+      color: #444444;
+      line-height: 1.4;
+    }
+
+    .game-actions-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+    }
+
+    .game-secondary-links {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .game-src-link {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .game-src-link:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    .itch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #d93838;
+      color: #ffffff;
+      border: 1px solid #d93838;
+      border-radius: 3px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .itch-btn:hover {
+      background-color: #b92b2b;
+      border-color: #b92b2b;
+      text-decoration: none;
+    }
+
+    .itch-footnote {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .itch-footnote-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 16px;
+    }
+
+    .itch-footnote-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      min-width: 190px;
+      flex-shrink: 0;
+    }
+
+    .itch-footnote-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 14px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .itch-footnote-links li {
+      white-space: nowrap;
+    }
+
+    /* =========================================================
+       VIEW 4: COMMUNITY (GOOGLE LIGHT — FLAT 4-COLOR ACCENTS)
+       ========================================================= */
+    .google-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      height: 4px;
+      width: 100%;
+      margin-bottom: 28px;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .google-bar span:nth-child(1) { background-color: #4285f4; }
+    .google-bar span:nth-child(2) { background-color: #ea4335; }
+    .google-bar span:nth-child(3) { background-color: #fbbc04; }
+    .google-bar span:nth-child(4) { background-color: #34a853; }
+
+    .community-highlights {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      padding: 24px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+
+    .community-block h3 {
+      font-size: 16.5px;
+      font-weight: 650;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .community-block p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .credentials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .credential-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-top-width: 3px;
+      border-radius: 8px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .credential-card.accent-blue   { border-top-color: #4285f4; }
+    .credential-card.accent-red    { border-top-color: #ea4335; }
+    .credential-card.accent-yellow { border-top-color: #fbbc04; }
+    .credential-card.accent-green  { border-top-color: #34a853; }
+
+    .credential-issuer {
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .credential-title {
+      font-size: 15.5px;
+      font-weight: 650;
+      color: var(--text);
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .credential-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 0;
+      line-height: 1.5;
+    }
+
+    .hof-skills-strip {
+      margin-bottom: 28px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hof-skills-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .hof-skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .hof-skill-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+    }
+
+    .hof-skill-count {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #1a73e8;
+    }
+
+    .hof-controls-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hof-archived-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .hof-archived-toggle input {
+      accent-color: #1a73e8;
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    .hof-card-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .hof-badge-media {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background-color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hof-badge-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 3px;
+      display: block;
+    }
+
+    .hof-monogram {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: #1a73e8;
+      background-color: #e8f0fe;
+    }
+
+    .credential-card.accent-green .hof-monogram {
+      color: #137333;
+      background-color: #e6f4ea;
+    }
+
+    .credential-card.accent-yellow .hof-monogram {
+      color: #b06000;
+      background-color: #fef7e0;
+    }
+
+    .credential-card.accent-red .hof-monogram {
+      color: #c5221f;
+      background-color: #fce8e6;
+    }
+
+    .hof-card-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .hof-verified-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background-color: #e6f4ea;
+      color: #137333;
+      border: 1px solid #ceead6;
+    }
+
+    .hof-archived-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background-color: #fce8e6;
+      color: #c5221f;
+      border: 1px solid #fad2cf;
+    }
+
+    .hof-date {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .hof-card-skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .hof-card-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+
+    .hof-card-links a.secondary {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .hof-card-links a.secondary:hover {
+      color: var(--text);
+    }
+
+    .credential-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    /* =========================================================
+       VIEW 5: ABOUT (CLEAN TYPOGRAPHIC EDITORIAL — ZERO CARDS)
+       ========================================================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 20px 36px;
+      padding: 26px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .about-label {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      padding-top: 2px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .section-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+      margin-top: 6px;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .tools-dl dt.accent-blue  { color: #58a6ff; }
+    .tools-dl dt.accent-coral { color: #fa5c5c; }
+    .tools-dl dt.accent-green { color: #3fb950; }
+    .tools-dl dt.accent-gblue { color: #4285f4; }
+
+    .presence-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .presence-row {
+      padding-left: 14px;
+      border-left: 3px solid var(--border-strong);
+    }
+
+    .presence-row.accent-github   { border-left-color: #2ea043; }
+    .presence-row.accent-itch     { border-left-color: #fa5c5c; }
+    .presence-row.accent-google   { border-left-color: #4285f4; }
+    .presence-row.accent-profiles { border-left-color: #ffa116; }
+
+    .presence-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+      margin-bottom: 6px;
+    }
+
+    .presence-title {
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--text);
+    }
+
+    .presence-detail {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 10px;
+      line-height: 1.55;
+    }
+
+    .presence-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .about-content h3 {
+      font-size: 16.5px;
+      font-weight: 650;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+
+    .about-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .about-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .about-list li {
+      margin-bottom: 6px;
+    }
+
+    .about-list strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .tools-dl {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 10px 20px;
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .tools-dl dt {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .tools-dl dd {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .resume-entry {
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .resume-entry:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+
+    .resume-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px 16px;
+      margin-bottom: 4px;
+    }
+
+    .resume-role {
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--text);
+    }
+
+    .resume-date {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .resume-detail {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* =========================================================
+       SHARED FOOTER (IDENTICAL STRUCTURE ACROSS ALL VIEWS)
+       ========================================================= */
+    .site-footer {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      font-size: 13px;
+      color: var(--muted);
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px 24px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-links a:not(.platform-pill),
+    .footer-view-btn {
+      color: var(--muted);
+      background: transparent;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .footer-links a:not(.platform-pill):hover,
+    .footer-view-btn:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    /* =========================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================= */
+    @media (max-width: 860px) {
+      main.container {
+        padding: 56px 24px 72px;
+      }
+
+      .pillars-list,
+      .gh-stats-grid,
+      .gh-featured-grid,
+      .games-grid,
+      .credentials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gh-stats-grid .gh-stat-item:last-child {
+        grid-column: 1 / -1;
+        max-width: 460px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+    }
+
+    @media (max-width: 660px) {
+      main.container {
+        padding: 48px 20px 64px;
+      }
+
+      .view-section {
+        padding-top: 6px;
+      }
+
+      .nav-list {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-block;
+      }
+
+      .page-title {
+        font-size: 28px;
+      }
+
+      .pillars-list,
+      .gh-stats-grid,
+      .gh-featured-grid,
+      .repo-grid,
+      .games-grid,
+      .community-highlights,
+      .credentials-grid,
+      .home-notes,
+      .about-grid,
+      .tools-dl {
+        grid-template-columns: 1fr;
+      }
+
+      .search-input {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body data-view="home">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.27 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
+    </symbol>
+    <symbol id="icon-itch" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M4.2 3.5 2 6.8v1.7c0 1.5 1.2 2.7 2.6 2.7 1.1 0 2-.7 2.4-1.7.4 1 1.3 1.7 2.4 1.7s2-.7 2.6-1.7c.6 1 1.5 1.7 2.6 1.7s2-.7 2.4-1.7c.4 1 1.3 1.7 2.4 1.7 1.4 0 2.6-1.2 2.6-2.7V6.8l-2.2-3.3H4.2zm.3 9.3V19c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2v-6.2c-.6.2-1.2.3-1.8.3-1 0-1.9-.3-2.6-.9-.7.6-1.6.9-2.6.9h-1c-1 0-1.9-.3-2.6-.9-.7.6-1.6.9-2.6.9-.6 0-1.2-.1-1.8-.3zm3.5 1.7h2v1.5h1.5v2H10v1.5H8V18H6.5v-2H8v-1.5zm7.5.5a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zm2.5 2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/>
+    </symbol>
+    <symbol id="icon-gdev" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="8 6 2 12 8 18"/>
+        <polyline points="16 6 22 12 16 18"/>
+        <line x1="13.5" y1="4.5" x2="10.5" y2="19.5"/>
+      </g>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.3 18.2H5.8v-8h2.5v8zM7.05 9.1a1.45 1.45 0 1 1 0-2.9 1.45 1.45 0 0 1 0 2.9zM18.2 18.2h-2.5v-4.1c0-1-.02-2.2-1.35-2.2-1.35 0-1.55 1.05-1.55 2.13v4.17h-2.5v-8h2.4v1.1h.03c.34-.64 1.16-1.31 2.38-1.31 2.54 0 3.09 1.67 3.09 3.84v4.37z"/>
+    </symbol>
+    <symbol id="icon-leetcode" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14.5 4.5 7 12l7.5 7.5"/>
+        <path d="M11 16.5h6.5a2.5 2.5 0 0 0 0-5H12"/>
+        <line x1="11" y1="8.5" x2="15" y2="4.5"/>
+      </g>
+    </symbol>
+    <symbol id="icon-hackerrank" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+        <polygon points="12 2.2 20.5 7.1 20.5 16.9 12 21.8 3.5 16.9 3.5 7.1"/>
+        <path d="M9 8v8M15 8v8M9 12h6" stroke-linecap="round"/>
+      </g>
+    </symbol>
+    <symbol id="icon-kaggle" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M6.5 3.5h2.6v9.1l6.1-5.8h3.4l-6.4 6 6.8 7.7h-3.4l-5.3-6.1-1.2 1.1v5H6.5V3.5z"/>
+    </symbol>
+  </svg>
+
+  <!-- ==================== SHARED TOP NAVBAR ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand-btn" data-nav="home" aria-label="Go to Home">
+        <span>Shivam Kumar</span>
+        <span class="brand-handle mono">@ShivamKR12</span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><button type="button" class="nav-btn" data-nav="home" aria-current="page">Home</button></li>
+          <li><button type="button" class="nav-btn" data-nav="code">Code</button></li>
+          <li><button type="button" class="nav-btn" data-nav="games">Games</button></li>
+          <li><button type="button" class="nav-btn" data-nav="community">Community</button></li>
+          <li><button type="button" class="nav-btn" data-nav="about">About</button></li>
+        </ul>
+      </nav>
+
+      <div class="header-meta">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <ul class="mobile-nav-list">
+        <li><button type="button" class="nav-btn" data-nav="home" aria-current="page">Home</button></li>
+        <li><button type="button" class="nav-btn" data-nav="code">Code (GitHub)</button></li>
+        <li><button type="button" class="nav-btn" data-nav="games">Games (itch.io)</button></li>
+        <li><button type="button" class="nav-btn" data-nav="community">Community (Google)</button></li>
+        <li><button type="button" class="nav-btn" data-nav="about">About</button></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="mainContent" class="container">
+
+    <!-- ======================================================
+         VIEW 1: HOME (CLEAN DARK ZINC — NO CARDS)
+         ====================================================== -->
+    <section id="view-home" class="view-section active" aria-label="Home">
+      <div class="eyebrow mono">Software, Graphics &amp; Open Source</div>
+      <h1 class="page-title">Hi, I'm Shivam.</h1>
+      <p class="lead">
+        I'm a first-year B.E. Computer Science &amp; Engineering student at Chandigarh University with 6+ years of self-taught programming experience. My interests are in making and learning about voxel engines, real-time graphics, cross-platform games, AI tools, and developer communities.
+      </p>
+
+      <p class="home-quote">
+        "I don't just build games — I like building the systems that make them possible."
+      </p>
+
+      <div class="profile-links-bar" aria-label="External profiles">
+        <a class="platform-pill plat-github" href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-github"></use></svg><span>GitHub</span></a>
+        <a class="platform-pill plat-itch" href="https://shivamkr12.itch.io/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-itch"></use></svg><span>itch.io</span></a>
+        <a class="platform-pill plat-google" href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-gdev"></use></svg><span>Google Developer</span></a>
+        <a class="platform-pill plat-linkedin" href="https://www.linkedin.com/in/shivam-kumar-45783a430/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg><span>LinkedIn</span></a>
+        <a class="platform-pill plat-leetcode" href="https://leetcode.com/u/ShivamKR12_/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-leetcode"></use></svg><span>LeetCode</span></a>
+        <a class="platform-pill plat-hackerrank" href="https://www.hackerrank.com/profile/26bcs12772" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-hackerrank"></use></svg><span>HackerRank</span></a>
+        <a class="platform-pill plat-kaggle" href="https://www.kaggle.com/shivamkr9756" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-kaggle"></use></svg><span>Kaggle</span></a>
+      </div>
+
+      <h2 class="section-heading">What I Explore</h2>
+      <p class="section-sub">Each section below switches into the native visual surface of the platform where my work lives.</p>
+
+      <div class="pillars-list">
+        <div class="pillar-col pillar-code">
+          <div>
+            <div class="pillar-num mono">01 / CODE &amp; SYSTEMS</div>
+            <h3 class="pillar-title">Engines, Open Source &amp; AI</h3>
+            <p class="pillar-desc">
+              Across my 135 public GitHub repositories (484 total stars, 12 forks, and 23 live GitHub Pages demos), I build voxel engines like Pyrite, developer tools, AI experiments, and open-source work like <span class="mono">awesome-ursina</span> and <span class="mono">pygame-ce</span> fixes.
+            </p>
+          </div>
+          <button type="button" class="pillar-action" data-nav="code">Explore Code (GitHub surface)</button>
+        </div>
+
+        <div class="pillar-col pillar-games">
+          <div>
+            <div class="pillar-num mono">02 / GAMES &amp; GRAPHICS</div>
+            <h3 class="pillar-title">Playable 2D &amp; 3D Builds</h3>
+            <p class="pillar-desc">
+              I've published 23 free games on itch.io (423 views, 83 downloads, 65 release builds, 7 browser embeds) alongside live GitHub Pages WebAssembly demos for Windows, macOS, Linux, Android, and instant HTML5 play.
+            </p>
+          </div>
+          <button type="button" class="pillar-action" data-nav="games">Browse Games (itch.io surface)</button>
+        </div>
+
+        <div class="pillar-col pillar-community">
+          <div>
+            <div class="pillar-num mono">03 / GOOGLE &amp; COMMUNITY</div>
+            <h3 class="pillar-title">Campus &amp; Cloud Ecosystem</h3>
+            <p class="pillar-desc">
+              I'm a member of GDG on Campus Chandigarh University, a Google Student Ambassador (GID 16106), and I've earned 44 distinct Google achievements—33 Google Skills badges (3,547 pts · Gold League), 16 Credly-verified Cloud badges, and 11 Developer Program badges.
+            </p>
+          </div>
+          <button type="button" class="pillar-action" data-nav="community">View Community (Google surface)</button>
+        </div>
+      </div>
+
+      <div class="home-notes">
+        <div class="home-notes-label">Current Focus</div>
+        <div class="home-notes-body">
+          <strong>What I'm learning right now:</strong> Procedural graphics with ModernGL and Numba JIT, AI tooling, Android development, and cross-platform build pipelines for Desktop, Android, and WebAssembly.
+        </div>
+        <div class="home-notes-label">Quick Navigation</div>
+        <div class="home-notes-body">
+          Use the top navigation bar or press keys <code class="mono">1</code>–<code class="mono">5</code> on your keyboard to switch views and inspect each surface theme directly.
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 2: CODE (GITHUB DARK — CARDS FOR PROJECT/REPO ITEMS)
+         ====================================================== -->
+    <section id="view-code" class="view-section" aria-label="Code">
+      <div class="gh-header-top">
+        <div>
+          <div class="eyebrow mono">github.com/ShivamKR12</div>
+          <h1 class="page-title">Code &amp; Open Source</h1>
+        </div>
+        <a class="btn-solid" href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer">
+          <svg class="platform-icon" aria-hidden="true"><use href="#icon-github"></use></svg><span>Open GitHub Profile</span>
+        </a>
+      </div>
+
+      <div class="inline-meta-row">
+        <span><strong>135</strong> Public Repositories</span>
+        <span><strong>484</strong> Total Stars</span>
+        <span><strong>12</strong> Forks</span>
+        <span><strong>23</strong> Live GitHub Pages</span>
+        <span><strong>Achievements:</strong> Starstruck · Quickdraw · Pull Shark</span>
+      </div>
+
+      <hr class="section-divider" style="margin: 24px 0 32px;" />
+
+      <div class="gh-activity-block" id="ghActivityBlock">
+        <h2 class="section-heading">Live GitHub Activity</h2>
+        <p class="section-sub">Real-time stats, top languages, and contribution streak pulled from my GitHub profile.</p>
+        <div class="gh-stats-grid" id="ghStatsGrid">
+          <div class="gh-stat-item">
+            <img
+              class="gh-stat-img"
+              src="https://github-readme-stats.shion.dev/api?username=ShivamKR12&amp;show_icons=true&amp;include_all_commits=false&amp;count_private=false&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;text_color=e6edf3&amp;icon_color=3fb950&amp;border_radius=6"
+              alt="ShivamKR12 live GitHub stats"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <div class="gh-stat-item">
+            <img
+              class="gh-stat-img"
+              src="https://github-readme-stats.shion.dev/api/top-langs/?username=ShivamKR12&amp;layout=compact&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;text_color=e6edf3&amp;border_radius=6"
+              alt="ShivamKR12 top GitHub languages"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <div class="gh-stat-item">
+            <img
+              class="gh-stat-img"
+              src="https://streak-stats.demolab.com/?user=ShivamKR12&amp;background=161b22&amp;border=30363d&amp;ring=238636&amp;fire=3fb950&amp;currStreakLabel=58a6ff&amp;sideLabels=8b949e&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=8b949e&amp;border_radius=6"
+              alt="ShivamKR12 GitHub contribution streak"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-heading">Featured Engineering Work</h2>
+      <p class="section-sub">A few of my core systems, upstream open-source contributions, and local AI projects.</p>
+
+      <div class="gh-featured-grid">
+        <article class="project-card">
+          <div>
+            <div class="project-card-top">
+              <a class="project-name mono" href="https://github.com/ShivamKR12/Pyrite" target="_blank" rel="noopener noreferrer">Pyrite</a>
+              <span class="project-badge">Engine</span>
+            </div>
+            <p class="project-desc">
+              My procedural 3D voxel engine written in Python with ModernGL, Pygame-CE, Numba JIT, PyGLM, OpenSimplex, GLSL shaders, and Sphinx docs.
+            </p>
+            <ul class="project-highlights">
+              <li>Multithreaded chunk generation &amp; greedy meshing</li>
+              <li>Volumetric BFS lighting &amp; frustum culling</li>
+              <li>SQLite WAL world persistence</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#3572A5;"></span>Python · MIT</span>
+            <span class="repo-meta-right">
+              <span>&#9733; 5</span>
+              <a class="demo-link" href="https://shivamkr12.github.io/Pyrite/" target="_blank" rel="noopener noreferrer">Live Docs</a>
+            </span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-top">
+              <a class="project-name mono" href="https://github.com/pygame-community/pygame-ce/releases" target="_blank" rel="noopener noreferrer">pygame-ce #3864</a>
+              <span class="project-badge pr">Merged · v2.5.8</span>
+            </div>
+            <p class="project-desc">
+              My upstream pull request to <span class="mono">pygame-community/pygame-ce</span> fixing a long-standing vector math bug in deprecated rotation methods.
+            </p>
+            <ul class="project-highlights">
+              <li>I fixed <span class="mono">Vector3.rotate_y_ip_rad</span> &amp; <span class="mono">rotate_z_ip_rad</span> rotating around the X axis</li>
+              <li>I added regression unit tests and updated the Sphinx docs</li>
+              <li>Merged and shipped in the official pygame-ce 2.5.8 release</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#555555;"></span>C / Python</span>
+            <span>Open Source PR</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-top">
+              <span class="project-name mono" style="color:var(--text);">Rose AI Assistant</span>
+              <span class="project-badge">Local / Private</span>
+            </div>
+            <p class="project-desc">
+              My private local Python multi-agent RAG assistant (<span class="mono">Multi-Agent-Agentic-RAG-ChatBot</span>) that handles personal workspace retrieval and tool execution.
+            </p>
+            <ul class="project-highlights">
+              <li>I built a multi-agent router and local RAG pipeline</li>
+              <li>Connects directly to my Gmail, Google Calendar, and Google Drive APIs</li>
+              <li>Kept private locally (not among my 135 public repos)</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#3572A5;"></span>Python</span>
+            <span>Private · Agentic RAG</span>
+          </div>
+        </article>
+      </div>
+
+      <h2 class="section-heading">Curated Repositories</h2>
+      <p class="section-sub">My highest-impact builds, live GitHub Pages demos, and open-source work from 135 public repos (<span id="repoCountLabel" aria-live="polite">23 shown</span>).</p>
+
+      <div class="filter-toolbar">
+        <div class="filter-pills" id="repoFilterPills" role="group" aria-label="Filter repositories by category">
+          <button type="button" class="filter-pill active" data-repo-cat="all" aria-pressed="true">All Curated</button>
+          <button type="button" class="filter-pill" data-repo-cat="flagship" aria-pressed="false">Flagship</button>
+          <button type="button" class="filter-pill" data-repo-cat="pages" aria-pressed="false">Live Pages</button>
+          <button type="button" class="filter-pill" data-repo-cat="engine" aria-pressed="false">Engines &amp; Graphics</button>
+          <button type="button" class="filter-pill" data-repo-cat="games" aria-pressed="false">Games</button>
+          <button type="button" class="filter-pill" data-repo-cat="ai-tools" aria-pressed="false">AI &amp; Tooling</button>
+          <button type="button" class="filter-pill" data-repo-cat="oss" aria-pressed="false">Open Source</button>
+        </div>
+        <input
+          type="search"
+          id="repoSearchInput"
+          class="search-input"
+          placeholder="Filter by name, language, topic..."
+          aria-label="Filter repositories"
+        />
+      </div>
+
+      <div class="repo-grid" id="repoGrid"></div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 3: GAMES (ITCH.IO LIGHT STOREFRONT — CARDS FOR GAMES)
+         ====================================================== -->
+    <section id="view-games" class="view-section" aria-label="Games">
+      <div class="itch-header-row">
+        <div>
+          <div class="eyebrow mono">shivamkr12.itch.io · Free Indie Releases</div>
+          <h1 class="page-title" style="margin-bottom:8px;">Games &amp; Interactive Builds</h1>
+          <p class="lead" style="margin-bottom:0;">
+            I enjoy making small, cozy games and 3D engine experiments on the side—focusing on clean mechanics, cross-platform builds, and playable releases across Windows, macOS, Linux, Android, and HTML5.
+          </p>
+        </div>
+        <a class="itch-btn" href="https://shivamkr12.itch.io/" target="_blank" rel="noopener noreferrer">
+          <svg class="platform-icon" aria-hidden="true"><use href="#icon-itch"></use></svg><span>Visit itch.io Storefront</span>
+        </a>
+      </div>
+
+      <div class="inline-meta-row" style="margin-bottom:24px;">
+        <span><strong>23</strong> Published Games</span>
+        <span><strong>423</strong> Total Views</span>
+        <span><strong>83</strong> Total Downloads</span>
+        <span><strong>7</strong> Browser Embeds</span>
+        <span><strong>65</strong> Release Builds (1.44 GiB)</span>
+      </div>
+
+      <div class="filter-toolbar">
+        <div class="filter-pills" id="gameFilterPills" role="group" aria-label="Filter games by category">
+          <button type="button" class="filter-pill active" id="gameFilterAllBtn" data-game-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-game-filter="flagship" aria-pressed="false">Flagship</button>
+          <button type="button" class="filter-pill" data-game-filter="browser" aria-pressed="false">Browser Playable</button>
+          <button type="button" class="filter-pill" data-game-filter="3d" aria-pressed="false">3D &amp; Raycasting</button>
+          <button type="button" class="filter-pill" data-game-filter="2d" aria-pressed="false">2D Arcade</button>
+        </div>
+        <span class="mono" style="font-size:12.5px; color:var(--muted);" id="gameCountLabel" aria-live="polite">Showing builds</span>
+      </div>
+
+      <div class="games-grid" id="gamesGrid"></div>
+
+      <div class="itch-footnote">
+        <div class="itch-footnote-row">
+          <span class="itch-footnote-label">More itch.io Releases</span>
+          <ul class="itch-footnote-links">
+            <li><a href="https://shivamkr12.itch.io/tetromino-tetris" target="_blank" rel="noopener noreferrer">Tetromino-Tetris</a> (11 views)</li>
+            <li><a href="https://shivamkr12.itch.io/chess" target="_blank" rel="noopener noreferrer">Chess</a> (8 views)</li>
+            <li><a href="https://shivamkr12.itch.io/star-pusher" target="_blank" rel="noopener noreferrer">Star Pusher</a> (5 views)</li>
+            <li><a href="https://shivamkr12.itch.io/space-war" target="_blank" rel="noopener noreferrer">Space War</a></li>
+            <li><a href="https://shivamkr12.itch.io/wormy" target="_blank" rel="noopener noreferrer">Wormy</a></li>
+            <li><a href="https://shivamkr12.itch.io/inkspill" target="_blank" rel="noopener noreferrer">InkSpill</a></li>
+          </ul>
+        </div>
+        <div class="itch-footnote-row">
+          <span class="itch-footnote-label">GitHub Source Only</span>
+          <ul class="itch-footnote-links">
+            <li><a href="https://github.com/ShivamKR12/GTA-Mobile" target="_blank" rel="noopener noreferrer">GTA-Mobile</a> (&#9733; 10, 8 forks)</li>
+            <li><a href="https://github.com/ShivamKR12/FlapPyBird-Android" target="_blank" rel="noopener noreferrer">FlapPyBird-Android</a> (&#9733; 3)</li>
+            <li><a href="https://shivamkr12.itch.io/" target="_blank" rel="noopener noreferrer">Browse all 23 itch.io pages</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 4: COMMUNITY (GOOGLE LIGHT — FLAT 4-COLOR ACCENTS)
+         ====================================================== -->
+    <section id="view-community" class="view-section" aria-label="Community">
+      <div class="google-bar" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="gh-header-top">
+        <div>
+          <div class="eyebrow mono">g.dev/ShivamKR12 · Google Developer Ecosystem</div>
+          <h1 class="page-title">Google &amp; Developer Community</h1>
+        </div>
+        <a class="btn-solid" href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer">
+          <svg class="platform-icon" aria-hidden="true"><use href="#icon-gdev"></use></svg><span>Google Developer Profile</span>
+        </a>
+      </div>
+
+      <div class="inline-meta-row" style="margin-bottom:20px;">
+        <span><strong>44</strong> Distinct Achievements (42 Active, 2 Archived)</span>
+        <span><strong>33</strong> Google Skills Badges (3,547 pts · Gold League)</span>
+        <span><strong>16</strong> Credly-Verified Cloud Badges</span>
+        <span><strong>11</strong> Developer Program Badges</span>
+      </div>
+
+      <p class="lead">
+        I take part in campus developer communities at Chandigarh University, exploring Google Cloud, AI tooling, and Google Developer Group chapters alongside other students.
+      </p>
+
+      <div class="community-highlights">
+        <div class="community-block">
+          <h3>GDG on Campus — Chandigarh University</h3>
+          <p>
+            I collaborate with fellow student engineers and global GDG communities on hands-on coding sessions, cloud study jams, and open-source workflows.
+          </p>
+          <a href="https://gdg.community.dev/u/m4uyje/#/about" target="_blank" rel="noopener noreferrer">View My GDG Profile</a>
+        </div>
+        <div class="community-block">
+          <h3>Google Student Ambassador · GID 16106</h3>
+          <p>
+            I represent Google developer programs on campus and help peers explore Google Cloud Skills Boost, AI tools, and technical community events.
+          </p>
+          <div class="inline-meta-row" style="margin-bottom:0; gap:6px 14px; font-size:13px;">
+            <span class="mono">My Ambassador ID: <strong>16106</strong></span>
+            <a href="https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f" target="_blank" rel="noopener noreferrer">Google Skills</a>
+            <a href="https://www.credly.com/users/shivam-kumar.717423cd/badges/credly" target="_blank" rel="noopener noreferrer">Credly Wallet</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hof-skills-strip" aria-label="Top skills across verified badges">
+        <div class="hof-skills-title">Top Skills Across Verified Badges</div>
+        <div class="hof-skills-list">
+          <span class="hof-skill-chip"><span>AI Agents</span><span class="hof-skill-count mono">&times;4</span></span>
+          <span class="hof-skill-chip"><span>BigQuery</span><span class="hof-skill-count mono">&times;3</span></span>
+          <span class="hof-skill-chip"><span>Agent Development Kit</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>Cloud Speech API</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>Cloud Vision API</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>Compute Engine</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>Gemini</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>Gemini Enterprise</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>Generative AI</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>GKE</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>Image Processing</span><span class="hof-skill-count mono">&times;2</span></span>
+          <span class="hof-skill-chip"><span>Python</span><span class="hof-skill-count mono">&times;2</span></span>
+        </div>
+      </div>
+
+      <h2 class="section-heading">Hall of Fame</h2>
+      <p class="section-sub">My verified Google Cloud, AI Boost Bites, and Google Developer Program badges (<span id="hofCountLabel" aria-live="polite">42 shown</span>).</p>
+
+      <div class="filter-toolbar">
+        <div class="filter-pills" id="communityFilterPills" role="group" aria-label="Filter Hall of Fame badges">
+          <button type="button" class="filter-pill active" id="hofAllBtn" data-comm-filter="all" aria-pressed="true">All (42)</button>
+          <button type="button" class="filter-pill" data-comm-filter="cloud" aria-pressed="false">Google Cloud (16)</button>
+          <button type="button" class="filter-pill" id="hofBitesBtn" data-comm-filter="ai-boost-bites" aria-pressed="false">AI Boost Bites (15)</button>
+          <button type="button" class="filter-pill" data-comm-filter="gdev" aria-pressed="false">Developer Program (11)</button>
+        </div>
+        <div class="hof-controls-right">
+          <label class="hof-archived-toggle" for="hofShowArchived">
+            <input type="checkbox" id="hofShowArchived" />
+            <span>Show archived (2)</span>
+          </label>
+          <input
+            type="search"
+            id="hofSearchInput"
+            class="search-input"
+            placeholder="Search badges or skills..."
+            aria-label="Search Hall of Fame badges"
+          />
+        </div>
+      </div>
+
+      <div class="credentials-grid" id="credentialsGrid"></div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 5: ABOUT (CLEAN EDITORIAL — ZERO CARDS)
+         ====================================================== -->
+    <section id="view-about" class="view-section" aria-label="About">
+      <div class="eyebrow mono">Background &amp; Platforms</div>
+      <h1 class="page-title">About Me</h1>
+      <p class="lead">
+        I'm a first-year Computer Science &amp; Engineering student from Patna, Bihar studying at Chandigarh University. Over 6+ years of self-taught programming, I've enjoyed figuring out how software works under the hood—spanning voxel engines, real-time graphics, AI tools, Android apps, cross-platform games, and developer communities.
+      </p>
+
+      <div class="about-grid">
+        <div class="about-label"><span class="section-dot" style="background-color:#4285f4;"></span><span>Education</span></div>
+        <div class="about-content">
+          <h3>Chandigarh University</h3>
+          <div class="about-meta">B.E. in Computer Science &amp; Engineering · Aug 2026 – Present</div>
+          <ul class="about-list">
+            <li>I serve as <strong>Class Representative</strong> (2026) and participate in <strong>GDG on Campus – Chandigarh University</strong>.</li>
+            <li>My coursework and self-study cover C/C++, systems programming, linear algebra, computer graphics, AI/ML, and cloud tooling.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-label"><span class="section-dot" style="background-color:#3fb950;"></span><span>Tools &amp; Stack</span></div>
+        <div class="about-content">
+          <dl class="tools-dl">
+            <dt class="accent-blue">Languages</dt>
+            <dd>Python (3.12 / 3.13), C, C++, Kotlin, TypeScript, JavaScript, GDScript, GLSL, HTML5, CSS3, Bash</dd>
+
+            <dt class="accent-coral">Graphics &amp; Engines</dt>
+            <dd>ModernGL, Pygame-CE, Panda3D, Ursina, Godot, OpenGL, Vulkan, WebGL, Blender</dd>
+
+            <dt class="accent-green">Systems &amp; AI</dt>
+            <dd>Numba JIT, SQLite (WAL), Jetpack Compose, Next.js, Streamlit, FastAPI, NumPy, PyTorch, Playwright</dd>
+
+            <dt class="accent-gblue">Cloud &amp; Build</dt>
+            <dd>Google Cloud, GitHub Actions, Docker, Pygbag (WebAssembly), PyInstaller, Git, VS Code</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-label"><span class="section-dot" style="background-color:#fa5c5c;"></span><span>What I Work On</span></div>
+        <div class="about-content">
+          <div class="resume-entry">
+            <div class="resume-row">
+              <span class="resume-role">Engines, Graphics &amp; Systems</span>
+            </div>
+            <p class="resume-detail">
+              I like building 3D engines, voxel worlds, level editors, and shader experiments in Python, C++, ModernGL, Panda3D, and Ursina to understand rendering and performance from the ground up.
+            </p>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-row">
+              <span class="resume-role">AI Tools, Mobile &amp; Web Apps</span>
+            </div>
+            <p class="resume-detail">
+              Beyond graphics, I build local multi-agent RAG workflows, local-first Android apps like <span class="mono">Dont_Forget</span>, web scrapers, hackathon web apps, and WebAssembly/PWA packaging tools.
+            </p>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-row">
+              <span class="resume-role">Games &amp; Open Source</span>
+            </div>
+            <p class="resume-detail">
+              I publish small 2D and 3D games on itch.io and GitHub Pages, maintain community resources like <span class="mono">awesome-ursina</span>, and contribute upstream when I find issues in libraries I use.
+            </p>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-row">
+              <span class="resume-role">Campus &amp; Cloud Community</span>
+            </div>
+            <p class="resume-detail">
+              As a Google Student Ambassador (GID 16106) and GDG on Campus member at Chandigarh University, I spend time learning Google Cloud tools and collaborating with other student developers.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-label"><span class="section-dot" style="background-color:#ffa116;"></span><span>Where I'm Active</span></div>
+        <div class="about-content">
+          <div class="presence-list">
+            <div class="presence-row accent-github">
+              <div class="presence-head">
+                <span class="presence-title">GitHub</span>
+                <span class="resume-date mono">135 Repos · 484 Stars · 12 Forks</span>
+              </div>
+              <p class="presence-detail">
+                Where most of my code lives—135 public repositories, 23 live GitHub Pages demos, upstream open-source PRs (<span class="mono">pygame-ce</span>), and GitHub achievements including Starstruck, Quickdraw, and Pull Shark.
+              </p>
+              <div class="presence-actions">
+                <a class="platform-pill compact plat-github" href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-github"></use></svg><span>GitHub</span></a>
+              </div>
+            </div>
+
+            <div class="presence-row accent-itch">
+              <div class="presence-head">
+                <span class="presence-title">itch.io</span>
+                <span class="resume-date mono">23 Games · 423 Views · 83 Downloads</span>
+              </div>
+              <p class="presence-detail">
+                My indie storefront with 23 published free games, 65 release builds across desktop and Android, and 7 HTML5 browser-embedded games playable without installation.
+              </p>
+              <div class="presence-actions">
+                <a class="platform-pill compact plat-itch" href="https://shivamkr12.itch.io/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-itch"></use></svg><span>itch.io</span></a>
+              </div>
+            </div>
+
+            <div class="presence-row accent-google">
+              <div class="presence-head">
+                <span class="presence-title">Google &amp; GDG</span>
+                <span class="resume-date mono">GID 16106 · 44 Achievements · Gold League</span>
+              </div>
+              <p class="presence-detail">
+                I'm a Google Student Ambassador (GID 16106) and member of GDG on Campus at Chandigarh University, with 33 Google Skills badges (3,547 pts · Gold League), 16 Credly-verified Google Cloud skill badges, and 11 Google Developer Program badges (44 distinct achievements: 42 active, 2 archived).
+              </p>
+              <div class="presence-actions">
+                <a class="platform-pill compact plat-google" href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-gdev"></use></svg><span>Google Developer</span></a>
+                <a class="platform-pill compact plat-google" href="https://gdg.community.dev/u/m4uyje/#/about" target="_blank" rel="noopener noreferrer"><span>GDG Profile</span></a>
+                <a class="platform-pill compact plat-google" href="https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f" target="_blank" rel="noopener noreferrer"><span>Cloud Skills</span></a>
+                <a class="platform-pill compact plat-google" href="https://www.credly.com/users/shivam-kumar.717423cd/badges/credly" target="_blank" rel="noopener noreferrer"><span>Credly</span></a>
+              </div>
+            </div>
+
+            <div class="presence-row accent-profiles">
+              <div class="presence-head">
+                <span class="presence-title">Networking, Problem Solving &amp; ML</span>
+              </div>
+              <p class="presence-detail">
+                I use LinkedIn for professional updates and campus work, LeetCode and HackerRank for data structures and competitive programming practice, and Kaggle for machine learning notebooks and datasets.
+              </p>
+              <div class="presence-actions">
+                <a class="platform-pill compact plat-linkedin" href="https://www.linkedin.com/in/shivam-kumar-45783a430/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg><span>LinkedIn</span></a>
+                <a class="platform-pill compact plat-leetcode" href="https://leetcode.com/u/ShivamKR12_/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-leetcode"></use></svg><span>LeetCode</span></a>
+                <a class="platform-pill compact plat-hackerrank" href="https://www.hackerrank.com/profile/26bcs12772" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-hackerrank"></use></svg><span>HackerRank</span></a>
+                <a class="platform-pill compact plat-kaggle" href="https://www.kaggle.com/shivamkr9756" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-kaggle"></use></svg><span>Kaggle</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== SHARED FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--text);">Shivam Kumar</strong> (<span class="mono">ShivamKR12</span>) · Chandigarh University · <span class="mono" style="font-size:12px;">Stats updated Dec 2026</span>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-view-btn" data-nav="home">Home</button>
+        <button type="button" class="footer-view-btn" data-nav="code">Code</button>
+        <button type="button" class="footer-view-btn" data-nav="games">Games</button>
+        <button type="button" class="footer-view-btn" data-nav="community">Community</button>
+        <button type="button" class="footer-view-btn" data-nav="about">About</button>
+        <span aria-hidden="true">·</span>
+        <a class="platform-pill compact plat-github" href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-github"></use></svg><span>GitHub</span></a>
+        <a class="platform-pill compact plat-itch" href="https://shivamkr12.itch.io/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-itch"></use></svg><span>itch.io</span></a>
+        <a class="platform-pill compact plat-google" href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-gdev"></use></svg><span>g.dev</span></a>
+        <a class="platform-pill compact plat-linkedin" href="https://www.linkedin.com/in/shivam-kumar-45783a430/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg><span>LinkedIn</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =========================================================
+         VERIFIED DATA MODELS
+         ========================================================= */
+      const REPOS = [
+        {
+          name: "awesome-ursina",
+          url: "https://github.com/ShivamKR12/awesome-ursina",
+          desc: "A curated list I maintain of projects, tools, and resources for the Ursina game engine.",
+          lang: "Curated List",
+          langColor: "#083fa1",
+          stars: 16,
+          forks: 0,
+          topics: ["awesome", "awesome-list", "awesome-ursina"],
+          categories: ["flagship", "oss"],
+          badge: "Top Starred"
+        },
+        {
+          name: "GTA-Mobile",
+          url: "https://github.com/ShivamKR12/GTA-Mobile",
+          desc: "My GTA-inspired 3D game in Godot for desktop and mobile, with third-person movement, vehicles, a day-night cycle, and automated Android APK builds.",
+          lang: "GDScript",
+          langColor: "#355570",
+          stars: 10,
+          forks: 8,
+          topics: ["godot", "3d", "mobile"],
+          categories: ["flagship", "games"],
+          badge: "Most Forked"
+        },
+        {
+          name: "Level_Editor",
+          url: "https://github.com/ShivamKR12/Level_Editor",
+          desc: "An extensible 3D level editor I built for the Ursina engine with transform gizmos, prefabs, an inspector, and undo/redo.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 9,
+          forks: 2,
+          topics: ["3d-editor", "level-editor", "ursina"],
+          categories: ["flagship", "engine"],
+          badge: "3D Tool"
+        },
+        {
+          name: "Pyrite",
+          url: "https://github.com/ShivamKR12/Pyrite",
+          pagesUrl: "https://shivamkr12.github.io/Pyrite/",
+          pagesLabel: "Live Docs",
+          desc: "My procedural 3D voxel engine in Python with multithreaded chunk generation, greedy meshing, BFS lighting, and ModernGL + Numba rendering.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 5,
+          forks: 0,
+          topics: ["moderngl", "numba", "shaders"],
+          categories: ["flagship", "pages", "engine"],
+          badge: "Voxel Engine"
+        },
+        {
+          name: "pygame-ce (PR #3864)",
+          url: "https://github.com/pygame-community/pygame-ce/releases",
+          desc: "My upstream fix in pygame-community/pygame-ce for deprecated Vector3.rotate_y_ip_rad and rotate_z_ip_rad rotating around the X axis, along with tests and Sphinx docs (v2.5.8).",
+          lang: "C / Python",
+          langColor: "#555555",
+          stars: null,
+          starsText: "Upstream",
+          forks: 0,
+          topics: ["pygame-ce", "vector3", "v2.5.8"],
+          categories: ["flagship", "oss"],
+          badge: "Merged PR"
+        },
+        {
+          name: "Panda3D-WebGL-Editor",
+          url: "https://github.com/ShivamKR12/Panda3D-WebGL-Editor",
+          pagesUrl: "https://shivamkr12.github.io/Panda3D-WebGL-Editor/",
+          pagesLabel: "Live Demo",
+          desc: "My browser-based Panda3D WebGL code editor for running interactive 3D demos and editing Python live via WebAssembly and Emscripten.",
+          lang: "C++",
+          langColor: "#f34b7d",
+          stars: 6,
+          forks: 0,
+          topics: ["panda3d", "wasm", "webgl2"],
+          categories: ["flagship", "pages", "engine", "ai-tools"],
+          badge: "Live Pages"
+        },
+        {
+          name: "CubeCraft",
+          url: "https://github.com/ShivamKR12/CubeCraft",
+          desc: "A voxel game I built in Panda3D with a hotbar, world save/load support, day-night cycle, clouds, and procedural 3D terrain.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 6,
+          forks: 0,
+          topics: ["panda3d", "voxel", "3d"],
+          categories: ["flagship", "engine", "games"],
+          badge: "Voxel Game"
+        },
+        {
+          name: "VoxelStream",
+          url: "https://github.com/ShivamKR12/VoxelStream",
+          desc: "My chunked, streaming voxel terrain engine built on Ursina with frustum culling and multithreaded mesh building.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 6,
+          forks: 0,
+          topics: ["voxel-engine", "ursina", "terrain"],
+          categories: ["flagship", "engine"],
+          badge: "3D Engine"
+        },
+        {
+          name: "Wolfenstein-3D",
+          url: "https://github.com/ShivamKR12/Wolfenstein-3D",
+          desc: "My retro FPS built with Pygame and ModernGL featuring ray-cast shooting, instanced OpenGL 3.3 rendering, and Tiled map support.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 6,
+          forks: 0,
+          topics: ["moderngl", "opengl", "raycasting"],
+          categories: ["flagship", "engine", "games"],
+          badge: "Retro FPS"
+        },
+        {
+          name: "PyDOOM",
+          url: "https://github.com/ShivamKR12/PyDOOM",
+          desc: "My raycasting-based 2.5D FPS engine and Doom recreation written in Python and Pygame.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 6,
+          forks: 0,
+          topics: ["doom", "pygame", "raycasting"],
+          categories: ["engine", "games"],
+          badge: "2.5D Engine"
+        },
+        {
+          name: "pwa",
+          url: "https://github.com/ShivamKR12/pwa",
+          pagesUrl: "https://shivamkr12.github.io/pwa/",
+          pagesLabel: "Live Demo",
+          desc: "A template I put together for turning Pygbag and Pygame-CE web games into offline-ready Progressive Web Apps.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 5,
+          forks: 0,
+          topics: ["pwa", "pygame-ce", "webassembly"],
+          categories: ["flagship", "pages", "ai-tools"],
+          badge: "Live Pages"
+        },
+        {
+          name: "3D-Graphics-Engine",
+          url: "https://github.com/ShivamKR12/3D-Graphics-Engine",
+          desc: "A 3D graphics engine I built with Python, Pygame, and ModernGL supporting OBJ loading, texturing, Phong lighting, shadows, and an FPS camera.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 5,
+          forks: 0,
+          topics: ["3d-rendering", "glsl", "moderngl"],
+          categories: ["engine"],
+          badge: "Renderer"
+        },
+        {
+          name: "AST-to-GLSL",
+          url: "https://github.com/ShivamKR12/AST-to-GLSL",
+          desc: "An experimental Python AST transpiler I wrote to translate Python syntax trees into GLSL shader code.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 5,
+          forks: 0,
+          topics: ["ast", "compiler", "glsl"],
+          categories: ["engine", "ai-tools"],
+          badge: "Transpiler"
+        },
+        {
+          name: "Ursina-on-Web",
+          url: "https://github.com/ShivamKR12/Ursina-on-Web",
+          pagesUrl: "https://shivamkr12.github.io/Ursina-on-Web/",
+          pagesLabel: "Live Demo",
+          desc: "My browser demos and experiments running Ursina and Panda3D Python 3D apps directly in WebAssembly.",
+          lang: "C++",
+          langColor: "#f34b7d",
+          stars: 5,
+          forks: 0,
+          topics: ["ursina", "webassembly", "webgl"],
+          categories: ["pages", "engine"],
+          badge: "Live Pages"
+        },
+        {
+          name: "UrsinaForMobileDocumentation",
+          url: "https://github.com/ShivamKR12/UrsinaForMobileDocumentation",
+          pagesUrl: "https://shivamkr12.github.io/UrsinaForMobileDocumentation/",
+          pagesLabel: "Live Docs",
+          desc: "A setup guide and documentation site I wrote for packaging Ursina (Panda3D) Python games into Android APKs.",
+          lang: "Documentation",
+          langColor: "#083fa1",
+          stars: 5,
+          forks: 0,
+          topics: ["android", "apk", "documentation"],
+          categories: ["pages", "oss"],
+          badge: "Live Docs"
+        },
+        {
+          name: "3d-game-shaders-for-beginners",
+          url: "https://github.com/ShivamKR12/3d-game-shaders-for-beginners",
+          pagesUrl: "https://shivamkr12.github.io/3d-game-shaders-for-beginners/",
+          pagesLabel: "Live Guide",
+          desc: "My fork adding Python ports of SSAO, depth of field, lighting, and normal mapping shaders for Panda3D.",
+          lang: "C++",
+          langColor: "#f34b7d",
+          stars: 5,
+          forks: 0,
+          topics: ["glsl", "panda3d", "shaders"],
+          categories: ["pages", "engine", "oss"],
+          badge: "Live Pages"
+        },
+        {
+          name: "Arkanoid",
+          url: "https://github.com/ShivamKR12/Arkanoid",
+          pagesUrl: "https://shivamkr12.github.io/Arkanoid/",
+          pagesLabel: "Play Live",
+          desc: "My Arkanoid / Breakout clone built with Python and Pygame, complete with a built-in level editor and browser build.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 5,
+          forks: 0,
+          topics: ["arkanoid", "pygame", "retro-gaming"],
+          categories: ["pages", "games"],
+          badge: "Live Pages"
+        },
+        {
+          name: "Monster-battle-Web",
+          url: "https://github.com/ShivamKR12/Monster-battle-Web",
+          pagesUrl: "https://shivamkr12.github.io/Monster-battle-Web/",
+          pagesLabel: "Play Live",
+          desc: "The WebAssembly browser version of my turn-based monster battle RPG built with Python, Pygame-CE, and Pygbag.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 5,
+          forks: 0,
+          topics: ["pygame-ce", "rpg", "wasm"],
+          categories: ["pages", "games"],
+          badge: "Live Pages"
+        },
+        {
+          name: "text-to-image-generation",
+          url: "https://github.com/ShivamKR12/text-to-image-generation",
+          desc: "A collection of Jupyter notebooks where I explore text-to-image diffusion models and deep learning generation pipelines.",
+          lang: "Jupyter",
+          langColor: "#DA5B0B",
+          stars: 5,
+          forks: 0,
+          topics: ["diffusion-models", "pytorch", "deep-learning"],
+          categories: ["ai-tools"],
+          badge: "AI / ML"
+        },
+        {
+          name: "simple-web-scrapper",
+          url: "https://github.com/ShivamKR12/simple-web-scrapper",
+          pagesUrl: "https://shivamkr12.github.io/simple-web-scrapper/",
+          pagesLabel: "Live Demo",
+          desc: "A Python site scraper I wrote with Playwright and BeautifulSoup to download websites and their assets for offline viewing.",
+          lang: "JavaScript",
+          langColor: "#f1e05a",
+          stars: 5,
+          forks: 0,
+          topics: ["playwright", "beautifulsoup", "crawler"],
+          categories: ["pages", "ai-tools"],
+          badge: "Live Pages"
+        },
+        {
+          name: "Dont_Forget",
+          url: "https://github.com/ShivamKR12/Dont_Forget",
+          desc: "My local-first Android reminder assistant built with Kotlin, Jetpack Compose, Room DB, natural-language chat, and geofencing triggers.",
+          lang: "Kotlin",
+          langColor: "#A97BFF",
+          stars: 3,
+          forks: 0,
+          topics: ["android", "geofencing", "local-first"],
+          categories: ["ai-tools"],
+          badge: "Android App"
+        },
+        {
+          name: "EW-SmartScan",
+          url: "https://github.com/ShivamKR12/EW-SmartScan",
+          desc: "My Streamlit prototype for Electronic Warfare decision support and signal intelligence, with heuristic threat classification and dynamic scheduling.",
+          lang: "Python",
+          langColor: "#3572A5",
+          stars: 3,
+          forks: 0,
+          topics: ["sigint", "machine-learning", "streamlit"],
+          categories: ["ai-tools"],
+          badge: "AI Prototype"
+        },
+        {
+          name: "Odoo-x-LPU-Jalandhar-Hackathon-2026",
+          url: "https://github.com/ShivamKR12/Odoo-x-LPU-Jalandhar-Hackathon-2026",
+          desc: "StockSense — an inventory management web app I built with Next.js, TypeScript, Tailwind CSS, and Prisma for the Odoo x LPU Hackathon 2026.",
+          lang: "TypeScript",
+          langColor: "#3178c6",
+          stars: 2,
+          forks: 1,
+          topics: ["hackathon", "inventory-management", "web-application"],
+          categories: ["ai-tools"],
+          badge: "Hackathon"
+        }
+      ];
+
+      /* Real itch.io cover images verified from ShivamKR12-itch-games.txt (omitted when unavailable) */
+      const GAMES = [
+        {
+          id: "wolfenstein",
+          coverUrl: "https://img.itch.zone/aW1nLzI5OTM4OTUzLnBuZw==/original/UoD7Jo.png",
+          title: "Wolfenstein-3D",
+          genre: "Shooter",
+          desc: "My retro FPS inspired by 90s shooters, built with Python, Pygame, and ModernGL featuring raycasting, BFS enemy AI, doors, keys, and OpenGL 3.3 rendering.",
+          platforms: ["Windows", "macOS", "Linux", "3 Builds"],
+          filters: ["flagship", "3d"],
+          stats: "89 views · 28 downloads",
+          ctaLabel: "itch.io",
+          url: "https://shivamkr12.itch.io/wolfenstein-3d",
+          sourceUrl: "https://github.com/ShivamKR12/Wolfenstein-3D"
+        },
+        {
+          id: "pydoom",
+          coverUrl: "https://img.itch.zone/aW1nLzI1NjkyODE0LmpwZw==/original/TOkzfH.jpg",
+          title: "PyDoom",
+          genre: "Shooter",
+          desc: "My Doom-style 2.5D FPS in Python and Pygame with raycasting wall rendering, sprite projection, and BFS enemy pathfinding.",
+          platforms: ["Windows", "Raycasting", "Pygame"],
+          filters: ["flagship", "3d"],
+          stats: "59 views · 11 downloads",
+          ctaLabel: "itch.io",
+          url: "https://shivamkr12.itch.io/pydoom",
+          sourceUrl: "https://github.com/ShivamKR12/PyDOOM"
+        },
+        {
+          id: "pyrite",
+          title: "Pyrite",
+          genre: "3D Voxel Engine",
+          desc: "My procedural 3D voxel engine in Python with multithreaded chunk generation, greedy meshing, BFS lighting, and survival mechanics.",
+          platforms: ["Windows", "Linux", "ModernGL", "Numba"],
+          filters: ["flagship", "3d"],
+          stats: "&#9733; 5 · Open Source",
+          ctaLabel: "Live Docs",
+          url: "https://shivamkr12.github.io/Pyrite/",
+          sourceUrl: "https://github.com/ShivamKR12/Pyrite"
+        },
+        {
+          id: "ralph",
+          coverUrl: "https://img.itch.zone/aW1nLzI2MDU3OTEzLnBuZw==/original/HPXrW7.png",
+          title: "Roaming Ralph",
+          genre: "3D Adventure",
+          desc: "My cross-platform and browser port of the classic Panda3D Roaming Ralph demo with uneven terrain, third-person camera, and animations.",
+          platforms: ["HTML5 Embed", "Windows", "macOS", "Linux"],
+          filters: ["flagship", "browser", "3d"],
+          stats: "39 views · 3 downloads",
+          ctaLabel: "Play on itch.io",
+          url: "https://shivamkr12.itch.io/roaming-ralph",
+          pagesUrl: "https://shivamkr12.github.io/Ralph-on-Web/"
+        },
+        {
+          id: "fruitninja",
+          coverUrl: "https://img.itch.zone/aW1nLzI5OTMyOTE0LnBuZw==/original/3CKC12.png",
+          title: "Fruit Ninja",
+          genre: "2D Arcade",
+          desc: "My 2D arcade fruit-slicing game packaged with native desktop builds and an Android release.",
+          platforms: ["Windows", "macOS", "Linux", "Android"],
+          filters: ["flagship", "2d"],
+          stats: "34 views · 14 downloads",
+          ctaLabel: "itch.io",
+          url: "https://shivamkr12.itch.io/fruit-ninja"
+        },
+        {
+          id: "monster",
+          coverUrl: "https://img.itch.zone/aW1nLzI3MTEyMTk0LnBuZw==/original/EB1%2B3A.png",
+          title: "Monster Battle",
+          genre: "Turn-Based RPG",
+          desc: "My turn-based monster battling RPG in Python and Pygame-CE with elemental type matchups (Fire, Water, Plant, Normal) and roster switching.",
+          platforms: ["Windows", "macOS", "Linux", "Android", "Pages"],
+          filters: ["flagship", "browser", "2d"],
+          stats: "33 views · 4 downloads",
+          ctaLabel: "itch.io",
+          url: "https://shivamkr12.itch.io/monster-battle",
+          pagesUrl: "https://shivamkr12.github.io/Monster-battle-Web/",
+          sourceUrl: "https://github.com/ShivamKR12/Monster-battle"
+        },
+        {
+          id: "flippy",
+          coverUrl: "https://img.itch.zone/aW1nLzI5Nzc1NjYwLnBuZw==/original/QIQgCD.png",
+          title: "Flippy",
+          genre: "Puzzle / Reversi",
+          desc: "My Python and Pygame-CE take on Reversi (Othello) with an AI opponent, move hints, and tile-flipping animations.",
+          platforms: ["Windows", "macOS", "Linux", "Android", "Pages"],
+          filters: ["browser", "2d"],
+          stats: "30 views · 3 downloads",
+          ctaLabel: "itch.io",
+          url: "https://shivamkr12.itch.io/flippy",
+          pagesUrl: "https://shivamkr12.github.io/Flippy-Web/"
+        },
+        {
+          id: "rally",
+          coverUrl: "https://img.itch.zone/aW1nLzMwMTg1MTE2LnBuZw==/original/aT2IU8.png",
+          title: "Rally",
+          genre: "3D Racing",
+          desc: "My 3D racing game built in Python with Ursina featuring handbrake drifting, dynamic lighting, shadows, and online multiplayer.",
+          platforms: ["Windows", "macOS", "Linux", "Ursina"],
+          filters: ["flagship", "3d"],
+          stats: "25 views · 7 downloads",
+          ctaLabel: "itch.io",
+          url: "https://shivamkr12.itch.io/rally"
+        },
+        {
+          id: "snake",
+          coverUrl: "https://img.itch.zone/aW1nLzI1NjcxMjkyLnBuZw==/original/9d53uh.png",
+          title: "Snake",
+          genre: "2D Arcade",
+          desc: "My grid-based Snake game built with Python and Pygame with custom graphics, sound effects, and native Windows and Android builds.",
+          platforms: ["Windows", "Android", "Pygame"],
+          filters: ["2d"],
+          stats: "18 views · 6 downloads",
+          ctaLabel: "itch.io",
+          url: "https://shivamkr12.itch.io/snake"
+        },
+        {
+          id: "fourinarow",
+          coverUrl: "https://img.itch.zone/aW1nLzI5OTM4OTI0LnBuZw==/original/dl%2Bd8F.png",
+          title: "Four in a Row",
+          genre: "Puzzle / AI",
+          desc: "My browser-ready Connect Four game built with Python and Pygame-CE featuring disc-drop animations and an AI opponent.",
+          platforms: ["HTML5 Embed", "Windows", "macOS", "Linux"],
+          filters: ["browser", "2d"],
+          stats: "15 views · 1 download",
+          ctaLabel: "Play on itch.io",
+          url: "https://shivamkr12.itch.io/four-in-a-row",
+          pagesUrl: "https://shivamkr12.github.io/four-in-a-row/",
+          sourceUrl: "https://github.com/ShivamKR12/four-in-a-row"
+        },
+        {
+          id: "fps",
+          coverUrl: "https://img.itch.zone/aW1nLzI2MDU3MjEyLmpwZw==/original/qnn3lB.jpg",
+          title: "First Person Shooter Example",
+          genre: "3D Shooter",
+          desc: "A lightweight browser-based 3D first-person shooter demo I built with PlayCanvas to run directly in HTML5.",
+          platforms: ["HTML5 Embed", "PlayCanvas", "3D"],
+          filters: ["browser", "3d"],
+          stats: "13 views · HTML5",
+          ctaLabel: "Play on itch.io",
+          url: "https://shivamkr12.itch.io/first-person-shooter-example",
+          pagesUrl: "https://shivamkr12.github.io/PlayCanvas-First-Person-Shooter/"
+        },
+        {
+          id: "arkanoid",
+          coverUrl: "https://img.itch.zone/aW1nLzI5NjE3NTY1LnBuZw==/original/06jUzG.png",
+          title: "Arkanoid",
+          genre: "Action / Breakout",
+          desc: "My Arkanoid Fire Ball brick breaker with falling power-up capsules, a laser gun, multi-hit blocks, and browser play via Pygbag.",
+          platforms: ["HTML5 Embed", "GitHub Pages", "Pygame-CE"],
+          filters: ["browser", "2d"],
+          stats: "11 views · HTML5",
+          ctaLabel: "Play on itch.io",
+          url: "https://shivamkr12.itch.io/arkanoid",
+          pagesUrl: "https://shivamkr12.github.io/Arkanoid/",
+          sourceUrl: "https://github.com/ShivamKR12/Arkanoid"
+        },
+        {
+          id: "pong",
+          coverUrl: "https://img.itch.zone/aW1nLzI1Njg2NjczLnBuZw==/original/dT4puK.png",
+          title: "Pong",
+          genre: "Arcade / Sim",
+          desc: "My 120 FPS Pygame-CE Pong with an AI opponent, sound effects, and 5 builds across HTML5, Windows, macOS, Linux, and Android.",
+          devlogText: "Devlog #1: How I rewrote Pong from procedural code to OOP sprites",
+          devlogUrl: "https://shivamkr12.itch.io/pong/devlog/1396071/devlog-1",
+          platforms: ["HTML5 Embed", "Windows", "macOS", "Linux", "Android"],
+          filters: ["flagship", "browser", "2d"],
+          stats: "11 views · 1 download",
+          ctaLabel: "Play on itch.io",
+          url: "https://shivamkr12.itch.io/pong",
+          pagesUrl: "https://shivamkr12.github.io/Pong-Web/",
+          sourceUrl: "https://github.com/ShivamKR12/Pong"
+        },
+        {
+          id: "rollaball",
+          coverUrl: "https://img.itch.zone/aW1nLzI2MDE2MDE2LmpwZw==/original/AL9jGP.jpg",
+          title: "Roll a Ball",
+          genre: "3D Platformer",
+          desc: "A 3D physics-based rolling ball game I built with PlayCanvas and WebGL to play directly in the browser.",
+          platforms: ["HTML5 Embed", "PlayCanvas", "WebGL"],
+          filters: ["browser", "3d"],
+          stats: "9 views · HTML5",
+          ctaLabel: "Play on itch.io",
+          url: "https://shivamkr12.itch.io/roll-a-ball",
+          pagesUrl: "https://shivamkr12.github.io/Playcanvas-Roll-a-Ball/"
+        },
+        {
+          id: "clash",
+          coverUrl: "https://img.itch.zone/aW1nLzI5OTM5Mjk2LnBuZw==/original/v%2FlDri.png",
+          title: "Clash-in-Space",
+          genre: "Action Shooter",
+          desc: "My top-down space shooter in Pygame-CE where you dodge escalating meteor storms, fire lasers, and chase high scores.",
+          platforms: ["HTML5 Embed", "Windows", "macOS", "Linux"],
+          filters: ["browser", "2d"],
+          stats: "6 views · 1 download",
+          ctaLabel: "Play on itch.io",
+          url: "https://shivamkr12.itch.io/clash-in-space",
+          sourceUrl: "https://github.com/ShivamKR12/Clash-in-Space"
+        }
+      ];
+
+      const HALL_OF_FAME = [
+        {
+          "id": "skills:29868240",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Create Docs in Seconds",
+          "issuer": "Google Skills",
+          "issued": "Nov 23, 2026",
+          "image": "https://cdn.qwiklabs.com/Zjl%2BO%2F6ZYR8CeCv0P0mbtJgdevHZvmLxPeLEY5ncURc%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29868240",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1419",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29868257",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Email Content Creation",
+          "issuer": "Google Skills",
+          "issued": "Nov 23, 2026",
+          "image": "https://cdn.qwiklabs.com/vC9RfZ1fhmqakKu3f3hg8JEQjC7rDkn7TUTT9DN74PM%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29868257",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1421",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29868182",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Gemini Slide Summaries",
+          "issuer": "Google Skills",
+          "issued": "Nov 23, 2026",
+          "image": "https://cdn.qwiklabs.com/vCInZFViWVDrcf18Vzogxu0lX6b4qYjQ6%2Bd2djI8pjY%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29868182",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1367",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29868305",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Presentation Scripts with Gemini",
+          "issuer": "Google Skills",
+          "issued": "Nov 23, 2026",
+          "image": "https://cdn.qwiklabs.com/sUTlMjpPMhJIhrYxNyST3NO9CuoF5WwxBCJj7uIElUk%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29868305",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1433",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29868214",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Tame Your Inbox with AI",
+          "issuer": "Google Skills",
+          "issued": "Nov 23, 2026",
+          "image": "https://cdn.qwiklabs.com/0VLB7pZCbPKXy6vRPZKVLaBq3VdHJKBppSm0NuaAX9c%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29868214",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1416",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29868347",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Your Personal Feedback Agent",
+          "issuer": "Google Skills",
+          "issued": "Nov 23, 2026",
+          "image": "https://cdn.qwiklabs.com/FMd52LHGnumJUHWOrMo6zl1gL5hDZPqR295V5AEvi%2FM%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29868347",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1449",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816630",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Amplify Exec Voices with AI",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/V4Fw8VqZD2x0E%2F9XV1nNMGcCbxb%2BPR6TLpWHtqyQ%2FRo%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816630",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1350",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816601",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Automate tasks with Gemini and Apps Script",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/BShE4wRtLO0jTCvkSsk5YUVV7fuo3x6xUFXdDZ15WBc%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816601",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1371",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816462",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Content Generation with Gemini Made Easy",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/Vstau5C7fXC3iWzFTYekSee7GxhpsIrTb8e6h9PEW9o%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816462",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1369",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816614",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Exec Summaries with Gemini Gems",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/U%2FecD8BRT2Lmb7stt2b6elSW20IRmLq9gNh4TXWRRkY%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": true,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816614",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1355",
+          "secondaryLabel": "Course page",
+          "accent": "accent-red"
+        },
+        {
+          "id": "skills:29816371",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Gemini Gems – Your ultimate marketing sidekick",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/AwZom2uwMYf17cjEUB7c4KrdRPjD9%2BBIQcVGqKlQdVU%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": true,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816371",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1349",
+          "secondaryLabel": "Course page",
+          "accent": "accent-red"
+        },
+        {
+          "id": "skills:29816571",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Gemini Image-to-Sheets Hack",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/i0pR%2B7Tzen%2Fa7hl1aaALnJWa7i%2FwynNrPjlSAy8NNr0%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816571",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1353",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816647",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: No-Code Sheets & Scripts",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/tFHDYs21GB3vIKs3CbzsWgGA6rbblpYgVCQbHVl2urQ%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816647",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1351",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816542",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Personalization with customized prompts",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/m%2B6yYGlaj28uJurNTdH2%2BIsQ3ImexaQU7goC10Voy%2Fc%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816542",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1366",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816554",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Poke Holes in Your Strategy",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/OVc4bx2z0hhgaE1r6pu6mOEDJ850ygTZT%2Ba6rZzWO%2FI%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816554",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1363",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816496",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: Prompting like a Pro with Google Workspace",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/rHeWbnS84%2BZwKQzbN8y88n6BU%2BK9nZ%2BoiGdTLup%2FDNI%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816496",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1365",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "skills:29816528",
+          "group": "ai-boost-bites",
+          "groupLabel": "AI Boost Bites",
+          "title": "AI Boost Bites: TL;DR with Gemini in Docs & Drive",
+          "issuer": "Google Skills",
+          "issued": "Nov 21, 2026",
+          "image": "https://cdn.qwiklabs.com/libcrhx3Vl6ZBeLIhYef5ToYTT1i0M9GHHcCk5ondK0%3D",
+          "initials": "AB",
+          "verified": false,
+          "archived": false,
+          "skills": [],
+          "primaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29816528",
+          "primaryLabel": "Open Google Skills badge",
+          "secondaryUrl": "https://www.skills.google/course_templates/1357",
+          "secondaryLabel": "Course page",
+          "accent": "accent-yellow"
+        },
+        {
+          "id": "credly:88863a8d-68f4-4e53-9091-6a5e22be0347",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Analyze Images with the Cloud Vision API",
+          "issuer": "Google Cloud",
+          "issued": "Nov 21, 2026",
+          "image": "https://images.credly.com/images/bb8edfd1-9d69-48a3-bf81-3ab830caf393/image.png",
+          "initials": "AI",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "API",
+            "Cloud Vision API",
+            "Image Processing"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/88863a8d-68f4-4e53-9091-6a5e22be0347",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29810029",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:9528c38f-2ebd-40fa-991a-73123d7188a7",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Explore Generative AI with the Vertex AI Gemini API",
+          "issuer": "Google Cloud",
+          "issued": "Nov 21, 2026",
+          "image": "https://images.credly.com/images/9ecc031b-5f5a-418d-8397-1612c0f40fce/image.png",
+          "initials": "EG",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "Gemini",
+            "Generative AI",
+            "Python",
+            "Vertex AI"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/9528c38f-2ebd-40fa-991a-73123d7188a7",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29812618",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:a3ed0161-bf9c-45cf-9b9f-d0b44481b25c",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Implement Speech and Language Solutions with Pre-trained APIs",
+          "issuer": "Google Cloud",
+          "issued": "Nov 21, 2026",
+          "image": "https://images.credly.com/images/1e28665a-38ab-4569-bdcb-706cbcbd9b63/blob",
+          "initials": "IS",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "Cloud Speech API",
+            "Speech Recognition",
+            "Speech Synthesis"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/a3ed0161-bf9c-45cf-9b9f-d0b44481b25c",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29806068",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:294291d9-1d3d-4d62-ac9f-f2839760a950",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Store, Process, and Manage Data on Google Cloud - Console",
+          "issuer": "Google Cloud",
+          "issued": "Nov 21, 2026",
+          "image": "https://images.credly.com/images/449ee94a-268c-4a6d-9983-0507fbdeaf46/image.png",
+          "initials": "SP",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "Cloud Functions",
+            "Cloud Storage",
+            "Google Cloud Compute",
+            "Image Processing"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/294291d9-1d3d-4d62-ac9f-f2839760a950",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29810515",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:81ee758f-cd67-42e2-9812-8f00bb5e2cfb",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Using the Google Cloud Speech API",
+          "issuer": "Google Cloud",
+          "issued": "Nov 21, 2026",
+          "image": "https://images.credly.com/images/2f0d66d4-9479-43e5-a101-42cda01123dc/image.png",
+          "initials": "UT",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "Cloud Speech API",
+            "Speech Recognition",
+            "Speech Synthesis"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/81ee758f-cd67-42e2-9812-8f00bb5e2cfb",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29811786",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "gdev:0:gdg-events",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "GDG Events",
+          "issuer": "Google Developer Program",
+          "issued": "Nov 15, 2026",
+          "image": null,
+          "initials": "GE",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Events"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "credly:6d47c0ba-cfe1-45b1-9ff5-f0db6cc198ce",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Orchestrate Multi-agent Workflows with Gemini Enterprise",
+          "issuer": "Google Cloud",
+          "issued": "Nov 7, 2026",
+          "image": "https://images.credly.com/images/951db2d7-4997-4b2a-89de-1a1297236e77/blob",
+          "initials": "OM",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "AI Agents",
+            "Gemini Enterprise",
+            "Multi-agents"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/6d47c0ba-cfe1-45b1-9ff5-f0db6cc198ce",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29486463",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:a423ec95-c7ce-4386-a0fb-d77d7cd9a5bb",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Deploy Multi-Agent Architectures",
+          "issuer": "Google Cloud",
+          "issued": "Nov 4, 2026",
+          "image": "https://images.credly.com/images/5b442afe-30bb-441f-a900-e78910db2116/blob",
+          "initials": "DM",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "AI Agents",
+            "Agent Development Kit",
+            "Authentication Protocols",
+            "Model Context Protocol"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/a423ec95-c7ce-4386-a0fb-d77d7cd9a5bb",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29409176",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:6ce1fdfb-bb28-4f1c-87bd-3b6c4f59fd70",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Engineer AI Agents with Agent Development Kit (ADK)",
+          "issuer": "Google Cloud",
+          "issued": "Nov 4, 2026",
+          "image": "https://images.credly.com/images/000655a5-3837-4c38-b906-2eb9c059ab36/blob",
+          "initials": "EA",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "AI Agents",
+            "Agent Development Kit",
+            "Large Language Models Fine-Tuning",
+            "Model Training"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/6ce1fdfb-bb28-4f1c-87bd-3b6c4f59fd70",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29398397",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:cc528b03-cdf3-4de0-9d76-23b31497a22d",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Develop AI-Powered Prototypes in Google AI Studio",
+          "issuer": "Google Cloud",
+          "issued": "Oct 29, 2026",
+          "image": "https://images.credly.com/images/0dc89ffa-b235-4298-93f9-e152b06a5166/blob",
+          "initials": "DA",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "Artificial General Intelligence",
+            "Artificial Intelligence Applications",
+            "Generative AI",
+            "Image Analysis"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/cc528b03-cdf3-4de0-9d76-23b31497a22d",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29209420",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:c3993b52-4f49-41e2-b1c8-5a85b8265279",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Manage Kubernetes in Google Cloud",
+          "issuer": "Google Cloud",
+          "issued": "Oct 29, 2026",
+          "image": "https://images.credly.com/images/20cd679d-43c3-460e-979a-8feba38eaba6/image.png",
+          "initials": "MK",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "Docker",
+            "GKE",
+            "Kubectl",
+            "Kubernetes"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/c3993b52-4f49-41e2-b1c8-5a85b8265279",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29210668",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:74735378-deb6-4dee-8427-33ff6ebbd6f3",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Share Data Using Google Data Cloud",
+          "issuer": "Google Cloud",
+          "issued": "Oct 29, 2026",
+          "image": "https://images.credly.com/images/b0e1da4e-e1c9-4201-9803-cf3389e1d0f9/image.png",
+          "initials": "SD",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "BigQuery",
+            "Data Analytics",
+            "Data Sharing"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/74735378-deb6-4dee-8427-33ff6ebbd6f3",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29216083",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:4958f0f2-2900-4963-9116-96bc79c96a5c",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Use Machine Learning APIs on Google Cloud",
+          "issuer": "Google Cloud",
+          "issued": "Oct 29, 2026",
+          "image": "https://images.credly.com/images/1d95accd-3e3d-466f-a432-5dceb4998fd1/image.png",
+          "initials": "UM",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "BigQuery",
+            "Cloud Natural Language API",
+            "Cloud Translation",
+            "Cloud Vision API"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/4958f0f2-2900-4963-9116-96bc79c96a5c",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29214058",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:39f4aa69-b231-46fa-b156-99bd67e96d08",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Build a Website on Google Cloud",
+          "issuer": "Google Cloud",
+          "issued": "Oct 26, 2026",
+          "image": "https://images.credly.com/images/cfcacbf1-1f76-40ad-be09-a5b057e31ebf/image.png",
+          "initials": "BA",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "Cloud Build",
+            "Cloud Run",
+            "Compute Engine",
+            "GKE"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/39f4aa69-b231-46fa-b156-99bd67e96d08",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29132563",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "gdev:6:code-wiki",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Code Wiki",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 22, 2026",
+          "image": null,
+          "initials": "CW",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Learning"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "gdev:5:gdg-on-campus-chandigarh-university-chandigarh-india-member",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "GDG on Campus Chandigarh University - Chandigarh, India Member",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 22, 2026",
+          "image": null,
+          "initials": "GO",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Community"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "gdev:4:google-cloud-nvidia-community-member",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Google Cloud & NVIDIA community member",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 22, 2026",
+          "image": null,
+          "initials": "GC",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Community"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "gdev:3:google-developer-group-discovery",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Google Developer Group discovery",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 22, 2026",
+          "image": null,
+          "initials": "GD",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Community"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "gdev:2:google-developer-group-on-campus-member",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Google Developer Group on Campus member",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 22, 2026",
+          "image": null,
+          "initials": "GD",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Community"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "gdev:1:google-maps-platform-innovators",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Google Maps Platform Innovators",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 22, 2026",
+          "image": null,
+          "initials": "GM",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Community"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "credly:705ebb8d-6380-462b-8eef-7a7f2b957e18",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Configure Service Accounts and IAM Roles for Google Cloud",
+          "issuer": "Google Cloud",
+          "issued": "Oct 21, 2026",
+          "image": "https://images.credly.com/images/374800df-53a7-407e-b660-1efa73da122a/image.png",
+          "initials": "CS",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "BigQuery",
+            "IAM",
+            "IAM Roles"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/705ebb8d-6380-462b-8eef-7a7f2b957e18",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29021667",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "credly:eb932161-8a95-462b-aceb-87fab92b8fb9",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "Create Your First Gemini Enterprise Application",
+          "issuer": "Google Cloud",
+          "issued": "Oct 21, 2026",
+          "image": "https://images.credly.com/images/3c923d13-42da-4765-995d-59f3030e042a/blob",
+          "initials": "CY",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "AI Agents",
+            "Enterprise Application",
+            "Gemini",
+            "Gemini Enterprise"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/eb932161-8a95-462b-aceb-87fab92b8fb9",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29023202",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "gdev:7:google-skills",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Google Skills",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 21, 2026",
+          "image": null,
+          "initials": "GS",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Learning"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "credly:d74f8c24-1541-4dbb-8aee-cd09d3ef579c",
+          "group": "cloud",
+          "groupLabel": "Google Cloud Skill Badge",
+          "title": "The Basics of Google Cloud Compute",
+          "issuer": "Google Cloud",
+          "issued": "Oct 21, 2026",
+          "image": "https://images.credly.com/images/7623fefd-ebbd-4d8f-a053-f41dca852d9e/image.png",
+          "initials": "TB",
+          "verified": true,
+          "archived": false,
+          "skills": [
+            "Compute Engine",
+            "Persistent Disks",
+            "Virtual Machines",
+            "Web Servers"
+          ],
+          "primaryUrl": "https://www.credly.com/badges/d74f8c24-1541-4dbb-8aee-cd09d3ef579c",
+          "primaryLabel": "Verify on Credly",
+          "secondaryUrl": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29020892",
+          "secondaryLabel": "Google Skills",
+          "accent": "accent-blue"
+        },
+        {
+          "id": "gdev:9:arcade-gear",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Arcade - GEAR",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 7, 2026",
+          "image": null,
+          "initials": "AG",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Program"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "gdev:8:gemini-agent-ready",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Gemini Agent Ready",
+          "issuer": "Google Developer Program",
+          "issued": "Oct 7, 2026",
+          "image": null,
+          "initials": "GA",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Learning"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        },
+        {
+          "id": "gdev:10:google-developer-program-premium-tier",
+          "group": "gdev",
+          "groupLabel": "Google Developer Program",
+          "title": "Google Developer Program premium tier",
+          "issuer": "Google Developer Program",
+          "issued": "Jun 5, 2026",
+          "image": null,
+          "initials": "GD",
+          "verified": false,
+          "archived": false,
+          "skills": [
+            "Program"
+          ],
+          "primaryUrl": "https://g.dev/ShivamKR12",
+          "primaryLabel": "View on g.dev",
+          "secondaryUrl": null,
+          "secondaryLabel": null,
+          "accent": "accent-green"
+        }
+      ];
+
+      /* =========================================================
+         STATE
+         ========================================================= */
+      const state = {
+        view: "home",
+        repoCat: "all",
+        repoQuery: "",
+        gameFilter: "all",
+        commFilter: "all",
+        hofQuery: "",
+        hofShowArchived: false
+      };
+
+      const VALID_VIEWS = ["home", "code", "games", "community", "about"];
+
+      /* =========================================================
+         RENDERERS
+         ========================================================= */
+      function renderRepos() {
+        const grid = document.getElementById("repoGrid");
+        const countEl = document.getElementById("repoCountLabel");
+        const q = state.repoQuery.trim().toLowerCase();
+
+        const filtered = REPOS.filter(function (repo) {
+          const catMatch = state.repoCat === "all" || (repo.categories && repo.categories.indexOf(state.repoCat) !== -1);
+          const topicsJoined = (repo.topics || []).join(" ").toLowerCase();
+          const textMatch = !q || (
+            repo.name.toLowerCase().includes(q) ||
+            repo.desc.toLowerCase().includes(q) ||
+            repo.lang.toLowerCase().includes(q) ||
+            repo.badge.toLowerCase().includes(q) ||
+            topicsJoined.includes(q)
+          );
+          return catMatch && textMatch;
+        });
+
+        countEl.textContent = filtered.length + " of " + REPOS.length + " curated repos shown";
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '<div class="empty-state">No repositories match "' + escapeHtml(state.repoQuery) + '". Try clearing the filter.</div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(function (repo) {
+          const isGreenBadge = repo.badge === "Merged PR" || repo.badge === "Live Pages" || repo.badge === "Live Docs";
+          const topicsHtml = (repo.topics && repo.topics.length)
+            ? '<div class="repo-topics">' + repo.topics.map(function (t) {
+                return '<span class="tag mono">' + escapeHtml(t) + '</span>';
+              }).join("") + '</div>'
+            : '';
+          const statsParts = [];
+          if (typeof repo.stars === "number") {
+            statsParts.push('<span>&#9733; ' + repo.stars + '</span>');
+          } else if (repo.starsText) {
+            statsParts.push('<span>' + escapeHtml(repo.starsText) + '</span>');
+          }
+          if (repo.forks && repo.forks > 0) {
+            statsParts.push('<span>' + repo.forks + (repo.forks === 1 ? ' fork' : ' forks') + '</span>');
+          }
+          if (repo.pagesUrl) {
+            statsParts.push('<a class="demo-link" href="' + repo.pagesUrl + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(repo.pagesLabel || "Live Demo") + '</a>');
+          }
+          return (
+            '<article class="project-card">' +
+              '<div>' +
+                '<div class="project-card-top">' +
+                  '<a class="project-name mono" href="' + repo.url + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(repo.name) + '</a>' +
+                  '<span class="project-badge' + (isGreenBadge ? ' pr' : '') + '">' + escapeHtml(repo.badge) + '</span>' +
+                '</div>' +
+                '<p class="project-desc">' + escapeHtml(repo.desc) + '</p>' +
+                topicsHtml +
+              '</div>' +
+              '<div class="project-footer">' +
+                '<span class="lang-dot-wrap"><span class="lang-dot" style="background-color:' + repo.langColor + ';"></span>' + escapeHtml(repo.lang) + '</span>' +
+                '<span class="repo-meta-right">' + statsParts.join("") + '</span>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join("");
+      }
+
+      function renderGames() {
+        const grid = document.getElementById("gamesGrid");
+        const countEl = document.getElementById("gameCountLabel");
+
+        const filtered = GAMES.filter(function (game) {
+          return state.gameFilter === "all" || game.filters.indexOf(state.gameFilter) !== -1;
+        });
+
+        countEl.textContent = "Showing " + filtered.length + (filtered.length === 1 ? " build" : " builds");
+
+        grid.innerHTML = filtered.map(function (game) {
+          const thumbHtml = game.coverUrl
+            ? '<div class="game-thumb-wrap"><img class="game-thumb-img" src="' + game.coverUrl + '" alt="' + escapeHtml(game.title) + ' cover screenshot" loading="lazy" decoding="async" ></div>'
+            : '';
+
+          const tagsHtml = game.platforms.map(function (p) {
+            return '<span class="tag">' + escapeHtml(p) + '</span>';
+          }).join("");
+
+          const devlogHtml = (game.devlogText && game.devlogUrl)
+            ? '<p class="game-devlog-note"><a href="' + game.devlogUrl + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(game.devlogText) + '</a></p>'
+            : '';
+
+          const secondaryLinks = [];
+          if (game.pagesUrl) {
+            secondaryLinks.push('<a class="game-src-link" href="' + game.pagesUrl + '" target="_blank" rel="noopener noreferrer">Pages</a>');
+          }
+          if (game.sourceUrl) {
+            secondaryLinks.push('<a class="game-src-link" href="' + game.sourceUrl + '" target="_blank" rel="noopener noreferrer">Code</a>');
+          }
+
+          return (
+            '<article class="game-card">' +
+              thumbHtml +
+              '<div class="game-body">' +
+                '<div>' +
+                  '<div class="game-title-row">' +
+                    '<h3 class="game-title">' + escapeHtml(game.title) + '</h3>' +
+                    '<span class="game-genre">' + escapeHtml(game.genre) + '</span>' +
+                  '</div>' +
+                  '<p class="game-desc">' + escapeHtml(game.desc) + '</p>' +
+                  devlogHtml +
+                '</div>' +
+                '<div>' +
+                  '<div class="game-tags">' + tagsHtml + '</div>' +
+                  '<div class="game-cta-row">' +
+                    '<span class="game-stats">' + game.stats + '</span>' +
+                    '<div class="game-actions-bar">' +
+                      '<span class="game-secondary-links">' + secondaryLinks.join("") + '</span>' +
+                      '<a class="itch-btn" href="' + game.url + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(game.ctaLabel) + '</a>' +
+                    '</div>' +
+                  '</div>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join("");
+      }
+
+      function renderCredentials() {
+        const grid = document.getElementById("credentialsGrid");
+        const countEl = document.getElementById("hofCountLabel");
+        const allBtn = document.getElementById("hofAllBtn");
+        const bitesBtn = document.getElementById("hofBitesBtn");
+        const q = state.hofQuery.trim().toLowerCase();
+
+        const pool = HALL_OF_FAME.filter(function (item) {
+          return state.hofShowArchived || !item.archived;
+        });
+
+        if (allBtn) {
+          allBtn.textContent = "All (" + pool.length + ")";
+        }
+        if (bitesBtn) {
+          const bitesCount = pool.filter(function (i) { return i.group === "ai-boost-bites"; }).length;
+          bitesBtn.textContent = "AI Boost Bites (" + bitesCount + ")";
+        }
+
+        const filtered = pool.filter(function (item) {
+          const groupMatch = state.commFilter === "all" || item.group === state.commFilter;
+          const skillsText = (item.skills || []).join(" ").toLowerCase();
+          const textMatch = !q || (
+            item.title.toLowerCase().includes(q) ||
+            item.issuer.toLowerCase().includes(q) ||
+            item.groupLabel.toLowerCase().includes(q) ||
+            item.issued.toLowerCase().includes(q) ||
+            skillsText.includes(q)
+          );
+          return groupMatch && textMatch;
+        });
+
+        if (countEl) {
+          countEl.textContent = filtered.length + " of " + pool.length + " shown";
+        }
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '<div class="empty-state">No badges match "' + escapeHtml(state.hofQuery) + '". Try clearing the filter or search.</div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(function (item) {
+          const mediaHtml = item.image
+            ? '<div class="hof-badge-media" data-initials="' + escapeHtml(item.initials) + '">' +
+                '<img class="hof-badge-img" src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.title) + ' badge" loading="lazy" decoding="async" referrerpolicy="no-referrer" />' +
+              '</div>'
+            : '<div class="hof-badge-media"><span class="hof-monogram mono">' + escapeHtml(item.initials) + '</span></div>';
+
+          const statusPills = [];
+          if (item.verified) {
+            statusPills.push('<span class="hof-verified-pill">Credly verified</span>');
+          }
+          if (item.archived) {
+            statusPills.push('<span class="hof-archived-pill">Archived</span>');
+          }
+          if (item.issued) {
+            statusPills.push('<span class="hof-date mono">' + escapeHtml(item.issued) + '</span>');
+          }
+
+          const skillsHtml = (item.skills && item.skills.length)
+            ? '<div class="hof-card-skills">' + item.skills.map(function (sk) {
+                return '<span class="tag">' + escapeHtml(sk) + '</span>';
+              }).join("") + '</div>'
+            : '';
+
+          const secondaryLinkHtml = (item.secondaryUrl && item.secondaryLabel)
+            ? '<a class="secondary" href="' + escapeHtml(item.secondaryUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(item.secondaryLabel) + '</a>'
+            : '<span class="mono" style="font-size:11.5px; color:var(--muted);">' + escapeHtml(item.groupLabel) + '</span>';
+
+          return (
+            '<article class="credential-card ' + item.accent + '">' +
+              '<div>' +
+                '<div class="hof-card-head">' +
+                  mediaHtml +
+                  '<div>' +
+                    '<div class="credential-issuer">' + escapeHtml(item.issuer) + '</div>' +
+                    '<h3 class="credential-title" style="margin-bottom:0;">' + escapeHtml(item.title) + '</h3>' +
+                  '</div>' +
+                '</div>' +
+                '<div class="hof-card-meta-row">' + statusPills.join("") + '</div>' +
+                skillsHtml +
+              '</div>' +
+              '<div class="hof-card-links">' +
+                secondaryLinkHtml +
+                '<a href="' + escapeHtml(item.primaryUrl) + '" target="_blank" rel="noopener noreferrer" style="font-weight:600;">' + escapeHtml(item.primaryLabel) + '</a>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join("");
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      /* =========================================================
+         VIEW SWITCHING & HISTORY ROUTING
+         ========================================================= */
+      const VIEW_TITLES = {
+        home: "Shivam Kumar (ShivamKR12) — Portfolio",
+        code: "Code & Open Source — Shivam Kumar (ShivamKR12)",
+        games: "Games & Interactive Builds — Shivam Kumar (ShivamKR12)",
+        community: "Google & Developer Community — Shivam Kumar (ShivamKR12)",
+        about: "About Me — Shivam Kumar (ShivamKR12)"
+      };
+
+      function closeMobileMenu(restoreFocus) {
+        const mobileNav = document.getElementById("mobileNav");
+        const mobileBtn = document.getElementById("mobileMenuBtn");
+        if (mobileNav && mobileBtn) {
+          const wasOpen = mobileNav.classList.contains("open");
+          mobileNav.classList.remove("open");
+          mobileBtn.setAttribute("aria-expanded", "false");
+          if (restoreFocus && wasOpen) {
+            mobileBtn.focus();
+          }
+        }
+      }
+
+      function setView(viewName, pushHistory) {
+        if (VALID_VIEWS.indexOf(viewName) === -1) {
+          viewName = "home";
+        }
+        state.view = viewName;
+        document.body.setAttribute("data-view", viewName);
+        document.title = VIEW_TITLES[viewName] || VIEW_TITLES.home;
+
+        document.querySelectorAll(".view-section").forEach(function (sec) {
+          sec.classList.toggle("active", sec.id === "view-" + viewName);
+        });
+
+        document.querySelectorAll(".nav-btn[data-nav]").forEach(function (btn) {
+          if (btn.getAttribute("data-nav") === viewName) {
+            btn.setAttribute("aria-current", "page");
+          } else {
+            btn.removeAttribute("aria-current");
+          }
+        });
+
+        closeMobileMenu(false);
+
+        if (pushHistory) {
+          const nextHash = "#" + viewName;
+          if (window.location.hash !== nextHash) {
+            try {
+              window.history.pushState({ view: viewName }, "", nextHash);
+            } catch (e) {
+              /* ignore in sandboxed frames */
+            }
+          }
+        }
+
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
+
+      /* =========================================================
+         EVENT LISTENERS
+         ========================================================= */
+      document.addEventListener("click", function (event) {
+        const navTarget = event.target.closest("[data-nav]");
+        if (navTarget) {
+          const targetView = navTarget.getAttribute("data-nav");
+          setView(targetView, true);
+          return;
+        }
+
+        const repoPill = event.target.closest("[data-repo-cat]");
+        if (repoPill) {
+          state.repoCat = repoPill.getAttribute("data-repo-cat");
+          document.querySelectorAll("#repoFilterPills .filter-pill").forEach(function (b) {
+            const isActive = b === repoPill;
+            b.classList.toggle("active", isActive);
+            b.setAttribute("aria-pressed", String(isActive));
+          });
+          renderRepos();
+          return;
+        }
+
+        const gamePill = event.target.closest("[data-game-filter]");
+        if (gamePill) {
+          state.gameFilter = gamePill.getAttribute("data-game-filter");
+          document.querySelectorAll("#gameFilterPills .filter-pill").forEach(function (b) {
+            const isActive = b === gamePill;
+            b.classList.toggle("active", isActive);
+            b.setAttribute("aria-pressed", String(isActive));
+          });
+          renderGames();
+          return;
+        }
+
+        const commPill = event.target.closest("[data-comm-filter]");
+        if (commPill) {
+          state.commFilter = commPill.getAttribute("data-comm-filter");
+          document.querySelectorAll("#communityFilterPills .filter-pill").forEach(function (b) {
+            const isActive = b === commPill;
+            b.classList.toggle("active", isActive);
+            b.setAttribute("aria-pressed", String(isActive));
+          });
+          renderCredentials();
+        }
+      });
+
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileNav = document.getElementById("mobileNav");
+      if (mobileMenuBtn && mobileNav) {
+        mobileMenuBtn.addEventListener("click", function () {
+          const isOpen = mobileNav.classList.toggle("open");
+          mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+      }
+
+      const repoSearchInput = document.getElementById("repoSearchInput");
+      if (repoSearchInput) {
+        repoSearchInput.addEventListener("input", function (event) {
+          state.repoQuery = event.target.value;
+          renderRepos();
+        });
+      }
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closeMobileMenu(true);
+          return;
+        }
+        const tag = event.target && event.target.tagName ? event.target.tagName.toLowerCase() : "";
+        if (tag === "input" || tag === "textarea" || event.metaKey || event.ctrlKey || event.altKey) {
+          return;
+        }
+        const keyMap = { "1": "home", "2": "code", "3": "games", "4": "community", "5": "about" };
+        if (keyMap[event.key]) {
+          setView(keyMap[event.key], true);
+        }
+      });
+
+      function syncViewFromLocation() {
+        const hash = window.location.hash.replace("#", "").toLowerCase();
+        setView(VALID_VIEWS.indexOf(hash) !== -1 ? hash : "home", false);
+      }
+
+      window.addEventListener("popstate", syncViewFromLocation);
+      window.addEventListener("hashchange", syncViewFromLocation);
+
+      /* =========================================================
+         INITIALIZE
+         ========================================================= */
+      function hideGhWidget(imgEl) {
+        const item = imgEl.closest(".gh-stat-item");
+        if (item) {
+          item.style.display = "none";
+        }
+        const grid = document.getElementById("ghStatsGrid");
+        if (grid) {
+          const visibleItems = Array.prototype.filter.call(
+            grid.querySelectorAll(".gh-stat-item"),
+            function (el) { return el.style.display !== "none"; }
+          );
+          if (visibleItems.length === 0) {
+            const block = document.getElementById("ghActivityBlock");
+            if (block) {
+              block.style.display = "none";
+            }
+          }
+        }
+      }
+
+      const ghStatsGridEl = document.getElementById("ghStatsGrid");
+      if (ghStatsGridEl) {
+        ghStatsGridEl.addEventListener("error", function (event) {
+          if (event.target && event.target.classList && event.target.classList.contains("gh-stat-img")) {
+            hideGhWidget(event.target);
+          }
+        }, true);
+        ghStatsGridEl.querySelectorAll(".gh-stat-img").forEach(function (img) {
+          if (img.complete && img.naturalWidth === 0) {
+            hideGhWidget(img);
+          }
+        });
+      }
+
+      const gamesGridEl = document.getElementById("gamesGrid");
+      if (gamesGridEl) {
+        gamesGridEl.addEventListener("error", function (event) {
+          if (event.target && event.target.classList && event.target.classList.contains("game-thumb-img")) {
+            const wrap = event.target.closest(".game-thumb-wrap");
+            if (wrap) {
+              wrap.style.display = "none";
+            }
+          }
+        }, true);
+      }
+
+      const hofSearchInput = document.getElementById("hofSearchInput");
+      if (hofSearchInput) {
+        hofSearchInput.addEventListener("input", function (event) {
+          state.hofQuery = event.target.value;
+          renderCredentials();
+        });
+      }
+
+      const hofShowArchived = document.getElementById("hofShowArchived");
+      if (hofShowArchived) {
+        hofShowArchived.addEventListener("change", function (event) {
+          state.hofShowArchived = Boolean(event.target.checked);
+          renderCredentials();
+        });
+      }
+
+      const credentialsGridEl = document.getElementById("credentialsGrid");
+      if (credentialsGridEl) {
+        credentialsGridEl.addEventListener("error", function (event) {
+          if (event.target && event.target.classList && event.target.classList.contains("hof-badge-img")) {
+            const mediaBox = event.target.closest(".hof-badge-media");
+            if (mediaBox) {
+              const initials = mediaBox.getAttribute("data-initials") || "GD";
+              mediaBox.innerHTML = '<span class="hof-monogram mono">' + escapeHtml(initials) + '</span>';
+            }
+          }
+        }, true);
+      }
+
+      const gameFilterAllBtn = document.getElementById("gameFilterAllBtn");
+      if (gameFilterAllBtn) {
+        gameFilterAllBtn.textContent = "All (" + GAMES.length + ")";
+      }
+
+      renderRepos();
+      renderGames();
+      renderCredentials();
+
+      syncViewFromLocation();
+    })();
+  </script>
+</body>
+</html>
