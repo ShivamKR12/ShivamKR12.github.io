@@ -5,7 +5,7 @@ window.PORTFOLIO_REPOS = {
     "public_repos": 136,
     "stars": 484,
     "forks": 12,
-    "pages_demos": 34
+    "pages_demos": 44
   },
   "repos": [
     {
@@ -412,9 +412,9 @@ window.PORTFOLIO_REPOS = {
         "space-shooter",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/Clash-in-Space-Web/",
+      "homepage": "https://shivamkr12.github.io/Clash-in-Space-Web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:21:06Z",
@@ -1805,8 +1805,8 @@ window.PORTFOLIO_REPOS = {
         "playcanvas",
         "webgl"
       ],
-      "has_pages": false,
-      "pages_url": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/First-Person-Shooter/",
       "homepage": null,
       "fork": false,
       "archived": false,
@@ -1874,9 +1874,9 @@ window.PORTFOLIO_REPOS = {
         "python",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/four-in-a-row-web/",
+      "homepage": "https://shivamkr12.github.io/four-in-a-row-web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:21:06Z",
@@ -1946,9 +1946,9 @@ window.PORTFOLIO_REPOS = {
         "python",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/fruit-ninja-web/",
+      "homepage": "https://shivamkr12.github.io/fruit-ninja-web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:20:55Z",
@@ -2528,9 +2528,9 @@ window.PORTFOLIO_REPOS = {
         "snake-game",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/Snake-Web/",
+      "homepage": "https://shivamkr12.github.io/Snake-Web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:21:00Z",
@@ -2598,9 +2598,9 @@ window.PORTFOLIO_REPOS = {
         "space-shooter",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/space-shooter-Web/",
+      "homepage": "https://shivamkr12.github.io/space-shooter-Web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:20:44Z",
@@ -2666,9 +2666,9 @@ window.PORTFOLIO_REPOS = {
         "space-invaders",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/Space-War-Web/",
+      "homepage": "https://shivamkr12.github.io/Space-War-Web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:20:40Z",
@@ -2711,9 +2711,9 @@ window.PORTFOLIO_REPOS = {
         "survival-game",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/Squirrel-Eat-Squirrel-Web/",
+      "homepage": "https://shivamkr12.github.io/Squirrel-Eat-Squirrel-Web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:20:38Z",
@@ -2756,9 +2756,9 @@ window.PORTFOLIO_REPOS = {
         "sokoban",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/Star-Pusher-Web/",
+      "homepage": "https://shivamkr12.github.io/Star-Pusher-Web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:19:38Z",
@@ -2894,9 +2894,9 @@ window.PORTFOLIO_REPOS = {
         "snake",
         "wasm"
       ],
-      "has_pages": false,
-      "pages_url": null,
-      "homepage": null,
+      "has_pages": true,
+      "pages_url": "https://shivamkr12.github.io/Wormy-Web/",
+      "homepage": "https://shivamkr12.github.io/Wormy-Web/",
       "fork": false,
       "archived": false,
       "pushed_at": "2026-11-20T19:20:15Z",
@@ -3024,7 +3024,7 @@ window.PORTFOLIO_REPOS = {
       "name": "ShivamKR12.github.io",
       "url": "https://github.com/ShivamKR12/ShivamKR12.github.io",
       "desc": "Personal portfolio of Shivam Kumar (ShivamKR12) - voxel engines, real-time graphics, games, AI tools, and developer communities.",
-      "lang": "HTML",
+      "lang": "JavaScript",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -3033,8 +3033,8 @@ window.PORTFOLIO_REPOS = {
       "homepage": "https://shivamkr12.github.io/",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-17T12:28:31Z",
-      "updated_at": "2026-12-17T11:49:25Z"
+      "pushed_at": "2026-12-17T13:20:19Z",
+      "updated_at": "2026-12-17T13:26:00Z"
     }
   ]
 };

@@ -2,17 +2,17 @@
    Regenerate with: python tools/achievements_manager.py sync */
 window.PORTFOLIO_ACHIEVEMENTS = {
   "schema": "portfolio-achievements/v1",
-  "generated_at": "2026-12-17T17:51:44+05:30",
+  "generated_at": "2026-12-17T12:28:26+00:00",
   "sources": {
     "google_skills": {
       "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f",
-      "fetched_at": "2026-12-17T17:51:44+05:30",
+      "fetched_at": "2026-12-17T12:28:26+00:00",
       "format": "server-rendered public profile HTML"
     },
     "credly": {
       "url": "https://www.credly.com/users/shivam-kumar.717423cd/badges/credly",
       "json_url": "https://www.credly.com/users/shivam-kumar.717423cd/badges.json",
-      "fetched_at": "2026-12-17T17:51:44+05:30",
+      "fetched_at": "2026-12-17T12:28:26+00:00",
       "format": "public badge wallet JSON"
     },
     "gdev": {

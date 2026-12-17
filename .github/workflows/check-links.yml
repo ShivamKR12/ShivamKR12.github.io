@@ -26,7 +26,6 @@ jobs:
             --exclude "linkedin.com"
             --exclude "leetcode.com"
             --exclude "hackerrank.com"
-            --exclude "gdg.community.dev"
             --exclude "skills.google/course_templates/"
             "./*.html" "./data/*.js"
           fail: true
