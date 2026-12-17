@@ -2,7 +2,7 @@
 window.PORTFOLIO_GAMES = {
   "totals": {
     "games": 23,
-    "views": 423,
+    "views": 425,
     "downloads": 83,
     "browser_embeds": 7
   },
@@ -31,7 +31,7 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/pydoom",
       "short_text": "The infamous first-person-shooter \"Doom\" made in python",
       "cover_url": "https://img.itch.zone/aW1nLzI1NjkyODE0LmpwZw==/315x250%23c/Na3T0L.jpg",
-      "views": 59,
+      "views": 60,
       "downloads": 11,
       "type": "default",
       "classification": "game",
@@ -193,7 +193,7 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/pong",
       "short_text": "The classic arcade game Pong, but with a modern look and experience",
       "cover_url": "https://img.itch.zone/aW1nLzI1Njg2NjczLnBuZw==/315x250%23c/drxt6V.png",
-      "views": 11,
+      "views": 12,
       "downloads": 1,
       "type": "html",
       "classification": "game",
