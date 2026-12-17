@@ -1796,3 +1796,52 @@ body[data-view="games"] .nav-btn[aria-current="page"] { border-color: #d93838; }
   font-weight: 500;
   color: var(--muted);
 }
+
+/* === LinkedIn Posts Surface === */
+body[data-view="posts"] {
+  --bg: #f3f6f8;
+  --surface: #ffffff;
+  --surface-hover: #eef3f8;
+  --border: #e6e9ec;
+  --border-strong: #c8cfd6;
+  --text: #1d2226;
+  --muted: #434649;
+  --accent: #0a66c2;
+  --accent-fg: #ffffff;
+  --link: #0a66c2;
+  --link-muted: #004182;
+  --tag-bg: #f3f6f8;
+  --tag-border: #dce2e6;
+  --tag-text: #434649;
+  --nav-active-bg: #e8f0fe;
+  --nav-active-text: #0a66c2;
+  --input-bg: #ffffff;
+  --plat-github: #238636;
+  --plat-itch: #d93838;
+  --plat-google: #1a73e8;
+  --plat-linkedin: #0a66c2;
+}
+body[data-view="posts"] .nav-btn[aria-current="page"] { border-color: #0a66c2; }
+.li-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #0a66c2;
+  color: #ffffff;
+  border: 1px solid #0a66c2;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.li-btn:hover { background-color: #004182; border-color: #004182; text-decoration: none; }
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+@media (max-width: 660px) {
+  .posts-grid { grid-template-columns: 1fr; }
+}

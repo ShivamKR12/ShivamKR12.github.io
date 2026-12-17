@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Posts — Shivam Kumar (ShivamKR12)</title>
+  <meta name="description" content="Weekly technical notes, project write-ups, learning resources, and campus updates shared on LinkedIn by Shivam Kumar (ShivamKR12)." />
+  <link rel="canonical" href="https://shivamkr12.github.io/posts.html" />
+  <!-- Favicon & Brand Icons -->
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-view="posts">
+  <main id="main-content" class="container" tabindex="-1">
+    <div class="gh-header-top">
+      <div>
+        <div class="eyebrow mono">linkedin.com/in/shivam-kumar-45783a430</div>
+        <h1 class="page-title">Posts &amp; Notes</h1>
+      </div>
+      <a class="li-btn" href="https://www.linkedin.com/in/shivam-kumar-45783a430/" target="_blank" rel="noopener noreferrer">
+        <svg class="platform-icon" aria-hidden="true"><use href="#ico-linkedin"/></svg><span>Follow on LinkedIn</span>
+      </a>
+    </div>
+
+    <p class="lead">
+      Weekly technical notes, project write-ups, learning resources, and campus updates I share on LinkedIn. Click any post to open it directly on LinkedIn and join the discussion.
+    </p>
+
+    <div class="filter-toolbar">
+      <div class="filter-pills" id="postTagPills" role="group" aria-label="Filter posts by topic"></div>
+      <input type="search" id="postSearchInput" class="search-input" placeholder="Search posts, topics..." aria-label="Search posts" />
+    </div>
+
+    <p class="section-sub" id="postCountLabel" aria-live="polite" style="margin-bottom:16px;"></p>
+    <div class="posts-grid" id="linkedinPostsGrid"></div>
+    <div class="load-more-wrap" id="postLoadMoreWrap" hidden>
+      <button type="button" class="btn-outline load-more-btn" id="postLoadMoreBtn">Show more</button>
+    </div>
+  </main>
+
+  <script src="data/posts.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/render.js"></script>
+</body>
+</html>

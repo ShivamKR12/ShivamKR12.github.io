@@ -9,6 +9,7 @@
     { id: "code", label: "Code", href: "code.html" },
     { id: "games", label: "Games", href: "games.html" },
     { id: "community", label: "Community", href: "community.html" },
+    { id: "posts", label: "Posts", href: "posts.html" },
     { id: "about", label: "About", href: "about.html" }
   ];
 

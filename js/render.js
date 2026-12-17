@@ -373,7 +373,114 @@
     render();
   }
 
+  /* ==================== POSTS PAGE (LINKEDIN) ==================== */
+  function initPostsPage() {
+    const grid = document.getElementById("linkedinPostsGrid");
+    const data = window.PORTFOLIO_POSTS;
+    if (!grid || !data || !Array.isArray(data.posts)) return;
+
+    const pillsEl = document.getElementById("postTagPills");
+    const searchEl = document.getElementById("postSearchInput");
+    const countEl = document.getElementById("postCountLabel");
+
+    const tagCounts = {};
+    data.posts.forEach((p) => (p.tags || []).forEach((t) => {
+      tagCounts[t] = (tagCounts[t] || 0) + 1;
+    }));
+    const topTags = Object.entries(tagCounts)
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 6)
+      .map(([t]) => t);
+
+    let activeTag = "all";
+    let query = "";
+    let visibleCount = PAGE_SIZE;
+    const updatePager = setupPager("postLoadMoreWrap", "postLoadMoreBtn", () => {
+      visibleCount += PAGE_SIZE;
+      render();
+    });
+
+    if (pillsEl) {
+      const pills = [{ key: "all", label: `All (${data.posts.length})` }]
+        .concat(topTags.map((t) => ({ key: t, label: `#${t}` })));
+      pillsEl.innerHTML = pills.map((p, i) =>
+        `<button type="button" class="filter-pill${i === 0 ? " active" : ""}" aria-pressed="${i === 0}" data-post-tag="${esc(p.key)}">${esc(p.label)}</button>`
+      ).join("");
+
+      pillsEl.querySelectorAll("[data-post-tag]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeTag = btn.getAttribute("data-post-tag");
+          visibleCount = PAGE_SIZE;
+          pillsEl.querySelectorAll(".filter-pill").forEach((b) => {
+            const on = b === btn;
+            b.classList.toggle("active", on);
+            b.setAttribute("aria-pressed", String(on));
+          });
+          render();
+        });
+      });
+    }
+
+    function render() {
+      const q = query.trim().toLowerCase();
+      const list = data.posts.filter((p) => {
+        const tagOk = activeTag === "all" || (p.tags || []).includes(activeTag);
+        if (!tagOk) return false;
+        if (!q) return true;
+        return (p.title + " " + p.excerpt + " " + (p.tags || []).join(" ")).toLowerCase().includes(q);
+      });
+
+      const shown = list.slice(0, visibleCount);
+      if (countEl) {
+        countEl.textContent = shown.length < list.length
+          ? `Showing ${shown.length} of ${list.length} posts`
+          : `Showing ${list.length} of ${data.posts.length} ${data.posts.length === 1 ? "post" : "posts"}`;
+      }
+      updatePager(shown.length, list.length);
+
+      if (!data.posts.length) {
+        grid.innerHTML = '<div class="empty-state">No LinkedIn posts published yet. Import your LinkedIn export or add a post with <code class="mono">tools/linkedin_posts.py</code>.</div>';
+        return;
+      }
+      if (!shown.length) {
+        grid.innerHTML = `<div class="empty-state">No posts match "${esc(query)}".</div>`;
+        return;
+      }
+
+      grid.innerHTML = shown.map((p) => {
+        const tags = (p.tags || []).slice(0, 4).map((t) => `<span class="tag">#${esc(t)}</span>`).join("");
+        const ext = p.shared_url
+          ? `<a class="game-src-link" href="${esc(p.shared_url)}" target="_blank" rel="noopener noreferrer">Attached Link</a>`
+          : "";
+        return `
+          <article class="project-card" style="border-top: 3px solid #0a66c2;">
+            <div>
+              <div class="project-card-top">
+                <h3 class="project-name" style="margin:0; color:var(--text);">${esc(p.title)}</h3>
+                <span class="mono" style="font-size:12px; color:var(--muted); white-space:nowrap;">${esc(p.date)}</span>
+              </div>
+              <p class="project-desc">${esc(p.excerpt)}</p>
+              ${tags ? `<div class="repo-topics">${tags}</div>` : ""}
+            </div>
+            <div class="project-footer">
+              <span>${p.featured ? '<span class="project-badge" style="border-color:#0a66c2; color:#0a66c2;">Pinned</span>' : (p.has_media ? '<span class="mono">Media post</span>' : "")}</span>
+              <span class="repo-meta-right">
+                ${ext}
+                <a class="li-btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">
+                  <svg class="platform-icon" aria-hidden="true"><use href="#ico-linkedin"/></svg><span>View on LinkedIn</span>
+                </a>
+              </span>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; visibleCount = PAGE_SIZE; render(); });
+    render();
+  }
+
   initCodePage();
   initGamesPage();
   initCommunityPage();
+  initPostsPage();
 })();
