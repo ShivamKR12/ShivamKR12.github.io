@@ -16,6 +16,17 @@
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  function initials(title) {
+    return String(title || "?")
+      .replace(/[^A-Za-z0-9 ]+/g, " ")
+      .trim()
+      .split(/\s+/)
+      .slice(0, 2)
+      .map((w) => w[0])
+      .join("")
+      .toUpperCase() || "?";
+  }
+
   function setupPager(wrapId, btnId, onShowMore) {
     const wrap = document.getElementById(wrapId);
     const btn = document.getElementById(btnId);
@@ -152,7 +163,15 @@
     grid.addEventListener("error", (e) => {
       if (e.target.classList.contains("game-thumb-img")) {
         const wrap = e.target.closest(".game-thumb-wrap");
-        if (wrap) wrap.style.display = "none";
+        if (!wrap) return;
+        wrap.classList.add("game-thumb-empty");
+        const fallback = document.createElement("span");
+        fallback.className = "game-thumb-fallback mono";
+        fallback.textContent = e.target.getAttribute("data-initials") || "?";
+        const note = document.createElement("span");
+        note.className = "game-thumb-note";
+        note.textContent = "No screenshot";
+        wrap.replaceChildren(fallback, note);
       }
     }, true);
 
@@ -177,9 +196,10 @@
       }
 
       grid.innerHTML = shown.map((g) => {
+        const mono = initials(g.title);
         const thumb = g.cover_url
-          ? `<div class="game-thumb-wrap"><img class="game-thumb-img" src="${esc(g.cover_url)}" alt="${esc(g.title)} cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
-          : "";
+          ? `<div class="game-thumb-wrap"><img class="game-thumb-img" src="${esc(g.cover_url)}" alt="${esc(g.title)} cover" data-initials="${esc(mono)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
+          : `<div class="game-thumb-wrap game-thumb-empty"><span class="game-thumb-fallback mono">${esc(mono)}</span><span class="game-thumb-note">No screenshot</span></div>`;
         const tags = (g.platforms || []).map((p) => `<span class="tag">${esc(p)}</span>`).join("");
         const cta = g.type === "html" ? "Play on itch.io" : "View on itch.io";
         return `
@@ -237,15 +257,16 @@
     let group = "all";
     let query = "";
     let showArchived = false;
+    let visibleCount = PAGE_SIZE;
+    const updatePager = setupPager("commLoadMoreWrap", "commLoadMoreBtn", () => {
+      visibleCount += PAGE_SIZE;
+      render();
+    });
 
     if (skillsEl && Array.isArray(hof.skill_highlights)) {
       skillsEl.innerHTML = hof.skill_highlights.slice(0, 12)
         .map((s) => `<span class="tag">${esc(s.name)} <strong style="color:var(--accent);">×${s.count}</strong></span>`)
         .join("");
-    }
-
-    function initials(title) {
-      return String(title || "?").replace(/[^A-Za-z0-9 ]+/g, " ").trim().split(/\s+/).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
     }
 
     grid.addEventListener("error", (e) => {
@@ -290,13 +311,19 @@
         return (item.title + " " + item.issuer + " " + (item.skills || []).join(" ")).toLowerCase().includes(q);
       });
 
-      if (countEl) countEl.textContent = `Showing ${list.length} achievements`;
-      if (!list.length) {
+      const shown = list.slice(0, visibleCount);
+      if (countEl) {
+        countEl.textContent = shown.length < list.length
+          ? `Showing ${shown.length} of ${list.length} achievements`
+          : `Showing ${list.length} ${list.length === 1 ? "achievement" : "achievements"}`;
+      }
+      updatePager(shown.length, list.length);
+      if (!shown.length) {
         grid.innerHTML = `<div class="empty-state">No achievements match "${esc(query)}".</div>`;
         return;
       }
 
-      grid.innerHTML = list.map((item) => {
+      grid.innerHTML = shown.map((item) => {
         const accent = item.group === "cloud" ? "accent-blue" : item.group === "gdev" ? "accent-green" : "accent-yellow";
         const mono = initials(item.title);
         const media = item.image
@@ -332,6 +359,7 @@
     document.querySelectorAll("#communityFilterPills .filter-pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         group = btn.getAttribute("data-comm-filter");
+        visibleCount = PAGE_SIZE;
         document.querySelectorAll("#communityFilterPills .filter-pill").forEach((b) => {
           const on = b === btn;
           b.classList.toggle("active", on);
@@ -341,7 +369,7 @@
       });
     });
     if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; visibleCount = PAGE_SIZE; render(); });
-    if (archivedEl) archivedEl.addEventListener("change", (e) => { showArchived = e.target.checked; render(); });
+    if (archivedEl) archivedEl.addEventListener("change", (e) => { showArchived = e.target.checked; visibleCount = PAGE_SIZE; render(); });
     render();
   }
 

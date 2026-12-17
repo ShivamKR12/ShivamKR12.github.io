@@ -2,17 +2,17 @@
    Regenerate with: python tools/achievements_manager.py sync */
 window.PORTFOLIO_ACHIEVEMENTS = {
   "schema": "portfolio-achievements/v1",
-  "generated_at": "2026-12-17T12:28:26+00:00",
+  "generated_at": "2026-12-17T19:31:31+05:30",
   "sources": {
     "google_skills": {
       "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f",
-      "fetched_at": "2026-12-17T12:28:26+00:00",
+      "fetched_at": "2026-12-17T19:31:31+05:30",
       "format": "server-rendered public profile HTML"
     },
     "credly": {
       "url": "https://www.credly.com/users/shivam-kumar.717423cd/badges/credly",
       "json_url": "https://www.credly.com/users/shivam-kumar.717423cd/badges.json",
-      "fetched_at": "2026-12-17T12:28:26+00:00",
+      "fetched_at": "2026-12-17T19:31:31+05:30",
       "format": "public badge wallet JSON"
     },
     "gdev": {
@@ -898,57 +898,68 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       {
         "name": "GDG Events",
         "issued": "2026-11-15",
-        "category": "Events"
+        "category": "Events",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/member/badge.svg"
       },
       {
         "name": "Google Maps Platform Innovators",
         "issued": "2026-10-22",
-        "category": "Community"
+        "category": "Community",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/innovators/maps/badge.svg"
       },
       {
         "name": "Google Developer Group on Campus member",
         "issued": "2026-10-22",
-        "category": "Community"
+        "category": "Community",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/GDGoC/member/badge.svg"
       },
       {
         "name": "Google Developer Group discovery",
         "issued": "2026-10-22",
-        "category": "Community"
+        "category": "Community",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/discovery/badge.svg"
       },
       {
         "name": "Google Cloud & NVIDIA community member",
         "issued": "2026-10-22",
-        "category": "Community"
+        "category": "Community",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/nvidia-developer/badge.svg"
       },
       {
         "name": "GDG on Campus Chandigarh University - Chandigarh, India Member",
         "issued": "2026-10-22",
-        "category": "Community"
+        "category": "Community",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/chapter/badge.svg"
       },
       {
         "name": "Code Wiki",
         "issued": "2026-10-22",
-        "category": "Learning"
+        "category": "Learning",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/sdlcagents/gca-agents/badge.svg"
       },
       {
         "name": "Google Skills",
         "issued": "2026-10-21",
-        "category": "Learning"
+        "category": "Learning",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/skillsboost/earned-badge/badge.svg"
       },
       {
         "name": "Gemini Agent Ready",
         "issued": "2026-10-07",
-        "category": "Learning"
+        "category": "Learning",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gear/badge.svg"
       },
       {
         "name": "Arcade - GEAR",
         "issued": "2026-10-07",
-        "category": "Program"
+        "category": "Program",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gear/arcade/badge.png"
       },
       {
         "name": "Google Developer Program premium tier",
         "issued": "2026-06-05",
-        "category": "Program"
+        "category": "Program",
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/innovators/cloud/innovators_plus/badge.svg"
       }
     ],
     "totals": {
@@ -1679,8 +1690,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "GDG Events",
         "issuer": "Google Developer Program",
         "issued": "2026-11-15",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/member/badge.svg",
+        "image_alt": "GDG Events badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -1920,8 +1931,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Code Wiki",
         "issuer": "Google Developer Program",
         "issued": "2026-10-22",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/sdlcagents/gca-agents/badge.svg",
+        "image_alt": "Code Wiki badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -1941,8 +1952,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "GDG on Campus Chandigarh University - Chandigarh, India Member",
         "issuer": "Google Developer Program",
         "issued": "2026-10-22",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/chapter/badge.svg",
+        "image_alt": "GDG on Campus Chandigarh University - Chandigarh, India Member badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -1962,8 +1973,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Google Cloud & NVIDIA community member",
         "issuer": "Google Developer Program",
         "issued": "2026-10-22",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/nvidia-developer/badge.svg",
+        "image_alt": "Google Cloud & NVIDIA community member badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -1983,8 +1994,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Google Developer Group discovery",
         "issuer": "Google Developer Program",
         "issued": "2026-10-22",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/discovery/badge.svg",
+        "image_alt": "Google Developer Group discovery badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -2004,8 +2015,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Google Developer Group on Campus member",
         "issuer": "Google Developer Program",
         "issued": "2026-10-22",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/GDGoC/member/badge.svg",
+        "image_alt": "Google Developer Group on Campus member badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -2025,8 +2036,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Google Maps Platform Innovators",
         "issuer": "Google Developer Program",
         "issued": "2026-10-22",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/innovators/maps/badge.svg",
+        "image_alt": "Google Maps Platform Innovators badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -2099,8 +2110,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Google Skills",
         "issuer": "Google Developer Program",
         "issued": "2026-10-21",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/skillsboost/earned-badge/badge.svg",
+        "image_alt": "Google Skills badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -2147,8 +2158,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Arcade - GEAR",
         "issuer": "Google Developer Program",
         "issued": "2026-10-07",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gear/arcade/badge.png",
+        "image_alt": "Arcade - GEAR badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -2168,8 +2179,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Gemini Agent Ready",
         "issuer": "Google Developer Program",
         "issued": "2026-10-07",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gear/badge.svg",
+        "image_alt": "Gemini Agent Ready badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,
@@ -2189,8 +2200,8 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "title": "Google Developer Program premium tier",
         "issuer": "Google Developer Program",
         "issued": "2026-06-05",
-        "image": null,
-        "image_alt": null,
+        "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/innovators/cloud/innovators_plus/badge.svg",
+        "image_alt": "Google Developer Program premium tier badge",
         "primary_url": "https://g.dev/ShivamKR12",
         "primary_label": "View on g.dev",
         "secondary_url": null,

@@ -21,57 +21,68 @@
     {
       "name": "GDG Events",
       "issued": "2026-11-15",
-      "category": "Events"
+      "category": "Events",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/member/badge.svg"
     },
     {
       "name": "GDG on Campus Chandigarh University - Chandigarh, India Member",
       "issued": "2026-10-22",
-      "category": "Community"
+      "category": "Community",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/chapter/badge.svg"
     },
     {
       "name": "Google Developer Group on Campus member",
       "issued": "2026-10-22",
-      "category": "Community"
+      "category": "Community",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/GDGoC/member/badge.svg"
     },
     {
       "name": "Google Developer Group discovery",
       "issued": "2026-10-22",
-      "category": "Community"
+      "category": "Community",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/discovery/badge.svg"
     },
     {
       "name": "Google Cloud & NVIDIA community member",
       "issued": "2026-10-22",
-      "category": "Community"
+      "category": "Community",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/nvidia-developer/badge.svg"
     },
     {
       "name": "Google Maps Platform Innovators",
       "issued": "2026-10-22",
-      "category": "Community"
+      "category": "Community",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/innovators/maps/badge.svg"
     },
     {
       "name": "Code Wiki",
       "issued": "2026-10-22",
-      "category": "Learning"
+      "category": "Learning",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/sdlcagents/gca-agents/badge.svg"
     },
     {
       "name": "Google Skills",
       "issued": "2026-10-21",
-      "category": "Learning"
+      "category": "Learning",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/skillsboost/earned-badge/badge.svg"
     },
     {
       "name": "Arcade - GEAR",
       "issued": "2026-10-07",
-      "category": "Program"
+      "category": "Program",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gear/arcade/badge.png"
     },
     {
       "name": "Gemini Agent Ready",
       "issued": "2026-10-07",
-      "category": "Learning"
+      "category": "Learning",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/gear/badge.svg"
     },
     {
       "name": "Google Developer Program premium tier",
       "issued": "2026-06-05",
-      "category": "Program"
+      "category": "Program",
+      "image": "https://www.gstatic.com/googledevelopers/profile/badges/community/innovators/cloud/innovators_plus/badge.svg"
     }
   ]
 }
