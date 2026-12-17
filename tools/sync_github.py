@@ -1,5 +1,6 @@
 # tools/sync_github.py
 
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
@@ -8,12 +9,13 @@ import requests
 USERNAME = "ShivamKR12"
 OUTPUT_PATH = Path("data/repos.js")
 API_URL = f"https://api.github.com/users/{USERNAME}/repos"
+USER_AGENT = f"{USERNAME}-portfolio-sync"
 
 
 def fetch_repos() -> list[dict]:
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": f"{USERNAME}-portfolio-sync",
+        "User-Agent": USER_AGENT,
     }
     token = os.getenv("GITHUB_TOKEN")
     if token:
@@ -38,36 +40,78 @@ def fetch_repos() -> list[dict]:
     return repos
 
 
+def is_live(url: str | None) -> bool:
+    if not url:
+        return False
+    headers = {"User-Agent": USER_AGENT}
+    try:
+        r = requests.head(url, headers=headers, allow_redirects=True, timeout=10)
+        if r.status_code == 405:
+            r = requests.get(url, headers=headers, allow_redirects=True, stream=True, timeout=10)
+        return r.status_code < 400
+    except requests.RequestException:
+        return False
+
+
 def build_payload(raw_repos: list[dict]) -> dict:
     items = []
     total_stars = 0
     total_forks = 0
     pages_count = 0
 
+    candidates: list[dict] = []
+    urls_to_check: set[str] = set()
+
     for repo in raw_repos:
         if repo.get("private"):
             continue
 
-        stars = int(repo.get("stargazers_count", 0))
-        forks = int(repo.get("forks_count", 0))
-        has_pages = bool(repo.get("has_pages", False))
         name = repo["name"]
-
-        total_stars += stars
-        total_forks += forks
-        if has_pages:
-            pages_count += 1
-
+        has_pages = bool(repo.get("has_pages", False))
         pages_url = None
         if has_pages:
             if name.lower() == f"{USERNAME.lower()}.github.io":
                 pages_url = f"https://{USERNAME.lower()}.github.io/"
             else:
                 pages_url = f"https://{USERNAME.lower()}.github.io/{name}/"
+            urls_to_check.add(pages_url)
+
+        homepage = (repo.get("homepage") or "").strip() or None
+        if homepage and "shivamkr12.github.io" in homepage.lower():
+            urls_to_check.add(homepage)
+
+        candidates.append({"repo": repo, "pages_url": pages_url, "homepage": homepage})
+
+    live_map: dict[str, bool] = {}
+    if urls_to_check:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            sorted_urls = sorted(urls_to_check)
+            for url, ok in zip(sorted_urls, pool.map(is_live, sorted_urls)):
+                live_map[url] = ok
+
+    for entry in candidates:
+        repo = entry["repo"]
+        stars = int(repo.get("stargazers_count", 0))
+        forks = int(repo.get("forks_count", 0))
+        has_pages = bool(repo.get("has_pages", False))
+        pages_url = entry["pages_url"]
+        homepage = entry["homepage"]
+
+        if pages_url and not live_map.get(pages_url, False):
+            pages_url = None
+            has_pages = False
+
+        if homepage and "shivamkr12.github.io" in homepage.lower() and not live_map.get(homepage, False):
+            homepage = None
+
+        total_stars += stars
+        total_forks += forks
+        if has_pages:
+            pages_count += 1
 
         items.append(
             {
-                "name": name,
+                "name": repo["name"],
                 "url": repo["html_url"],
                 "desc": (repo.get("description") or "").strip(),
                 "lang": repo.get("language") or "Other",
@@ -76,7 +120,7 @@ def build_payload(raw_repos: list[dict]) -> dict:
                 "topics": sorted(repo.get("topics") or []),
                 "has_pages": has_pages,
                 "pages_url": pages_url,
-                "homepage": (repo.get("homepage") or "").strip() or None,
+                "homepage": homepage,
                 "fork": bool(repo.get("fork", False)),
                 "archived": bool(repo.get("archived", False)),
                 "pushed_at": repo.get("pushed_at"),

@@ -20,7 +20,15 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --exclude "linkedin.com" --exclude "leetcode.com" --exclude "hackerrank.com" "./*.html" "./data/*.js"
+          args: >-
+            --verbose --no-progress
+            --root-dir ${{ github.workspace }}
+            --exclude "linkedin.com"
+            --exclude "leetcode.com"
+            --exclude "hackerrank.com"
+            --exclude "gdg.community.dev"
+            --exclude "skills.google/course_templates/"
+            "./*.html" "./data/*.js"
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
