@@ -16,15 +16,19 @@
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  function safeUrl(value) {
+    if (typeof value !== "string") return null;
+    const trimmed = value.trim();
+    return /^https?:\/\//i.test(trimmed) ? trimmed : null;
+  }
+
   function initials(title) {
-    return String(title || "?")
+    const stop = /^(with|and|the|of|for|in|to|a|an|on|using|your)$/i;
+    const words = String(title || "")
       .replace(/[^A-Za-z0-9 ]+/g, " ")
-      .trim()
       .split(/\s+/)
-      .slice(0, 2)
-      .map((w) => w[0])
-      .join("")
-      .toUpperCase() || "?";
+      .filter((w) => w && !stop.test(w));
+    return (words.slice(0, 2).map((w) => w[0]).join("") || "?").toUpperCase();
   }
 
   function setupPager(wrapId, btnId, onShowMore) {
@@ -76,7 +80,7 @@
     function render() {
       const q = query.trim().toLowerCase();
       let list = data.repos.filter((r) => {
-        if (activeCat === "top" && !q) return r.stars >= 3 || r.has_pages;
+        if (activeCat === "top") return r.stars >= 3 || r.has_pages;
         if (activeCat === "pages") return r.has_pages;
         if (activeCat === "original") return !r.fork;
         return true;
@@ -102,14 +106,19 @@
       grid.innerHTML = shown.map((r) => {
         const dot = LANG_COLORS[r.lang] || LANG_COLORS.Other;
         const topics = (r.topics || []).slice(0, 4).map((t) => `<span class="tag mono">${esc(t)}</span>`).join("");
-        const pages = r.pages_url
-          ? `<a class="demo-link" href="${esc(r.pages_url)}" target="_blank" rel="noopener noreferrer">Live Pages</a>`
+        const repoUrl = safeUrl(r.url);
+        const pagesUrl = safeUrl(r.pages_url);
+        const pages = pagesUrl
+          ? `<a class="demo-link" href="${esc(pagesUrl)}" target="_blank" rel="noopener noreferrer">Live Pages</a>`
           : "";
+        const titleHtml = repoUrl
+          ? `<a class="project-name mono" href="${esc(repoUrl)}" target="_blank" rel="noopener noreferrer">${esc(r.name)}</a>`
+          : `<span class="project-name mono">${esc(r.name)}</span>`;
         return `
           <article class="project-card">
             <div>
               <div class="project-card-top">
-                <a class="project-name mono" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.name)}</a>
+                ${titleHtml}
                 ${r.has_pages ? '<span class="project-badge pr">Pages</span>' : ""}
               </div>
               <p class="project-desc">${esc(r.desc || "No description provided.")}</p>
@@ -197,11 +206,16 @@
 
       grid.innerHTML = shown.map((g) => {
         const mono = initials(g.title);
-        const thumb = g.cover_url
-          ? `<div class="game-thumb-wrap"><img class="game-thumb-img" src="${esc(g.cover_url)}" alt="${esc(g.title)} cover" data-initials="${esc(mono)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
+        const coverSrc = safeUrl(g.cover_url);
+        const gameUrl = safeUrl(g.url);
+        const thumb = coverSrc
+          ? `<div class="game-thumb-wrap"><img class="game-thumb-img" src="${esc(coverSrc)}" alt="${esc(g.title)} cover" data-initials="${esc(mono)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
           : `<div class="game-thumb-wrap game-thumb-empty"><span class="game-thumb-fallback mono">${esc(mono)}</span><span class="game-thumb-note">No screenshot</span></div>`;
         const tags = (g.platforms || []).map((p) => `<span class="tag">${esc(p)}</span>`).join("");
         const cta = g.type === "html" ? "Play on itch.io" : "View on itch.io";
+        const ctaLink = gameUrl
+          ? `<a class="itch-btn" href="${esc(gameUrl)}" target="_blank" rel="noopener noreferrer">${cta}</a>`
+          : "";
         return `
           <article class="game-card">
             ${thumb}
@@ -219,7 +233,7 @@
                   <span class="game-stats">${g.views} views · ${g.downloads} downloads</span>
                   <div class="game-actions-bar">
                     <span></span>
-                    <a class="itch-btn" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${cta}</a>
+                    ${ctaLink}
                   </div>
                 </div>
               </div>
@@ -254,7 +268,8 @@
     const countEl = document.getElementById("commCountLabel");
     const searchEl = document.getElementById("commSearchInput");
     const archivedEl = document.getElementById("commArchivedToggle");
-    let group = "all";
+    const pillBtns = document.querySelectorAll("#communityFilterPills .filter-pill");
+    let group = "cloud";
     let query = "";
     let showArchived = false;
     let visibleCount = PAGE_SIZE;
@@ -270,42 +285,30 @@
     }
 
     grid.addEventListener("error", (e) => {
-      if (e.target.tagName !== "IMG") return;
-      const media = e.target.closest(".hof-media");
-      if (!media) return;
+      const img = e.target;
+      if (!img || img.tagName !== "IMG") return;
+      const wrap = img.closest(".hof-media");
+      if (!wrap) return;
       const mono = document.createElement("span");
       mono.className = "hof-monogram";
-      mono.textContent = e.target.getAttribute("data-initials") || "?";
-      media.replaceChildren(mono);
+      mono.setAttribute("aria-hidden", "true");
+      mono.textContent = img.getAttribute("data-initials") || "?";
+      wrap.replaceChildren(mono);
     }, true);
 
-    function updatePillCounts() {
-      const pool = (hof.items || []).filter((item) => showArchived || !item.archived);
-      const counts = {
-        all: pool.length,
-        cloud: pool.filter((i) => i.group === "cloud").length,
-        "ai-boost-bites": pool.filter((i) => i.group === "ai-boost-bites").length,
-        gdev: pool.filter((i) => i.group === "gdev").length
-      };
-      const labels = {
-        all: "All",
-        cloud: "Google Cloud",
-        "ai-boost-bites": "AI Boost Bites",
-        gdev: "Developer Program"
-      };
-      document.querySelectorAll("#communityFilterPills .filter-pill").forEach((btn) => {
-        const key = btn.getAttribute("data-comm-filter");
-        if (key && labels[key]) {
-          btn.textContent = `${labels[key]} (${counts[key] ?? 0})`;
-        }
-      });
-    }
-
     function render() {
-      updatePillCounts();
+      const universe = (hof.items || []).filter((item) => showArchived || !item.archived);
+      pillBtns.forEach((btn) => {
+        const key = btn.getAttribute("data-comm-filter");
+        const label = btn.getAttribute("data-label") || key;
+        const n = key === "all"
+          ? universe.length
+          : universe.filter((item) => item.group === key).length;
+        btn.textContent = `${label} (${n})`;
+      });
+
       const q = query.trim().toLowerCase();
-      const list = (hof.items || []).filter((item) => {
-        if (!showArchived && item.archived) return false;
+      const list = universe.filter((item) => {
         if (group !== "all" && item.group !== group) return false;
         if (!q) return true;
         return (item.title + " " + item.issuer + " " + (item.skills || []).join(" ")).toLowerCase().includes(q);
@@ -314,22 +317,26 @@
       const shown = list.slice(0, visibleCount);
       if (countEl) {
         countEl.textContent = shown.length < list.length
-          ? `Showing ${shown.length} of ${list.length} achievements`
-          : `Showing ${list.length} ${list.length === 1 ? "achievement" : "achievements"}`;
+          ? `Showing ${shown.length} of ${list.length} matching badges (${universe.length}${showArchived ? " total" : " active"})`
+          : `Showing ${list.length} of ${universe.length}${showArchived ? " achievements" : " active achievements"}`;
       }
       updatePager(shown.length, list.length);
       if (!shown.length) {
-        grid.innerHTML = `<div class="empty-state">No achievements match "${esc(query)}".</div>`;
+        grid.innerHTML = `<div class="empty-state">No badges match the current filter and search.</div>`;
         return;
       }
 
       grid.innerHTML = shown.map((item) => {
         const accent = item.group === "cloud" ? "accent-blue" : item.group === "gdev" ? "accent-green" : "accent-yellow";
-        const mono = initials(item.title);
-        const media = item.image
-          ? `<div class="hof-media"><img src="${esc(item.image)}" alt="" data-initials="${esc(mono)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
-          : `<div class="hof-media"><span class="hof-monogram">${esc(mono)}</span></div>`;
+        const imgSrc = safeUrl(item.image);
+        const primaryUrl = safeUrl(item.primary_url);
+        const secondaryUrl = safeUrl(item.secondary_url);
+        const monoText = esc(initials(item.title));
+        const media = imgSrc
+          ? `<div class="hof-media"><img src="${esc(imgSrc)}" data-initials="${monoText}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
+          : `<div class="hof-media"><span class="hof-monogram" aria-hidden="true">${monoText}</span></div>`;
         const skills = (item.skills || []).slice(0, 3).map((s) => `<span class="tag">${esc(s)}</span>`).join("");
+        const archivedPill = item.archived ? '<span class="tag">Archived</span>' : "";
         return `
           <article class="credential-card ${accent}">
             <div>
@@ -342,25 +349,26 @@
               </div>
               <div style="margin-top:10px; display:flex; flex-wrap:wrap; gap:6px;">
                 ${item.verified ? '<span class="pill-verified">Credly verified</span>' : ""}
+                ${archivedPill}
                 ${skills}
               </div>
             </div>
             <div class="credential-footer">
               <span class="mono" style="color:var(--muted); font-size:12px;">${esc(item.issued)}</span>
               <span style="display:inline-flex; gap:10px;">
-                ${item.secondary_url ? `<a href="${esc(item.secondary_url)}" target="_blank" rel="noopener noreferrer" style="color:var(--muted);">${esc(item.secondary_label)}</a>` : ""}
-                <a href="${esc(item.primary_url)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;">${esc(item.primary_label)}</a>
+                ${secondaryUrl ? `<a href="${esc(secondaryUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--muted);">${esc(item.secondary_label)}</a>` : ""}
+                ${primaryUrl ? `<a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;">${esc(item.primary_label)}</a>` : ""}
               </span>
             </div>
           </article>`;
       }).join("");
     }
 
-    document.querySelectorAll("#communityFilterPills .filter-pill").forEach((btn) => {
+    pillBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         group = btn.getAttribute("data-comm-filter");
         visibleCount = PAGE_SIZE;
-        document.querySelectorAll("#communityFilterPills .filter-pill").forEach((b) => {
+        pillBtns.forEach((b) => {
           const on = b === btn;
           b.classList.toggle("active", on);
           b.setAttribute("aria-pressed", String(on));
@@ -449,8 +457,13 @@
 
       grid.innerHTML = shown.map((p) => {
         const tags = (p.tags || []).slice(0, 4).map((t) => `<span class="tag">#${esc(t)}</span>`).join("");
-        const ext = p.shared_url
-          ? `<a class="game-src-link" href="${esc(p.shared_url)}" target="_blank" rel="noopener noreferrer">Attached Link</a>`
+        const sharedUrl = safeUrl(p.shared_url);
+        const postUrl = safeUrl(p.url);
+        const ext = sharedUrl
+          ? `<a class="game-src-link" href="${esc(sharedUrl)}" target="_blank" rel="noopener noreferrer">Attached Link</a>`
+          : "";
+        const liLink = postUrl
+          ? `<a class="li-btn" href="${esc(postUrl)}" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-linkedin"/></svg><span>View on LinkedIn</span></a>`
           : "";
         return `
           <article class="project-card" style="border-top: 3px solid #0a66c2;">
@@ -466,9 +479,7 @@
               <span>${p.featured ? '<span class="project-badge" style="border-color:#0a66c2; color:#0a66c2;">Pinned</span>' : (p.has_media ? '<span class="mono">Media post</span>' : "")}</span>
               <span class="repo-meta-right">
                 ${ext}
-                <a class="li-btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">
-                  <svg class="platform-icon" aria-hidden="true"><use href="#ico-linkedin"/></svg><span>View on LinkedIn</span>
-                </a>
+                ${liLink}
               </span>
             </div>
           </article>`;

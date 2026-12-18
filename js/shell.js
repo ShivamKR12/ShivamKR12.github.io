@@ -60,9 +60,9 @@
           <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
         </div>
       </div>
-      <div class="mobile-nav" id="mobileNav">
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
         <ul class="mobile-nav-list">${navLinksHtml()}</ul>
-      </div>
+      </nav>
     </header>
   `);
 
@@ -104,6 +104,9 @@
   const R = window.PORTFOLIO_REPOS && window.PORTFOLIO_REPOS.totals;
   const G = window.PORTFOLIO_GAMES && window.PORTFOLIO_GAMES.totals;
   const A = window.PORTFOLIO_ACHIEVEMENTS;
+  const gs = A && A.google_skills;
+  const hofTotals = A && A.hall_of_fame && A.hall_of_fame.totals;
+
   const statMap = {
     "gh-repos": R && R.public_repos,
     "gh-stars": R && R.stars,
@@ -113,10 +116,17 @@
     "itch-views": G && G.views,
     "itch-downloads": G && G.downloads,
     "itch-embeds": G && G.browser_embeds,
-    "skills-badges": A && A.google_skills && A.google_skills.totals.earned,
-    "skills-points": A && A.google_skills && A.google_skills.profile.points.toLocaleString("en-US"),
-    "credly-badges": A && A.hall_of_fame && A.hall_of_fame.totals.google_cloud_verified_on_credly,
-    "gdev-badges": A && A.hall_of_fame && A.hall_of_fame.totals.developer_program_badges
+    "skills-badges": gs && gs.totals && gs.totals.earned,
+    "skills-active": gs && gs.totals && gs.totals.active,
+    "skills-ai-bites": gs && gs.totals && gs.totals.ai_boost_bites,
+    "skills-points": gs && gs.profile && gs.profile.points != null
+      ? gs.profile.points.toLocaleString("en-US")
+      : undefined,
+    "skills-league": gs && gs.profile && gs.profile.league,
+    "credly-badges": hofTotals && hofTotals.google_cloud_verified_on_credly,
+    "gdev-badges": hofTotals && hofTotals.developer_program_badges,
+    "hof-total": hofTotals && hofTotals.distinct_achievements,
+    "hof-active": hofTotals && hofTotals.active
   };
   document.querySelectorAll("[data-stat]").forEach((el) => {
     const val = statMap[el.getAttribute("data-stat")];

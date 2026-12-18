@@ -4,16 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shivam Kumar (ShivamKR12) — Portfolio</title>
-  <meta name="description" content="Personal portfolio of Shivam Kumar (ShivamKR12) — B.E. CSE student at Chandigarh University exploring voxel engines, real-time graphics, cross-platform games, AI tools, and Google Cloud." />
+  <meta name="description" content="Personal portfolio of Shivam Kumar (ShivamKR12) — B.E. CSE student at Chandigarh University building voxel engines, real-time graphics, cross-platform games, AI tools, and Google Cloud projects." />
   <link rel="canonical" href="https://shivamkr12.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Shivam Kumar (ShivamKR12) — Portfolio" />
-  <meta property="og:description" content="B.E. Computer Science &amp; Engineering student at Chandigarh University exploring voxel engines, real-time graphics, cross-platform games, AI tools, and developer communities." />
+  <meta property="og:description" content="B.E. Computer Science &amp; Engineering student at Chandigarh University building voxel engines, real-time graphics, cross-platform games, AI tools, and developer community projects." />
   <meta property="og:url" content="https://shivamkr12.github.io/" />
   <meta property="og:site_name" content="Shivam Kumar (ShivamKR12)" />
+  <meta property="og:image" content="https://shivamkr12.github.io/android-chrome-512x512.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Shivam Kumar (ShivamKR12) — Portfolio" />
   <meta name="twitter:description" content="Voxel engines, real-time graphics, cross-platform games, AI tools, and developer communities." />
+  <meta name="twitter:image" content="https://shivamkr12.github.io/android-chrome-512x512.png" />
   <!-- Favicon & Brand Icons -->
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
@@ -28,6 +30,7 @@
     "name": "Shivam Kumar",
     "alternateName": "ShivamKR12",
     "url": "https://shivamkr12.github.io/",
+    "image": "https://shivamkr12.github.io/android-chrome-512x512.png",
     "affiliation": {
       "@type": "CollegeOrUniversity",
       "name": "Chandigarh University"
@@ -55,7 +58,7 @@
     <div class="eyebrow mono">Software, Graphics &amp; Open Source</div>
     <h1 class="page-title">Hi, I'm Shivam.</h1>
     <p class="lead">
-      I'm a first-year B.E. Computer Science &amp; Engineering student at Chandigarh University with 6+ years of self-taught programming experience. My interests are in making and learning about voxel engines, real-time graphics, cross-platform games, AI tools, and developer communities.
+      I'm a B.E. Computer Science &amp; Engineering student at Chandigarh University. I've spent 6+ years learning programming independently, primarily through Python, personal projects, and experimentation—spanning voxel engines, real-time graphics, cross-platform games, AI tools, and developer communities.
     </p>
     <p class="home-quote">"I don't just build games — I like building the systems that make them possible."</p>
 
@@ -69,6 +72,80 @@
       <a class="platform-pill plat-kaggle" href="https://www.kaggle.com/shivamkr9756" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-kaggle"/></svg><span>Kaggle</span></a>
     </div>
 
+    <h2 class="section-heading">Featured Projects</h2>
+    <p class="section-sub">Selected systems, upstream open-source work, and cross-platform builds.</p>
+
+    <div class="gh-featured-grid">
+      <article class="project-card">
+        <div>
+          <div class="project-card-top">
+            <a class="project-name mono" href="https://github.com/ShivamKR12/Pyrite" target="_blank" rel="noopener noreferrer">Pyrite</a>
+            <span class="project-badge">Voxel Engine</span>
+          </div>
+          <p class="project-desc">
+            Procedural 3D voxel engine in Python using ModernGL, Pygame-CE, Numba JIT, PyGLM, OpenSimplex, and GLSL shaders.
+          </p>
+          <ul class="project-highlights">
+            <li>Multithreaded chunk generation and greedy meshing</li>
+            <li>Volumetric BFS lighting and frustum culling</li>
+            <li>SQLite WAL world persistence and Sphinx docs</li>
+          </ul>
+        </div>
+        <div class="project-footer">
+          <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#3572A5;"></span>Python · MIT</span>
+          <span class="repo-meta-right">
+            <span>&#9733; 5</span>
+            <a class="demo-link" href="https://shivamkr12.github.io/Pyrite/" target="_blank" rel="noopener noreferrer">Live Docs</a>
+          </span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div>
+          <div class="project-card-top">
+            <a class="project-name mono" href="https://github.com/pygame-community/pygame-ce/releases" target="_blank" rel="noopener noreferrer">pygame-ce #3864</a>
+            <span class="project-badge pr">Merged · v2.5.8</span>
+          </div>
+          <p class="project-desc">
+            Upstream fix for <span class="mono">pygame-community/pygame-ce</span> resolving a vector rotation axis bug in deprecated in-place methods.
+          </p>
+          <ul class="project-highlights">
+            <li><strong>Problem:</strong> <span class="mono">Vector3.rotate_y_ip_rad</span> &amp; <span class="mono">rotate_z_ip_rad</span> rotated around X</li>
+            <li><strong>Approach:</strong> Corrected C math implementation and added regression tests</li>
+            <li><strong>Result:</strong> Merged upstream and shipped in v2.5.8</li>
+          </ul>
+        </div>
+        <div class="project-footer">
+          <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#555555;"></span>C / Python</span>
+          <span>Open Source PR</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div>
+          <div class="project-card-top">
+            <a class="project-name mono" href="https://github.com/ShivamKR12/GTA-Mobile" target="_blank" rel="noopener noreferrer">GTA-Mobile</a>
+            <span class="project-badge">3D Game</span>
+          </div>
+          <p class="project-desc">
+            Cross-platform 3D action sandbox built in Godot targeting both desktop and Android touch controls.
+          </p>
+          <ul class="project-highlights">
+            <li>Third-person movement, vehicles, and combat loop</li>
+            <li>Adapted input and camera controls for mobile screens</li>
+            <li>Most-starred original game repo with 8 community forks</li>
+          </ul>
+        </div>
+        <div class="project-footer">
+          <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#355570;"></span>GDScript</span>
+          <span class="repo-meta-right">
+            <span>&#9733; 10</span>
+            <span>8 forks</span>
+          </span>
+        </div>
+      </article>
+    </div>
+
     <h2 class="section-heading">What I Explore</h2>
     <p class="section-sub">Each section switches into the native visual surface of the platform where my work lives.</p>
 
@@ -78,7 +155,7 @@
           <div class="pillar-num mono">01 / CODE &amp; SYSTEMS</div>
           <h3 class="pillar-title">Engines, Open Source &amp; AI</h3>
           <p class="pillar-desc">
-            Across my <strong data-stat="gh-repos">136</strong> public GitHub repositories (<span data-stat="gh-stars">484</span> stars, <span data-stat="gh-pages">34</span> live Pages demos), I build voxel engines like Pyrite, developer tools, AI experiments, and open-source contributions.
+            Across my <strong data-stat="gh-repos">136</strong> public GitHub repositories (<span data-stat="gh-stars">484</span> stars, <span data-stat="gh-pages">44</span> live Pages demos), I build voxel engines like Pyrite, developer tools, AI experiments, and open-source contributions.
           </p>
         </div>
         <a class="pillar-action" href="code.html">Explore Code</a>
@@ -89,7 +166,7 @@
           <div class="pillar-num mono">02 / GAMES &amp; GRAPHICS</div>
           <h3 class="pillar-title">Playable 2D &amp; 3D Builds</h3>
           <p class="pillar-desc">
-            I've published <strong data-stat="itch-games">23</strong> free games on itch.io (<span data-stat="itch-views">423</span> views, <span data-stat="itch-downloads">83</span> downloads) targeting Windows, macOS, Linux, Android, and instant HTML5 play.
+            I've published <strong data-stat="itch-games">23</strong> free games on itch.io (<span data-stat="itch-views">425</span> views, <span data-stat="itch-downloads">83</span> downloads) targeting Windows, macOS, Linux, Android, and instant HTML5 play.
           </p>
         </div>
         <a class="pillar-action" href="games.html">Browse Games</a>
@@ -100,10 +177,24 @@
           <div class="pillar-num mono">03 / GOOGLE &amp; COMMUNITY</div>
           <h3 class="pillar-title">Campus &amp; Cloud Ecosystem</h3>
           <p class="pillar-desc">
-            I'm a member of GDG on Campus Chandigarh University, a Google Student Ambassador (GID 16106), with <strong data-stat="skills-badges">33</strong> Google Skills badges and <strong data-stat="credly-badges">16</strong> Credly-verified cloud credentials.
+            I'm a member of GDG on Campus Chandigarh University and a Google Student Ambassador (GID 16106, 2026), with <strong data-stat="skills-badges">59</strong> Google Skills badges (<strong data-stat="skills-points">6,155</strong> pts) and <strong data-stat="credly-badges">16</strong> Credly-verified cloud credentials.
           </p>
         </div>
         <a class="pillar-action" href="community.html">View Community</a>
+      </div>
+    </div>
+
+    <div class="home-notes">
+      <div class="home-notes-label">Currently Building &amp; Learning</div>
+      <div class="home-notes-body">
+        Procedural graphics with ModernGL and Numba JIT, C/C++ systems fundamentals, Android apps in Kotlin, AI-assisted development workflows, and Google Cloud tooling.
+      </div>
+      <div class="home-notes-label">Connect</div>
+      <div class="home-notes-body">
+        Reach out or follow my latest technical notes on
+        <a href="https://www.linkedin.com/in/shivam-kumar-45783a430/" target="_blank" rel="noopener noreferrer">LinkedIn</a>,
+        browse source code on <a href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer">GitHub</a>,
+        or read <a href="about.html">About Me</a> for full stack and background details.
       </div>
     </div>
   </main>

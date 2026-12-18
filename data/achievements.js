@@ -2,17 +2,17 @@
    Regenerate with: python tools/achievements_manager.py sync */
 window.PORTFOLIO_ACHIEVEMENTS = {
   "schema": "portfolio-achievements/v1",
-  "generated_at": "2026-12-17T19:31:31+05:30",
+  "generated_at": "2026-12-18T10:11:16+05:30",
   "sources": {
     "google_skills": {
       "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f",
-      "fetched_at": "2026-12-17T19:31:31+05:30",
+      "fetched_at": "2026-12-18T10:11:16+05:30",
       "format": "server-rendered public profile HTML"
     },
     "credly": {
       "url": "https://www.credly.com/users/shivam-kumar.717423cd/badges/credly",
       "json_url": "https://www.credly.com/users/shivam-kumar.717423cd/badges.json",
-      "fetched_at": "2026-12-17T19:31:31+05:30",
+      "fetched_at": "2026-12-18T10:11:16+05:30",
       "format": "public badge wallet JSON"
     },
     "gdev": {
@@ -27,20 +27,436 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       "name": "Shivam Kumar",
       "member_since": "2026",
       "league": "Gold League",
-      "points": 3547,
+      "points": 6155,
       "profile_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f"
     },
     "totals": {
-      "earned": 33,
+      "earned": 59,
       "google_cloud_skill_badges": 16,
-      "ai_boost_bites": 17,
+      "ai_boost_bites": 43,
       "archived_deprecated": 2,
-      "active": 31,
+      "active": 57,
       "verified_on_credly": 16,
       "first_earned": "2026-10-21",
-      "last_earned": "2026-11-23"
+      "last_earned": "2026-12-17"
     },
     "badges": [
+      {
+        "id": "30409141",
+        "title": "AI Boost Bites: Advanced Analysis in Sheets",
+        "raw_title": "AI Boost Bites: Advanced Analysis in Sheets",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409141",
+        "image": "https://cdn.qwiklabs.com/y1N9shSfzCnNfqitUL2GLyPiNCOolGBLVP7n%2Fcohy3s%3D",
+        "description": "This video covers how to use Gemini in Sheets to create data visualizations like scatter plots and ask for advanced insights and strategic recommendations from your data.",
+        "course_url": "https://www.skills.google/course_templates/1479",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30409127",
+        "title": "AI Boost Bites: Notes to Sheets with Gemini",
+        "raw_title": "AI Boost Bites: Notes to Sheets with Gemini",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409127",
+        "image": "https://cdn.qwiklabs.com/ulnaz%2BNoKGar%2FHjVNS8odqjMKdPWpy2lC4zsEzA42Os%3D",
+        "description": "This video covers how to use Gemini in Google Sheets to generate a fully formatted budget tracker by referencing data from other Google Drive files, like meeting notes, using the \"@\" symbol.",
+        "course_url": "https://www.skills.google/course_templates/1489",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30409110",
+        "title": "AI Boost Bites: Gemini Calendar Hacks in Gmail",
+        "raw_title": "AI Boost Bites: Gemini Calendar Hacks in Gmail",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409110",
+        "image": "https://cdn.qwiklabs.com/XufMjifPJkv0Q6rgGuu40QJclWCI767tnSPA0HL2uyQ%3D",
+        "description": "This video covers how to use Gemini in Gmail to manage your Google Calendar by asking about your schedule in the side panel and using the one-click \"add to calendar\" feature for events detected in emails.",
+        "course_url": "https://www.skills.google/course_templates/1495",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30409099",
+        "title": "AI Boost Bites: Build Slides Fast with Gemini",
+        "raw_title": "AI Boost Bites: Build Slides Fast with Gemini",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409099",
+        "image": "https://cdn.qwiklabs.com/Uf4PhmKrrr%2BmUntV%2F2nOWDCNB4sdC3zmjPeV53jttd0%3D",
+        "description": "This video covers how to use Gemini in Google Slides to create polished presentations by referencing Google Drive files and generating custom images from text prompts.",
+        "course_url": "https://www.skills.google/course_templates/1499",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30409072",
+        "title": "AI Boost Bites: Talk to Your Data in Sheets",
+        "raw_title": "AI Boost Bites: Talk to Your Data in Sheets",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409072",
+        "image": "https://cdn.qwiklabs.com/8myJgVF9zd3TvzitBW8%2BbNo4GIDkrKG7ClLagKPE4nk%3D",
+        "description": "In this video, you'll learn to use the \"Ask Gemini\" feature in Google Sheets to manage your data with natural language. You'll see how to ask Gemini to create dropdowns, highlight sales data, create a pivot table, filter by month, and sort by revenue.",
+        "course_url": "https://www.skills.google/course_templates/1484",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30409054",
+        "title": "AI Boost Bites: AI Magic in a Sheets Cell",
+        "raw_title": "AI Boost Bites: AI Magic in a Sheets Cell",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409054",
+        "image": "https://cdn.qwiklabs.com/PgPykFiJ3iWvL9dsgRUci7%2FvF4f1OEGITS5MUvCBvGE%3D",
+        "description": "This video covers how to use the =AI() function in Google Sheets to generate text, summarize feedback, and automatically categorize data right from a cell.",
+        "course_url": "https://www.skills.google/course_templates/1487",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30409029",
+        "title": "AI Boost Bites: Become a Creative Mashup Artist",
+        "raw_title": "AI Boost Bites: Become a Creative Mashup Artist",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409029",
+        "image": "https://cdn.qwiklabs.com/%2Bm4LFU1Smu3R3NUTzRYyoF7Hh0jSYed2a7DYPGP5SkI%3D",
+        "description": "This video covers a technique for creating 'mashup' images by generating a subject and scene separately, then using a final prompt to fuse them into one new image.",
+        "course_url": "https://www.skills.google/course_templates/1492",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30409013",
+        "title": "AI Boost Bites: Become an AI Art Director for Your World",
+        "raw_title": "AI Boost Bites: Become an AI Art Director for Your World",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409013",
+        "image": "https://cdn.qwiklabs.com/HE8dGNMIAXqMr6nbtfV%2BBC2DxCRmEH7zXJCsZInIY%2F4%3D",
+        "description": "In this video, you'll learn to art direct your images in the Gemini app. You'll see how to use multi-turn editing to furnish an empty room step-by-step, and how to \"remix\" a photo by applying the color and texture of a butterfly's wings to a pair of rainboots.",
+        "course_url": "https://www.skills.google/course_templates/1474",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30409003",
+        "title": "AI Boost Bites: Create the Perfect Portrait",
+        "raw_title": "AI Boost Bites: Create the Perfect Portrait",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409003",
+        "image": "https://cdn.qwiklabs.com/LLAyZXUtIrp3WrU%2FG0o%2FHAs6ZlezviC%2FCtwIwz%2F%2BzNk%3D",
+        "description": "In this video, you'll learn to create imaginative portraits in the Gemini app that maintain your likeness. You'll see how to use the \"Subject, Action, Scene, Style\" formula for better prompts, transport yourself into a vintage photo, and combine a photo of yourself and your dog into one new image.",
+        "course_url": "https://www.skills.google/course_templates/1491",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408982",
+        "title": "AI Boost Bites: Streamline Event Planning with AI",
+        "raw_title": "AI Boost Bites: Streamline Event Planning with AI",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408982",
+        "image": "https://cdn.qwiklabs.com/YzUsNrTpe0qW4oj9u0Fw%2FikycyHURDB3JegW%2FE%2Fq5sk%3D",
+        "description": "In this video, you'll learn to use an AI assistant to streamline large-scale event planning. You'll see how to prompt an AI to brainstorm off-site ideas, create fair groups for icebreakers, build a shuttle schedule based on arrival times, and analyze survey feedback for gains and losses.",
+        "course_url": "https://www.skills.google/course_templates/1490",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408963",
+        "title": "AI Boost Bites: Supercharge Research with Gemini",
+        "raw_title": "AI Boost Bites: Supercharge Research with Gemini",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408963",
+        "image": "https://cdn.qwiklabs.com/hCRya0uuQ5srUiCcxr9kCen4jsc7ux4tHKWz1jU53s4%3D",
+        "description": "In this video, you'll learn pro tips for conducting thorough competitive research with Gemini Deep Research. You'll see how to enhance a basic prompt by assigning a persona, specifying a table format for the output, and directing the AI to search specific sources like Reddit for richer insights.",
+        "course_url": "https://www.skills.google/course_templates/1498",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408949",
+        "title": "AI Boost Bites: Make Any Big Purchase with Confidence",
+        "raw_title": "AI Boost Bites: Make Any Big Purchase with Confidence",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408949",
+        "image": "https://cdn.qwiklabs.com/gBizjIiDeCVGDOsUEsGl3nVb6ojp9SMu73Jmpq08cBk%3D",
+        "description": "In this video, you'll learn to use Gemini Deep Research to make complex purchasing decisions with confidence. You'll see how to write a nuanced, personal prompt about your specific needs and receive a synthesized, comparative report that cuts through the clutter of online reviews.",
+        "course_url": "https://www.skills.google/course_templates/1477",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408935",
+        "title": "AI Boost Bites: Animated Charts with Gemini",
+        "raw_title": "AI Boost Bites: Animated Charts with Gemini",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408935",
+        "image": "https://cdn.qwiklabs.com/dxMAqrpHPMHC2taPl%2BfOdLFMF6HgPk%2BoOCitzMiY%2Bbs%3D",
+        "description": "This video covers how to use a simple text prompt in Gemini Canvas to transform data into an engaging, animated bar chart race visualization.",
+        "course_url": "https://www.skills.google/course_templates/1473",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408923",
+        "title": "AI Boost Bites: Turn Your Ideas into Animated Art",
+        "raw_title": "AI Boost Bites: Turn Your Ideas into Animated Art",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408923",
+        "image": "https://cdn.qwiklabs.com/%2Fn5h%2FQW7BMUQO9VVer9e1g4KP89FtukxoYpZ2FxP2do%3D",
+        "description": "In this video, you'll learn to create complex animated art using Gemini Canvas. You'll see how to write a descriptive prompt to generate a kinetic typography animation with distortion effects, and then use a follow-up prompt to completely change its color style.",
+        "course_url": "https://www.skills.google/course_templates/1486",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408912",
+        "title": "AI Boost Bites: Your Personal AI Tutor",
+        "raw_title": "AI Boost Bites: Your Personal AI Tutor",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408912",
+        "image": "https://cdn.qwiklabs.com/KQZxBTJX0hfBZZFpEKKxWrrBnAZ7YPsCc6QPHaiRQDU%3D",
+        "description": "In this video, you'll learn to build a reusable, custom \"Study Guide Gem.\" You'll see how to write the core instructions for your Gem once, and then use it again and again to transform messy notes and articles into a perfectly structured study guide with a summary, outline, and glossary.",
+        "course_url": "https://www.skills.google/course_templates/1482",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408896",
+        "title": "AI Boost Bites: Gamify Your Study Guides",
+        "raw_title": "AI Boost Bites: Gamify Your Study Guides",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408896",
+        "image": "https://cdn.qwiklabs.com/bNh%2F2CK6HZtjB4wVAuoeV%2B%2FCYrXWLtWobl8o649ElAc%3D",
+        "description": "In this video, you'll learn to turn your study guides into interactive quizzes using Gemini Canvas. You'll see how to upload your notes and use a simple prompt to generate a quiz with multiple choice and fill-in-the-blank questions that provide immediate feedback.",
+        "course_url": "https://www.skills.google/course_templates/1468",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408879",
+        "title": "AI Boost Bites: Get Your Competitor's Playbook in Minutes",
+        "raw_title": "AI Boost Bites: Get Your Competitor's Playbook in Minutes",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408879",
+        "image": "https://cdn.qwiklabs.com/nPP%2BMxbvmYluT%2FuogNCdrdrFV3mStGYNZV5POUXmXjE%3D",
+        "description": "In this video, you'll learn to use Gemini Deep Research to conduct competitive marketing analysis. You'll see how to submit a research prompt, approve the personalized research plan Gemini creates, and receive a detailed, synthesized report on competitor campaigns to inform your strategy.",
+        "course_url": "https://www.skills.google/course_templates/1494",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408863",
+        "title": "AI Boost Bites: Build a Personalized Weather App",
+        "raw_title": "AI Boost Bites: Build a Personalized Weather App",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408863",
+        "image": "https://cdn.qwiklabs.com/qvdFWe974jM%2Bkz36V4GM8IGSV718krquvNjox4T%2F8mk%3D",
+        "description": "In this video, you'll learn to build a working prototype of a personalized weather app using Gemini Canvas. You'll see how to specify the cities for a 7-day forecast and then use a follow-up prompt to change the app's theme to a minimal, dark mode interface.",
+        "course_url": "https://www.skills.google/course_templates/1472",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408852",
+        "title": "AI Boost Bites: Create a 3D Solar System",
+        "raw_title": "AI Boost Bites: Create a 3D Solar System",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408852",
+        "image": "https://cdn.qwiklabs.com/eZcPYdGCow6AsgWkelM%2BRRpW8bR0zGiWgWAhsv56EYQ%3D",
+        "description": "This video covers how to use simple text prompts in Gemini Canvas to build an interactive 3D solar system simulation and add educational features to it.",
+        "course_url": "https://www.skills.google/course_templates/1488",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408833",
+        "title": "AI Boost Bites: Create Your Own Productivity Tools",
+        "raw_title": "AI Boost Bites: Create Your Own Productivity Tools",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408833",
+        "image": "https://cdn.qwiklabs.com/dDUUumpQ5VZuQeJ2DDoZDoa7WBEX7AXqMfNnHOoC4DE%3D",
+        "description": "In this video, you'll learn to build a custom personal utility app using Gemini Canvas. You'll see how to write a detailed prompt to create a Pomodoro timer tailored to your specific needs, and then use follow-up prompts to adjust its visual design.",
+        "course_url": "https://www.skills.google/course_templates/1476",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408817",
+        "title": "AI Boost Bites: Guided Learning with Gemini",
+        "raw_title": "AI Boost Bites: Guided Learning with Gemini",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408817",
+        "image": "https://cdn.qwiklabs.com/arg%2FYTBbK4rdGuzYKSYwbbQVRGg110Qgwq5frgKHcDA%3D",
+        "description": "This video covers how to use the Guided Learning experience in Gemini, a collaborative AI partner that helps you build deep understanding through questions and interactive tools.",
+        "course_url": "https://www.skills.google/course_templates/1481",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408793",
+        "title": "AI Boost Bites: Create Your Own Retro Arcade Game",
+        "raw_title": "AI Boost Bites: Create Your Own Retro Arcade Game",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408793",
+        "image": "https://cdn.qwiklabs.com/4zGY9cNPcib%2Fqw4ydy%2BXou6L%2BQQOFiwOcypI6kzLa28%3D",
+        "description": "This video covers how to use a simple prompt in Gemini Canvas to build, customize, and share your own playable game, like Tic-Tac-Toe.",
+        "course_url": "https://www.skills.google/course_templates/1467",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408751",
+        "title": "AI Boost Bites: Become a \"Vibe DJ\"",
+        "raw_title": "AI Boost Bites: Become a \"Vibe DJ\"",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408751",
+        "image": "https://cdn.qwiklabs.com/4xIkDvGm6GmKsryhZ2INZYHMsTFvJbZfFNC9ebw3uhU%3D",
+        "description": "In this video, you'll learn to build a working music synthesizer using a simple text prompt in Gemini Canvas. You'll see how to specify controls like waveform, attack, and sustain, and then interact with the generated instrument to create and experiment with your own unique sounds.",
+        "course_url": "https://www.skills.google/course_templates/1493",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408726",
+        "title": "AI Boost Bites: Create Your Ultimate College Scouting Report",
+        "raw_title": "AI Boost Bites: Create Your Ultimate College Scouting Report",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408726",
+        "image": "https://cdn.qwiklabs.com/dYiW1Jc15EzbxT4fH8C2AahSyELjjQeGXPJAFOBcNb4%3D",
+        "description": "This video covers how to use Gemini Deep Research with creative prompts to turn complex information into a fun, personalized analysis, like a sports scouting report and bracket.",
+        "course_url": "https://www.skills.google/course_templates/1471",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408708",
+        "title": "AI Boost Bites: One-Click Campaign Visuals",
+        "raw_title": "AI Boost Bites: One-Click Campaign Visuals",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408708",
+        "image": "https://cdn.qwiklabs.com/B1Neg1YBDEAee9DpZ18GhXmj9Jd82Z6HHjlem64phfg%3D",
+        "description": "In this video, you'll learn to use the Create menu in Gemini Canvas to instantly convert a block of text into a variety of visual formats. You’ll see how to take a brainstormed marketing campaign and turn it into both a shareable infographic and an internal webpage with just one click.",
+        "course_url": "https://www.skills.google/course_templates/1485",
+        "credly_id": null,
+        "credly_match": null
+      },
+      {
+        "id": "30408682",
+        "title": "AI Boost Bites: From Napkin Sketch to Functional App",
+        "raw_title": "AI Boost Bites: From Napkin Sketch to Functional App",
+        "track": "AI Boost Bites",
+        "category": "ai-boost-bites",
+        "deprecated": false,
+        "earned": "2026-12-17",
+        "earned_label": "Dec 17, 2026 EST",
+        "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408682",
+        "image": "https://cdn.qwiklabs.com/Du0mHedC6fsWnteJ8XfrN%2BJoEW%2BYum3GD20DcxaIyPE%3D",
+        "description": "This video covers how to use Gemini Canvas to transform a simple drawing of an app into a functional prototype using a technique called \"vibe coding.\"",
+        "course_url": "https://www.skills.google/course_templates/1480",
+        "credly_id": null,
+        "credly_match": null
+      },
       {
         "id": "29868347",
         "title": "AI Boost Bites: Your Personal Feedback Agent",
@@ -407,7 +823,7 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "description": "Complete the introductory Orchestrate Multi-agent Workflows with Gemini skill badge to demonstrate skills in the following: using agentic assistants powered by Gemini to unify data across first- and third-party sources, develop multimedia marketing materials, and automate business actions across systems. Explore other content in the Gemini Agent Ready (GEAR) program.",
         "course_url": "https://www.skills.google/course_templates/1682",
         "credly_id": "6d47c0ba-cfe1-45b1-9ff5-f0db6cc198ce",
-        "credly_match": "alias"
+        "credly_match": "exact"
       },
       {
         "id": "29409176",
@@ -535,7 +951,7 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "description": "Create your first Gemini application to earn a skill badge! Connect diverse data sources to your application to build a powerful, unified search and analysis engine. Master advanced capabilities like deep research agents, multi-agent ideation, and Gemini Notebook for focused analysis. Explore other content in the Gemini Agent Ready (GEAR) program.",
         "course_url": "https://www.skills.google/course_templates/1586",
         "credly_id": "eb932161-8a95-462b-aceb-87fab92b8fb9",
-        "credly_match": "alias"
+        "credly_match": "exact"
       },
       {
         "id": "29021667",
@@ -579,7 +995,7 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       "issuers": [
         "Google Cloud"
       ],
-      "unique_skills": 48,
+      "unique_skills": 47,
       "first_issued": "2026-10-21",
       "last_issued": "2026-11-21"
     },
@@ -674,19 +1090,19 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       },
       {
         "id": "6d47c0ba-cfe1-45b1-9ff5-f0db6cc198ce",
-        "title": "Orchestrate Multi-agent Workflows with Gemini Enterprise",
-        "display_title": "Orchestrate Multi-agent Workflows with Gemini Enterprise",
+        "title": "Orchestrate Multi-agent Workflows with Gemini",
+        "display_title": "Orchestrate Multi-agent Workflows with Gemini",
         "issuer": "Google Cloud",
         "issued": "2026-11-07",
-        "image": "https://images.credly.com/images/951db2d7-4997-4b2a-89de-1a1297236e77/blob",
+        "image": "https://images.credly.com/images/e9585bad-daca-494b-94fb-08ce8620c85e/blob",
         "verify_url": "https://www.credly.com/badges/6d47c0ba-cfe1-45b1-9ff5-f0db6cc198ce",
-        "badge_url": "https://www.credly.com/org/google-cloud/badge/orchestrate-multi-agent-workflows-with-gemini-enter",
+        "badge_url": "https://www.credly.com/org/google-cloud/badge/orchestrate-multi-agent-workflows-with-gemini",
         "skills": [
           "AI Agents",
-          "Gemini Enterprise",
+          "Gemini",
           "Multi-agents"
         ],
-        "description": "Complete the Orchestrate Multi-Agent Workflows with Gemini Enterprise skill badge to demonstrate skills in the following: using agentic assistants powered by Gemini Enterprise to unify data across first- and third-party sources, develop multimedia marketing materials, and automate business actions across systems.",
+        "description": "Complete the Orchestrate Multi-Agent Workflows with Gemini skill badge to demonstrate skills in the following: using agentic assistants powered by Gemini to unify data across first- and third-party sources, develop multimedia marketing materials, and automate business actions across systems.",
         "google_skills_id": "29486463"
       },
       {
@@ -840,20 +1256,19 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       },
       {
         "id": "eb932161-8a95-462b-aceb-87fab92b8fb9",
-        "title": "Create Your First Gemini Enterprise Application",
-        "display_title": "Create Your First Gemini Enterprise Application",
+        "title": "Create Your First Gemini Application",
+        "display_title": "Create Your First Gemini Application",
         "issuer": "Google Cloud",
         "issued": "2026-10-21",
-        "image": "https://images.credly.com/images/3c923d13-42da-4765-995d-59f3030e042a/blob",
+        "image": "https://images.credly.com/images/2cbe3a92-3a2b-45df-aeab-be58097fdf5f/blob",
         "verify_url": "https://www.credly.com/badges/eb932161-8a95-462b-aceb-87fab92b8fb9",
-        "badge_url": "https://www.credly.com/org/google-cloud/badge/create-your-first-gemini-enterprise-application",
+        "badge_url": "https://www.credly.com/org/google-cloud/badge/create-your-first-gemini-application",
         "skills": [
           "AI Agents",
-          "Enterprise Application",
-          "Gemini",
-          "Gemini Enterprise"
+          "Artificial Intelligence (AI)",
+          "Gemini"
         ],
-        "description": "Complete the Create Your First Gemini Enterprise Application skill badge to demonstrate skills in the following: deep research agents, multi-agent ideation, and NotebookLM for focused analysis",
+        "description": "Complete the Create Your First Gemini Application skill badge to demonstrate skills in the following: deep research agents, multi-agent ideation, and NotebookLM for focused analysis",
         "google_skills_id": "29023202"
       },
       {
@@ -974,12 +1389,12 @@ window.PORTFOLIO_ACHIEVEMENTS = {
   },
   "hall_of_fame": {
     "totals": {
-      "distinct_achievements": 44,
-      "active": 42,
+      "distinct_achievements": 70,
+      "active": 68,
       "archived": 2,
       "google_cloud_badges": 16,
       "google_cloud_verified_on_credly": 16,
-      "ai_boost_bites": 17,
+      "ai_boost_bites": 43,
       "developer_program_badges": 11
     },
     "groups": {
@@ -990,7 +1405,7 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       },
       "ai-boost-bites": {
         "label": "AI Boost Bites",
-        "count": 17,
+        "count": 43,
         "archived": 2
       },
       "gdev": {
@@ -1008,6 +1423,10 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "count": 3
       },
       {
+        "name": "Gemini",
+        "count": 3
+      },
+      {
         "name": "Agent Development Kit",
         "count": 2
       },
@@ -1021,14 +1440,6 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       },
       {
         "name": "Compute Engine",
-        "count": 2
-      },
-      {
-        "name": "Gemini",
-        "count": 2
-      },
-      {
-        "name": "Gemini Enterprise",
         "count": 2
       },
       {
@@ -1061,6 +1472,10 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       },
       {
         "name": "Artificial General Intelligence",
+        "count": 1
+      },
+      {
+        "name": "Artificial Intelligence (AI)",
         "count": 1
       },
       {
@@ -1105,10 +1520,6 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       },
       {
         "name": "Docker",
-        "count": 1
-      },
-      {
-        "name": "Enterprise Application",
         "count": 1
       },
       {
@@ -1193,6 +1604,552 @@ window.PORTFOLIO_ACHIEVEMENTS = {
       }
     ],
     "items": [
+      {
+        "id": "skills:30409141",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Advanced Analysis in Sheets",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/y1N9shSfzCnNfqitUL2GLyPiNCOolGBLVP7n%2Fcohy3s%3D",
+        "image_alt": "AI Boost Bites: Advanced Analysis in Sheets badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409141",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1479",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use Gemini in Sheets to create data visualizations like scatter plots and ask for advanced insights and strategic recommendations from your data.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Advanced Analysis in Sheets"
+        }
+      },
+      {
+        "id": "skills:30409054",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: AI Magic in a Sheets Cell",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/PgPykFiJ3iWvL9dsgRUci7%2FvF4f1OEGITS5MUvCBvGE%3D",
+        "image_alt": "AI Boost Bites: AI Magic in a Sheets Cell badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409054",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1487",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use the =AI() function in Google Sheets to generate text, summarize feedback, and automatically categorize data right from a cell.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: AI Magic in a Sheets Cell"
+        }
+      },
+      {
+        "id": "skills:30408935",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Animated Charts with Gemini",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/dxMAqrpHPMHC2taPl%2BfOdLFMF6HgPk%2BoOCitzMiY%2Bbs%3D",
+        "image_alt": "AI Boost Bites: Animated Charts with Gemini badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408935",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1473",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use a simple text prompt in Gemini Canvas to transform data into an engaging, animated bar chart race visualization.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Animated Charts with Gemini"
+        }
+      },
+      {
+        "id": "skills:30408751",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Become a \"Vibe DJ\"",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/4xIkDvGm6GmKsryhZ2INZYHMsTFvJbZfFNC9ebw3uhU%3D",
+        "image_alt": "AI Boost Bites: Become a \"Vibe DJ\" badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408751",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1493",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to build a working music synthesizer using a simple text prompt in Gemini Canvas. You'll see how to specify controls like waveform, attack, and sustain, and then interact with the generated instrument to create and experiment with your own unique sounds.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Become a \"Vibe DJ\""
+        }
+      },
+      {
+        "id": "skills:30409029",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Become a Creative Mashup Artist",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/%2Bm4LFU1Smu3R3NUTzRYyoF7Hh0jSYed2a7DYPGP5SkI%3D",
+        "image_alt": "AI Boost Bites: Become a Creative Mashup Artist badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409029",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1492",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers a technique for creating 'mashup' images by generating a subject and scene separately, then using a final prompt to fuse them into one new image.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Become a Creative Mashup Artist"
+        }
+      },
+      {
+        "id": "skills:30409013",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Become an AI Art Director for Your World",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/HE8dGNMIAXqMr6nbtfV%2BBC2DxCRmEH7zXJCsZInIY%2F4%3D",
+        "image_alt": "AI Boost Bites: Become an AI Art Director for Your World badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409013",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1474",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to art direct your images in the Gemini app. You'll see how to use multi-turn editing to furnish an empty room step-by-step, and how to \"remix\" a photo by applying the color and texture of a butterfly's wings to a pair of rainboots.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Become an AI Art Director for Your World"
+        }
+      },
+      {
+        "id": "skills:30408863",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Build a Personalized Weather App",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/qvdFWe974jM%2Bkz36V4GM8IGSV718krquvNjox4T%2F8mk%3D",
+        "image_alt": "AI Boost Bites: Build a Personalized Weather App badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408863",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1472",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to build a working prototype of a personalized weather app using Gemini Canvas. You'll see how to specify the cities for a 7-day forecast and then use a follow-up prompt to change the app's theme to a minimal, dark mode interface.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Build a Personalized Weather App"
+        }
+      },
+      {
+        "id": "skills:30409099",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Build Slides Fast with Gemini",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/Uf4PhmKrrr%2BmUntV%2F2nOWDCNB4sdC3zmjPeV53jttd0%3D",
+        "image_alt": "AI Boost Bites: Build Slides Fast with Gemini badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409099",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1499",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use Gemini in Google Slides to create polished presentations by referencing Google Drive files and generating custom images from text prompts.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Build Slides Fast with Gemini"
+        }
+      },
+      {
+        "id": "skills:30408852",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Create a 3D Solar System",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/eZcPYdGCow6AsgWkelM%2BRRpW8bR0zGiWgWAhsv56EYQ%3D",
+        "image_alt": "AI Boost Bites: Create a 3D Solar System badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408852",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1488",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use simple text prompts in Gemini Canvas to build an interactive 3D solar system simulation and add educational features to it.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Create a 3D Solar System"
+        }
+      },
+      {
+        "id": "skills:30409003",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Create the Perfect Portrait",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/LLAyZXUtIrp3WrU%2FG0o%2FHAs6ZlezviC%2FCtwIwz%2F%2BzNk%3D",
+        "image_alt": "AI Boost Bites: Create the Perfect Portrait badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409003",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1491",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to create imaginative portraits in the Gemini app that maintain your likeness. You'll see how to use the \"Subject, Action, Scene, Style\" formula for better prompts, transport yourself into a vintage photo, and combine a photo of yourself and your dog into one new image.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Create the Perfect Portrait"
+        }
+      },
+      {
+        "id": "skills:30408833",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Create Your Own Productivity Tools",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/dDUUumpQ5VZuQeJ2DDoZDoa7WBEX7AXqMfNnHOoC4DE%3D",
+        "image_alt": "AI Boost Bites: Create Your Own Productivity Tools badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408833",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1476",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to build a custom personal utility app using Gemini Canvas. You'll see how to write a detailed prompt to create a Pomodoro timer tailored to your specific needs, and then use follow-up prompts to adjust its visual design.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Create Your Own Productivity Tools"
+        }
+      },
+      {
+        "id": "skills:30408793",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Create Your Own Retro Arcade Game",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/4zGY9cNPcib%2Fqw4ydy%2BXou6L%2BQQOFiwOcypI6kzLa28%3D",
+        "image_alt": "AI Boost Bites: Create Your Own Retro Arcade Game badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408793",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1467",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use a simple prompt in Gemini Canvas to build, customize, and share your own playable game, like Tic-Tac-Toe.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Create Your Own Retro Arcade Game"
+        }
+      },
+      {
+        "id": "skills:30408726",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Create Your Ultimate College Scouting Report",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/dYiW1Jc15EzbxT4fH8C2AahSyELjjQeGXPJAFOBcNb4%3D",
+        "image_alt": "AI Boost Bites: Create Your Ultimate College Scouting Report badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408726",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1471",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use Gemini Deep Research with creative prompts to turn complex information into a fun, personalized analysis, like a sports scouting report and bracket.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Create Your Ultimate College Scouting Report"
+        }
+      },
+      {
+        "id": "skills:30408682",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: From Napkin Sketch to Functional App",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/Du0mHedC6fsWnteJ8XfrN%2BJoEW%2BYum3GD20DcxaIyPE%3D",
+        "image_alt": "AI Boost Bites: From Napkin Sketch to Functional App badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408682",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1480",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use Gemini Canvas to transform a simple drawing of an app into a functional prototype using a technique called \"vibe coding.\"",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: From Napkin Sketch to Functional App"
+        }
+      },
+      {
+        "id": "skills:30408896",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Gamify Your Study Guides",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/bNh%2F2CK6HZtjB4wVAuoeV%2B%2FCYrXWLtWobl8o649ElAc%3D",
+        "image_alt": "AI Boost Bites: Gamify Your Study Guides badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408896",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1468",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to turn your study guides into interactive quizzes using Gemini Canvas. You'll see how to upload your notes and use a simple prompt to generate a quiz with multiple choice and fill-in-the-blank questions that provide immediate feedback.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Gamify Your Study Guides"
+        }
+      },
+      {
+        "id": "skills:30409110",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Gemini Calendar Hacks in Gmail",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/XufMjifPJkv0Q6rgGuu40QJclWCI767tnSPA0HL2uyQ%3D",
+        "image_alt": "AI Boost Bites: Gemini Calendar Hacks in Gmail badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409110",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1495",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use Gemini in Gmail to manage your Google Calendar by asking about your schedule in the side panel and using the one-click \"add to calendar\" feature for events detected in emails.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Gemini Calendar Hacks in Gmail"
+        }
+      },
+      {
+        "id": "skills:30408879",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Get Your Competitor's Playbook in Minutes",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/nPP%2BMxbvmYluT%2FuogNCdrdrFV3mStGYNZV5POUXmXjE%3D",
+        "image_alt": "AI Boost Bites: Get Your Competitor's Playbook in Minutes badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408879",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1494",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to use Gemini Deep Research to conduct competitive marketing analysis. You'll see how to submit a research prompt, approve the personalized research plan Gemini creates, and receive a detailed, synthesized report on competitor campaigns to inform your strategy.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Get Your Competitor's Playbook in Minutes"
+        }
+      },
+      {
+        "id": "skills:30408817",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Guided Learning with Gemini",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/arg%2FYTBbK4rdGuzYKSYwbbQVRGg110Qgwq5frgKHcDA%3D",
+        "image_alt": "AI Boost Bites: Guided Learning with Gemini badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408817",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1481",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use the Guided Learning experience in Gemini, a collaborative AI partner that helps you build deep understanding through questions and interactive tools.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Guided Learning with Gemini"
+        }
+      },
+      {
+        "id": "skills:30408949",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Make Any Big Purchase with Confidence",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/gBizjIiDeCVGDOsUEsGl3nVb6ojp9SMu73Jmpq08cBk%3D",
+        "image_alt": "AI Boost Bites: Make Any Big Purchase with Confidence badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408949",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1477",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to use Gemini Deep Research to make complex purchasing decisions with confidence. You'll see how to write a nuanced, personal prompt about your specific needs and receive a synthesized, comparative report that cuts through the clutter of online reviews.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Make Any Big Purchase with Confidence"
+        }
+      },
+      {
+        "id": "skills:30409127",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Notes to Sheets with Gemini",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/ulnaz%2BNoKGar%2FHjVNS8odqjMKdPWpy2lC4zsEzA42Os%3D",
+        "image_alt": "AI Boost Bites: Notes to Sheets with Gemini badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409127",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1489",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "This video covers how to use Gemini in Google Sheets to generate a fully formatted budget tracker by referencing data from other Google Drive files, like meeting notes, using the \"@\" symbol.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Notes to Sheets with Gemini"
+        }
+      },
+      {
+        "id": "skills:30408708",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: One-Click Campaign Visuals",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/B1Neg1YBDEAee9DpZ18GhXmj9Jd82Z6HHjlem64phfg%3D",
+        "image_alt": "AI Boost Bites: One-Click Campaign Visuals badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408708",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1485",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to use the Create menu in Gemini Canvas to instantly convert a block of text into a variety of visual formats. You’ll see how to take a brainstormed marketing campaign and turn it into both a shareable infographic and an internal webpage with just one click.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: One-Click Campaign Visuals"
+        }
+      },
+      {
+        "id": "skills:30408982",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Streamline Event Planning with AI",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/YzUsNrTpe0qW4oj9u0Fw%2FikycyHURDB3JegW%2FE%2Fq5sk%3D",
+        "image_alt": "AI Boost Bites: Streamline Event Planning with AI badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408982",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1490",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to use an AI assistant to streamline large-scale event planning. You'll see how to prompt an AI to brainstorm off-site ideas, create fair groups for icebreakers, build a shuttle schedule based on arrival times, and analyze survey feedback for gains and losses.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Streamline Event Planning with AI"
+        }
+      },
+      {
+        "id": "skills:30408963",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Supercharge Research with Gemini",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/hCRya0uuQ5srUiCcxr9kCen4jsc7ux4tHKWz1jU53s4%3D",
+        "image_alt": "AI Boost Bites: Supercharge Research with Gemini badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408963",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1498",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn pro tips for conducting thorough competitive research with Gemini Deep Research. You'll see how to enhance a basic prompt by assigning a persona, specifying a table format for the output, and directing the AI to search specific sources like Reddit for richer insights.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Supercharge Research with Gemini"
+        }
+      },
+      {
+        "id": "skills:30409072",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Talk to Your Data in Sheets",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/8myJgVF9zd3TvzitBW8%2BbNo4GIDkrKG7ClLagKPE4nk%3D",
+        "image_alt": "AI Boost Bites: Talk to Your Data in Sheets badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30409072",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1484",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to use the \"Ask Gemini\" feature in Google Sheets to manage your data with natural language. You'll see how to ask Gemini to create dropdowns, highlight sales data, create a pivot table, filter by month, and sort by revenue.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Talk to Your Data in Sheets"
+        }
+      },
+      {
+        "id": "skills:30408923",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Turn Your Ideas into Animated Art",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/%2Fn5h%2FQW7BMUQO9VVer9e1g4KP89FtukxoYpZ2FxP2do%3D",
+        "image_alt": "AI Boost Bites: Turn Your Ideas into Animated Art badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408923",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1486",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to create complex animated art using Gemini Canvas. You'll see how to write a descriptive prompt to generate a kinetic typography animation with distortion effects, and then use a follow-up prompt to completely change its color style.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Turn Your Ideas into Animated Art"
+        }
+      },
+      {
+        "id": "skills:30408912",
+        "group": "ai-boost-bites",
+        "group_label": "AI Boost Bites",
+        "title": "AI Boost Bites: Your Personal AI Tutor",
+        "issuer": "Google Skills",
+        "issued": "2026-12-17",
+        "image": "https://cdn.qwiklabs.com/KQZxBTJX0hfBZZFpEKKxWrrBnAZ7YPsCc6QPHaiRQDU%3D",
+        "image_alt": "AI Boost Bites: Your Personal AI Tutor badge",
+        "primary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/30408912",
+        "primary_label": "Open Google Skills badge",
+        "secondary_url": "https://www.skills.google/course_templates/1482",
+        "secondary_label": "Course page",
+        "verified": false,
+        "archived": false,
+        "skills": [],
+        "description": "In this video, you'll learn to build a reusable, custom \"Study Guide Gem.\" You'll see how to write the core instructions for your Gem once, and then use it again and again to transform messy notes and articles into a perfectly structured study guide with a summary, outline, and glossary.",
+        "source_titles": {
+          "google_skills": "AI Boost Bites: Your Personal AI Tutor"
+        }
+      },
       {
         "id": "skills:29868240",
         "group": "ai-boost-bites",
@@ -1708,11 +2665,11 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "id": "credly:6d47c0ba-cfe1-45b1-9ff5-f0db6cc198ce",
         "group": "cloud",
         "group_label": "Google Cloud Skill Badge",
-        "title": "Orchestrate Multi-agent Workflows with Gemini Enterprise",
+        "title": "Orchestrate Multi-agent Workflows with Gemini",
         "issuer": "Google Cloud",
         "issued": "2026-11-07",
-        "image": "https://images.credly.com/images/951db2d7-4997-4b2a-89de-1a1297236e77/blob",
-        "image_alt": "Orchestrate Multi-agent Workflows with Gemini Enterprise badge",
+        "image": "https://images.credly.com/images/e9585bad-daca-494b-94fb-08ce8620c85e/blob",
+        "image_alt": "Orchestrate Multi-agent Workflows with Gemini badge",
         "primary_url": "https://www.credly.com/badges/6d47c0ba-cfe1-45b1-9ff5-f0db6cc198ce",
         "primary_label": "Verify on Credly",
         "secondary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29486463",
@@ -1721,12 +2678,12 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "archived": false,
         "skills": [
           "AI Agents",
-          "Gemini Enterprise",
+          "Gemini",
           "Multi-agents"
         ],
-        "description": "Complete the Orchestrate Multi-Agent Workflows with Gemini Enterprise skill badge to demonstrate skills in the following: using agentic assistants powered by Gemini Enterprise to unify data across first- and third-party sources, develop multimedia marketing materials, and automate business actions across systems.",
+        "description": "Complete the Orchestrate Multi-Agent Workflows with Gemini skill badge to demonstrate skills in the following: using agentic assistants powered by Gemini to unify data across first- and third-party sources, develop multimedia marketing materials, and automate business actions across systems.",
         "source_titles": {
-          "credly": "Orchestrate Multi-agent Workflows with Gemini Enterprise",
+          "credly": "Orchestrate Multi-agent Workflows with Gemini",
           "google_skills": "Orchestrate Multi-agent Workflows with Gemini"
         }
       },
@@ -2080,11 +3037,11 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "id": "credly:eb932161-8a95-462b-aceb-87fab92b8fb9",
         "group": "cloud",
         "group_label": "Google Cloud Skill Badge",
-        "title": "Create Your First Gemini Enterprise Application",
+        "title": "Create Your First Gemini Application",
         "issuer": "Google Cloud",
         "issued": "2026-10-21",
-        "image": "https://images.credly.com/images/3c923d13-42da-4765-995d-59f3030e042a/blob",
-        "image_alt": "Create Your First Gemini Enterprise Application badge",
+        "image": "https://images.credly.com/images/2cbe3a92-3a2b-45df-aeab-be58097fdf5f/blob",
+        "image_alt": "Create Your First Gemini Application badge",
         "primary_url": "https://www.credly.com/badges/eb932161-8a95-462b-aceb-87fab92b8fb9",
         "primary_label": "Verify on Credly",
         "secondary_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f/badges/29023202",
@@ -2093,13 +3050,12 @@ window.PORTFOLIO_ACHIEVEMENTS = {
         "archived": false,
         "skills": [
           "AI Agents",
-          "Enterprise Application",
-          "Gemini",
-          "Gemini Enterprise"
+          "Artificial Intelligence (AI)",
+          "Gemini"
         ],
-        "description": "Complete the Create Your First Gemini Enterprise Application skill badge to demonstrate skills in the following: deep research agents, multi-agent ideation, and NotebookLM for focused analysis",
+        "description": "Complete the Create Your First Gemini Application skill badge to demonstrate skills in the following: deep research agents, multi-agent ideation, and NotebookLM for focused analysis",
         "source_titles": {
-          "credly": "Create Your First Gemini Enterprise Application",
+          "credly": "Create Your First Gemini Application",
           "google_skills": "Create Your First Gemini Application"
         }
       },

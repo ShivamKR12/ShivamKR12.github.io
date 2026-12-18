@@ -4,8 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Code &amp; Open Source — Shivam Kumar (ShivamKR12)</title>
-  <meta name="description" content="Public GitHub repositories, live GitHub Pages demos, and open-source work by Shivam Kumar (ShivamKR12)." />
+  <meta name="description" content="Public GitHub repositories, live GitHub Pages demos, and open-source engineering work by Shivam Kumar (ShivamKR12)." />
   <link rel="canonical" href="https://shivamkr12.github.io/code.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Code &amp; Open Source — Shivam Kumar (ShivamKR12)" />
+  <meta property="og:description" content="Voxel engines, upstream open-source PRs, live GitHub Pages demos, and public repositories by ShivamKR12." />
+  <meta property="og:url" content="https://shivamkr12.github.io/code.html" />
+  <meta property="og:site_name" content="Shivam Kumar (ShivamKR12)" />
+  <meta property="og:image" content="https://shivamkr12.github.io/android-chrome-512x512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Code &amp; Open Source — Shivam Kumar (ShivamKR12)" />
+  <meta name="twitter:description" content="Public GitHub repositories, live GitHub Pages demos, and open-source work." />
+  <meta name="twitter:image" content="https://shivamkr12.github.io/android-chrome-512x512.png" />
   <!-- Favicon & Brand Icons -->
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
@@ -30,7 +40,7 @@
       <span><strong data-stat="gh-repos">136</strong> Public Repositories</span>
       <span><strong data-stat="gh-stars">484</strong> Total Stars</span>
       <span><strong data-stat="gh-forks">12</strong> Forks</span>
-      <span><strong data-stat="gh-pages">34</strong> Live GitHub Pages</span>
+      <span><strong data-stat="gh-pages">44</strong> Live GitHub Pages</span>
     </div>
 
     <hr class="section-divider" style="margin: 24px 0 32px;" />
@@ -43,6 +53,80 @@
         <div class="gh-stat-item"><img class="gh-stat-img" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ShivamKR12&amp;layout=compact&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;text_color=e6edf3&amp;border_radius=6" /></div>
         <div class="gh-stat-item"><img class="gh-stat-img" referrerpolicy="no-referrer" loading="lazy" decoding="async" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=ShivamKR12&amp;background=161b22&amp;border=30363d&amp;ring=238636&amp;fire=3fb950&amp;currStreakLabel=58a6ff&amp;sideLabels=8b949e&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=8b949e&amp;border_radius=6" /></div>
       </div>
+    </div>
+
+    <h2 class="section-heading">Featured Engineering Highlights</h2>
+    <p class="section-sub">Core systems, upstream open-source work, and architecture notes.</p>
+
+    <div class="gh-featured-grid">
+      <article class="project-card">
+        <div>
+          <div class="project-card-top">
+            <a class="project-name mono" href="https://github.com/ShivamKR12/Pyrite" target="_blank" rel="noopener noreferrer">Pyrite</a>
+            <span class="project-badge">Engine</span>
+          </div>
+          <p class="project-desc">
+            Procedural 3D voxel engine in Python with ModernGL, Pygame-CE, Numba JIT, PyGLM, OpenSimplex, and GLSL shaders.
+          </p>
+          <ul class="project-highlights">
+            <li><strong>Approach:</strong> Numba-accelerated greedy meshing + multithreaded chunks</li>
+            <li><strong>Rendering:</strong> Volumetric BFS lighting &amp; frustum culling</li>
+            <li><strong>Persistence:</strong> SQLite WAL world storage &amp; Sphinx docs</li>
+          </ul>
+        </div>
+        <div class="project-footer">
+          <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#3572A5;"></span>Python · MIT</span>
+          <span class="repo-meta-right">
+            <span>&#9733; 5</span>
+            <a class="demo-link" href="https://shivamkr12.github.io/Pyrite/" target="_blank" rel="noopener noreferrer">Live Docs</a>
+          </span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div>
+          <div class="project-card-top">
+            <a class="project-name mono" href="https://github.com/pygame-community/pygame-ce/releases" target="_blank" rel="noopener noreferrer">pygame-ce #3864</a>
+            <span class="project-badge pr">Merged · v2.5.8</span>
+          </div>
+          <p class="project-desc">
+            Upstream pull request to <span class="mono">pygame-community/pygame-ce</span> fixing deprecated vector rotation methods.
+          </p>
+          <ul class="project-highlights">
+            <li><strong>Problem:</strong> <span class="mono">rotate_y_ip_rad</span> &amp; <span class="mono">rotate_z_ip_rad</span> rotated around X</li>
+            <li><strong>Approach:</strong> Fixed C math axis mapping &amp; added unit tests</li>
+            <li><strong>Result:</strong> Merged and released in pygame-ce v2.5.8</li>
+          </ul>
+        </div>
+        <div class="project-footer">
+          <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#555555;"></span>C / Python</span>
+          <span>Open Source PR</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div>
+          <div class="project-card-top">
+            <a class="project-name mono" href="https://github.com/ShivamKR12/Level_Editor" target="_blank" rel="noopener noreferrer">Level_Editor</a>
+            <span class="project-badge">Tooling</span>
+          </div>
+          <p class="project-desc">
+            Extensible 3D level editor and world construction tool built for the Ursina game engine.
+          </p>
+          <ul class="project-highlights">
+            <li><strong>Problem:</strong> Rapid 3D scene layout without writing boilerplate coordinates</li>
+            <li><strong>Approach:</strong> Interactive viewport tools &amp; scene export workflow</li>
+            <li><strong>Ecosystem:</strong> Paired with <span class="mono">awesome-ursina</span> (16 stars)</li>
+          </ul>
+        </div>
+        <div class="project-footer">
+          <span class="lang-dot-wrap"><span class="lang-dot" style="background-color:#3572A5;"></span>Python</span>
+          <span class="repo-meta-right">
+            <span>&#9733; 9</span>
+            <span>2 forks</span>
+          </span>
+        </div>
+      </article>
     </div>
 
     <h2 class="section-heading">Repositories</h2>

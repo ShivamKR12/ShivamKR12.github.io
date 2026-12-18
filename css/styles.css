@@ -151,8 +151,8 @@ h1, h2, h3, h4, p, ul, ol {
 
 .skip-link {
   position: absolute;
-  left: -9999px;
-  top: 12px;
+  left: 16px;
+  top: -60px;
   z-index: 100;
   background-color: var(--accent);
   color: var(--accent-fg);
@@ -163,17 +163,22 @@ h1, h2, h3, h4, p, ul, ol {
   text-decoration: none;
 }
 
+.skip-link:focus,
 .skip-link:focus-visible {
-  left: 16px;
+  top: 12px;
   outline: 2px solid var(--text);
   outline-offset: 2px;
 }
 
 a:focus-visible,
-button:focus-visible,
-.search-input:focus-visible {
+button:focus-visible {
   outline: 2px solid var(--link);
   outline-offset: 2px;
+}
+
+.search-input:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 1px;
 }
 
 .container {
@@ -513,7 +518,7 @@ main.container {
 }
 
 .platform-pill.compact {
-  padding: 7px 11px;
+  padding: 6px 10px;
   font-size: 12.5px;
   gap: 6px;
   border-radius: 5px;
@@ -855,45 +860,6 @@ main.container {
   text-decoration: underline;
 }
 
-.game-links-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.game-src-link {
-  font-size: 12.5px;
-  font-weight: 600;
-  color: var(--muted);
-  text-decoration: none;
-}
-
-.game-src-link:hover {
-  color: var(--text);
-  text-decoration: underline;
-}
-
-.game-devlog-note {
-  font-size: 12px;
-  color: var(--muted);
-  margin: 8px 0 0;
-  padding-left: 8px;
-  border-left: 2px solid #fa5c5c;
-  line-height: 1.45;
-}
-
-.game-devlog-note a {
-  color: #da2c49;
-  font-weight: 600;
-}
-
-.game-stats {
-  font-size: 12px;
-  font-weight: 600;
-  color: #444444;
-}
-
-
 .empty-state {
   grid-column: 1 / -1;
   padding: 28px 16px;
@@ -1073,8 +1039,8 @@ main.container {
 }
 
 .itch-btn:hover {
-  background-color: #b92b2b;
-  border-color: #b92b2b;
+  background-color: #b82b2b;
+  border-color: #b82b2b;
   text-decoration: none;
 }
 
@@ -1412,6 +1378,7 @@ main.container {
 }
 
 .about-label {
+  margin: 0;
   font-size: 13px;
   font-weight: 600;
   text-transform: uppercase;
@@ -1673,49 +1640,13 @@ main.container {
   }
 }
 
-/* === Multi-Page & Accessibility Patch === */
-.skip-link {
-  position: absolute;
-  left: 16px;
-  top: -60px;
-  z-index: 100;
-  padding: 8px 14px;
-  background-color: var(--accent);
-  color: var(--accent-fg);
-  border-radius: 6px;
-  font-weight: 600;
-  text-decoration: none;
-}
-.skip-link:focus,
-.skip-link:focus-visible { top: 12px; }
-
-:focus-visible {
-  outline: 2px solid var(--link);
-  outline-offset: 2px;
-}
-
-.search-input:focus-visible {
-  outline: 2px solid var(--link);
-  outline-offset: 1px;
-}
-
+/* === Multi-Page & Accessibility Enhancements === */
 .brand-btn,
 .brand-btn:hover,
 .nav-btn,
 .nav-btn:hover {
   text-decoration: none;
 }
-
-/* WCAG AA contrast fix for white text on itch.io red */
-body[data-view="games"] {
-  --accent: #d93838;
-  --nav-active-bg: #d93838;
-}
-body[data-view="games"] .nav-btn[aria-current="page"] { border-color: #d93838; }
-.itch-btn { background-color: #d93838; border-color: #d93838; }
-.itch-btn:hover { background-color: #b82b2b; border-color: #b82b2b; }
-
-.platform-pill.compact { padding: 6px 10px; }
 
 /* Hall of Fame (Community) */
 .skills-strip { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px; }

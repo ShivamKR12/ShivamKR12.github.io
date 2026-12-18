@@ -4,8 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Me — Shivam Kumar (ShivamKR12)</title>
-  <meta name="description" content="Background, education at Chandigarh University, technical stack, and developer platform presence of Shivam Kumar (ShivamKR12)." />
+  <meta name="description" content="Background, education at Chandigarh University, categorized technical stack, and developer platform presence of Shivam Kumar (ShivamKR12)." />
   <link rel="canonical" href="https://shivamkr12.github.io/about.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About Me — Shivam Kumar (ShivamKR12)" />
+  <meta property="og:description" content="Education, categorized technical stack, and developer platform presence of Shivam Kumar (ShivamKR12)." />
+  <meta property="og:url" content="https://shivamkr12.github.io/about.html" />
+  <meta property="og:site_name" content="Shivam Kumar (ShivamKR12)" />
+  <meta property="og:image" content="https://shivamkr12.github.io/android-chrome-512x512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="About Me — Shivam Kumar (ShivamKR12)" />
+  <meta name="twitter:description" content="Education, technical stack, and developer platform presence." />
+  <meta name="twitter:image" content="https://shivamkr12.github.io/android-chrome-512x512.png" />
   <!-- Favicon & Brand Icons -->
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
@@ -19,11 +29,11 @@
     <div class="eyebrow mono">Background &amp; Platforms</div>
     <h1 class="page-title">About Me</h1>
     <p class="lead">
-      I'm a first-year Computer Science &amp; Engineering student from Patna, Bihar studying at Chandigarh University. Over 6+ years of self-taught programming, I've enjoyed figuring out how software works under the hood—spanning voxel engines, real-time graphics, AI tools, Android apps, cross-platform games, and developer communities.
+      I'm a Computer Science &amp; Engineering student from Patna, Bihar studying at Chandigarh University. I've spent 6+ years learning programming independently, primarily through Python, personal projects, and experimentation—spanning voxel engines, real-time graphics, AI tools, Android apps, cross-platform games, and developer communities.
     </p>
 
-    <div class="about-grid">
-      <div class="about-label"><span class="section-dot" style="background-color:#4285f4;"></span><span>Education</span></div>
+    <section class="about-grid" aria-labelledby="about-edu">
+      <h2 id="about-edu" class="about-label"><span class="section-dot" style="background-color:#4285f4;"></span><span>Education</span></h2>
       <div class="about-content">
         <h3>Chandigarh University</h3>
         <div class="about-meta">B.E. in Computer Science &amp; Engineering · Aug 2026 – Present</div>
@@ -32,26 +42,30 @@
           <li>My coursework and self-study cover C/C++, systems programming, linear algebra, computer graphics, AI/ML, and cloud tooling.</li>
         </ul>
       </div>
-    </div>
+    </section>
 
-    <div class="about-grid">
-      <div class="about-label"><span class="section-dot" style="background-color:#3fb950;"></span><span>Tools &amp; Stack</span></div>
+    <section class="about-grid" aria-labelledby="about-stack">
+      <h2 id="about-stack" class="about-label"><span class="section-dot" style="background-color:#3fb950;"></span><span>Tools &amp; Stack</span></h2>
       <div class="about-content">
         <dl class="tools-dl">
-          <dt class="accent-blue">Languages</dt>
-          <dd>Python (3.12 / 3.13), C, C++, Kotlin, TypeScript, JavaScript, GDScript, GLSL, HTML5, CSS3, Bash</dd>
-          <dt class="accent-coral">Graphics &amp; Engines</dt>
-          <dd>ModernGL, Pygame-CE, Panda3D, Ursina, Godot, OpenGL, Vulkan, WebGL, Blender</dd>
-          <dt class="accent-green">Systems &amp; AI</dt>
-          <dd>Numba JIT, SQLite (WAL), Jetpack Compose, Next.js, Streamlit, FastAPI, NumPy, PyTorch, Playwright</dd>
-          <dt class="accent-gblue">Cloud &amp; Build</dt>
-          <dd>Google Cloud, GitHub Actions, Docker, Pygbag (WebAssembly), PyInstaller, Git, VS Code</dd>
+          <dt class="accent-blue">Primary language</dt>
+          <dd>Python</dd>
+          <dt class="accent-green">Also building with</dt>
+          <dd>Kotlin, JavaScript, TypeScript, GDScript, HTML5, CSS3, Bash</dd>
+          <dt class="accent-coral">Currently learning</dt>
+          <dd>C, C++, GLSL</dd>
+          <dt class="accent-coral">Graphics &amp; engines</dt>
+          <dd>ModernGL, Pygame-CE, Panda3D, Ursina, Godot, OpenGL, WebGL</dd>
+          <dt class="accent-green">AI &amp; systems</dt>
+          <dd>NumPy, Numba JIT, PyTorch, SQLite (WAL), FastAPI, Next.js, Jetpack Compose, Playwright</dd>
+          <dt class="accent-gblue">Cloud &amp; tooling</dt>
+          <dd>Google Cloud, GitHub Actions, Docker, Pygbag (WebAssembly), PyInstaller, Git</dd>
         </dl>
       </div>
-    </div>
+    </section>
 
-    <div class="about-grid">
-      <div class="about-label"><span class="section-dot" style="background-color:#ffa116;"></span><span>Where I'm Active</span></div>
+    <section class="about-grid" aria-labelledby="about-presence">
+      <h2 id="about-presence" class="about-label"><span class="section-dot" style="background-color:#ffa116;"></span><span>Where I'm Active</span></h2>
       <div class="about-content">
         <div class="presence-list">
           <div class="presence-row accent-github">
@@ -60,21 +74,31 @@
             <div class="presence-actions"><a class="platform-pill compact plat-github" href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-github"/></svg><span>GitHub</span></a></div>
           </div>
           <div class="presence-row accent-itch">
-            <div class="presence-head"><span class="presence-title">itch.io</span><span class="resume-date mono"><span data-stat="itch-games">23</span> Games · <span data-stat="itch-views">423</span> Views</span></div>
+            <div class="presence-head"><span class="presence-title">itch.io</span><span class="resume-date mono"><span data-stat="itch-games">23</span> Games · <span data-stat="itch-views">425</span> Views</span></div>
             <p class="presence-detail">My indie storefront with free desktop, Android, and HTML5 browser-playable releases.</p>
             <div class="presence-actions"><a class="platform-pill compact plat-itch" href="https://shivamkr12.itch.io/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-itch"/></svg><span>itch.io</span></a></div>
           </div>
           <div class="presence-row accent-google">
-            <div class="presence-head"><span class="presence-title">Google &amp; GDG</span><span class="resume-date mono">GID 16106 · <span data-stat="skills-badges">33</span> Skills Badges</span></div>
-            <p class="presence-detail">Google Student Ambassador, GDG on Campus member, and <span data-stat="credly-badges">16</span> Credly-verified Google Cloud skill badges.</p>
+            <div class="presence-head"><span class="presence-title">Google &amp; GDG</span><span class="resume-date mono">GID 16106 (2026) · <span data-stat="skills-badges">59</span> Skills Badges</span></div>
+            <p class="presence-detail">Google Student Ambassador (2026), GDG on Campus member, <strong data-stat="skills-points">6,155</strong> Google Skills pts (<span data-stat="skills-league">Gold League</span>), and <span data-stat="credly-badges">16</span> Credly-verified Google Cloud skill badges.</p>
             <div class="presence-actions">
               <a class="platform-pill compact plat-google" href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-google"/></svg><span>g.dev</span></a>
               <a class="platform-pill compact plat-google" href="https://www.credly.com/users/shivam-kumar.717423cd/badges/credly" target="_blank" rel="noopener noreferrer"><span>Credly</span></a>
             </div>
           </div>
+          <div class="presence-row accent-profiles">
+            <div class="presence-head"><span class="presence-title">Connect &amp; Profiles</span></div>
+            <p class="presence-detail">Technical updates on LinkedIn, problem solving on LeetCode and HackerRank, and ML notebooks on Kaggle.</p>
+            <div class="presence-actions">
+              <a class="platform-pill compact plat-linkedin" href="https://www.linkedin.com/in/shivam-kumar-45783a430/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-linkedin"/></svg><span>LinkedIn</span></a>
+              <a class="platform-pill compact plat-leetcode" href="https://leetcode.com/u/ShivamKR12_/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-leetcode"/></svg><span>LeetCode</span></a>
+              <a class="platform-pill compact plat-hackerrank" href="https://www.hackerrank.com/profile/26bcs12772" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-hackerrank"/></svg><span>HackerRank</span></a>
+              <a class="platform-pill compact plat-kaggle" href="https://www.kaggle.com/shivamkr9756" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-kaggle"/></svg><span>Kaggle</span></a>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
   </main>
 
   <script src="data/repos.js"></script>
