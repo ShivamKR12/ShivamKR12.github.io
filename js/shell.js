@@ -2,17 +2,6 @@
 (function () {
   "use strict";
 
-  const view = document.body.getAttribute("data-view") || "home";
-
-  const NAV_ITEMS = [
-    { id: "home", label: "Home", href: "index.html" },
-    { id: "code", label: "Code", href: "code.html" },
-    { id: "games", label: "Games", href: "games.html" },
-    { id: "community", label: "Community", href: "community.html" },
-    { id: "posts", label: "Posts", href: "posts.html" },
-    { id: "about", label: "About", href: "about.html" }
-  ];
-
   const SVG_SPRITE = `
     <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
       <symbol id="ico-github" viewBox="0 0 24 24" fill="currentColor">
@@ -38,51 +27,9 @@
       </symbol>
     </svg>`;
 
-  function navLinksHtml() {
-    return NAV_ITEMS.map((item) => {
-      const current = item.id === view ? ' aria-current="page"' : "";
-      return `<li><a class="nav-btn" href="${item.href}"${current}>${item.label}</a></li>`;
-    }).join("");
+  if (!document.getElementById("ico-github")) {
+    document.body.insertAdjacentHTML("afterbegin", SVG_SPRITE);
   }
-
-  document.body.insertAdjacentHTML("afterbegin", SVG_SPRITE + `
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand-btn" href="index.html" aria-label="Shivam Kumar, Home">
-          <span>Shivam Kumar</span>
-          <span class="brand-handle mono">@ShivamKR12</span>
-        </a>
-        <nav aria-label="Primary">
-          <ul class="nav-list">${navLinksHtml()}</ul>
-        </nav>
-        <div class="header-meta">
-          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
-        </div>
-      </div>
-      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
-        <ul class="mobile-nav-list">${navLinksHtml()}</ul>
-      </nav>
-    </header>
-  `);
-
-  document.body.insertAdjacentHTML("beforeend", `
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div>
-          <strong style="color:var(--text);">Shivam Kumar</strong> (<span class="mono">ShivamKR12</span>) · Chandigarh University
-        </div>
-        <div class="footer-links">
-          ${NAV_ITEMS.map((i) => `<a class="footer-view-btn" href="${i.href}">${i.label}</a>`).join("")}
-          <span aria-hidden="true">·</span>
-          <a class="platform-pill compact plat-github" href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-github"/></svg><span>GitHub</span></a>
-          <a class="platform-pill compact plat-itch" href="https://shivamkr12.itch.io/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-itch"/></svg><span>itch.io</span></a>
-          <a class="platform-pill compact plat-google" href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-google"/></svg><span>g.dev</span></a>
-          <a class="platform-pill compact plat-linkedin" href="https://www.linkedin.com/in/shivam-kumar-45783a430/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-linkedin"/></svg><span>LinkedIn</span></a>
-        </div>
-      </div>
-    </footer>
-  `);
 
   const menuBtn = document.getElementById("mobileMenuBtn");
   const mobileNav = document.getElementById("mobileNav");

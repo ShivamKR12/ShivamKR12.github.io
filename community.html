@@ -25,6 +25,39 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body data-view="community">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-btn" href="index.html" aria-label="Shivam Kumar, Home">
+        <span>Shivam Kumar</span>
+        <span class="brand-handle mono">@ShivamKR12</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-btn" href="index.html">Home</a></li>
+          <li><a class="nav-btn" href="code.html">Code</a></li>
+          <li><a class="nav-btn" href="games.html">Games</a></li>
+          <li><a class="nav-btn" href="community.html" aria-current="page">Community</a></li>
+          <li><a class="nav-btn" href="posts.html">Posts</a></li>
+          <li><a class="nav-btn" href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="header-meta">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a class="nav-btn" href="index.html">Home</a></li>
+        <li><a class="nav-btn" href="code.html">Code</a></li>
+        <li><a class="nav-btn" href="games.html">Games</a></li>
+        <li><a class="nav-btn" href="community.html" aria-current="page">Community</a></li>
+        <li><a class="nav-btn" href="posts.html">Posts</a></li>
+        <li><a class="nav-btn" href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main id="main-content" class="container" tabindex="-1">
     <div class="google-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
 
@@ -84,8 +117,29 @@
     </div>
   </main>
 
-  <script src="data/achievements.js"></script>
-  <script src="js/shell.js"></script>
-  <script src="js/render.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--text);">Shivam Kumar</strong> (<span class="mono">ShivamKR12</span>) · Chandigarh University
+      </div>
+      <div class="footer-links">
+        <a class="footer-view-btn" href="index.html">Home</a>
+        <a class="footer-view-btn" href="code.html">Code</a>
+        <a class="footer-view-btn" href="games.html">Games</a>
+        <a class="footer-view-btn" href="community.html">Community</a>
+        <a class="footer-view-btn" href="posts.html">Posts</a>
+        <a class="footer-view-btn" href="about.html">About</a>
+        <span aria-hidden="true">·</span>
+        <a class="platform-pill compact plat-github" href="https://github.com/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-github"/></svg><span>GitHub</span></a>
+        <a class="platform-pill compact plat-itch" href="https://shivamkr12.itch.io/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-itch"/></svg><span>itch.io</span></a>
+        <a class="platform-pill compact plat-google" href="https://g.dev/ShivamKR12" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-google"/></svg><span>g.dev</span></a>
+        <a class="platform-pill compact plat-linkedin" href="https://www.linkedin.com/in/shivam-kumar-45783a430/" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-linkedin"/></svg><span>LinkedIn</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/achievements.js" defer></script>
+  <script src="js/shell.js" defer></script>
+  <script src="js/render.js" defer></script>
 </body>
 </html>
