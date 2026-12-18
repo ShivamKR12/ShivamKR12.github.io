@@ -145,6 +145,14 @@ a:hover {
   text-decoration: underline;
 }
 
+p a:not([class]),
+li a:not([class]),
+.home-notes-body a:not([class]),
+.community-block a:not([class]) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 h1, h2, h3, h4, p, ul, ol {
   margin-top: 0;
 }
