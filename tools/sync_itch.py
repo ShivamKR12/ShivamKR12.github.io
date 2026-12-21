@@ -8,6 +8,13 @@ import requests
 
 OUTPUT_PATH = Path("data/games.js")
 
+# Still returned by the itch.io API as published, but their public pages are
+# gone (HTTP 404), so they must not be published on the portfolio.
+HIDDEN_GAME_IDS = {
+    5373139,  # FlapPyBird
+    5170140,  # InkSpill
+}
+
 
 def fetch_games(api_key: str) -> list[dict]:
     url = f"https://itch.io/api/1/{api_key}/my-games"
@@ -45,7 +52,7 @@ def build_payload(raw_games: list[dict]) -> dict:
     browser_embeds = 0
 
     for game in raw_games:
-        if not game.get("published"):
+        if not game.get("published") or game.get("id") in HIDDEN_GAME_IDS:
             continue
 
         views = int(game.get("views_count", 0))
