@@ -160,9 +160,11 @@
     if (!grid || !data || !Array.isArray(data.games)) return;
 
     const countEl = document.getElementById("gameCountLabel");
+    const searchEl = document.getElementById("gameSearchInput");
     const allPill = document.querySelector('#gameFilterPills [data-game-filter="all"]');
     if (allPill) allPill.textContent = `All (${data.games.length})`;
     let filter = "all";
+    let query = "";
     let visibleCount = PAGE_SIZE;
     const updatePager = setupPager("gameLoadMoreWrap", "gameLoadMoreBtn", () => {
       visibleCount += PAGE_SIZE;
@@ -185,22 +187,50 @@
     }, true);
 
     function render() {
-      const list = data.games.filter((g) => {
+      const q = query.trim().toLowerCase();
+      let list = data.games.filter((g) => {
         if (filter === "browser") return g.type === "html" || g.platforms.includes("HTML5");
         if (filter === "desktop") return g.platforms.some((p) => ["Windows", "macOS", "Linux"].includes(p));
         if (filter === "android") return g.platforms.includes("Android");
         return true;
       });
+      if (q) {
+        list = list.filter((g) => {
+          const platforms = g.platforms || [];
+          const haystack = [
+            g.title,
+            g.short_text,
+            g.classification,
+            platforms.join(" "),
+            g.type === "html" ? "browser playable html5" : "",
+            platforms.some((p) => ["Windows", "macOS", "Linux"].includes(p)) ? "desktop" : ""
+          ].filter(Boolean).join(" ").toLowerCase();
+          return haystack.includes(q);
+        });
+      }
 
       const shown = list.slice(0, visibleCount);
       if (countEl) {
-        countEl.textContent = shown.length < list.length
-          ? `Showing ${shown.length} of ${list.length} games`
-          : `Showing ${list.length} ${list.length === 1 ? "game" : "games"}`;
+        const total = data.games.length;
+        const isFiltered = Boolean(q) || filter !== "all";
+        const noun = list.length === 1 ? "game" : "games";
+        if (isFiltered) {
+          countEl.textContent = list.length === 0
+            ? `No matching games (${total} total)`
+            : shown.length < list.length
+              ? `Showing ${shown.length} of ${list.length} matching ${noun} (${total} total)`
+              : `Showing ${list.length} matching ${noun} (${total} total)`;
+        } else {
+          countEl.textContent = shown.length < list.length
+            ? `Showing ${shown.length} of ${list.length} games`
+            : `Showing ${list.length} ${noun}`;
+        }
       }
       updatePager(shown.length, list.length);
       if (!shown.length) {
-        grid.innerHTML = '<div class="empty-state">No games match this filter.</div>';
+        grid.innerHTML = query.trim()
+          ? `<div class="empty-state">No games match "${esc(query)}".</div>`
+          : '<div class="empty-state">No games match this filter.</div>';
         return;
       }
 
@@ -254,6 +284,7 @@
         render();
       });
     });
+    if (searchEl) searchEl.addEventListener("input", (e) => { query = e.target.value; visibleCount = PAGE_SIZE; render(); });
     render();
   }
 

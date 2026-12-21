@@ -27,6 +27,8 @@ jobs:
             --exclude "leetcode.com"
             --exclude "hackerrank.com"
             --exclude "skills.google/course_templates/"
+            --exclude "github-readme-stats.shion.dev"
+            --exclude "streak-stats.demolab.com"
             "./*.html" "./data/*.js"
           fail: true
         env:

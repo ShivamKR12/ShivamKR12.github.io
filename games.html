@@ -86,8 +86,10 @@
         <button type="button" class="filter-pill" aria-pressed="false" data-game-filter="desktop">Desktop</button>
         <button type="button" class="filter-pill" aria-pressed="false" data-game-filter="android">Android</button>
       </div>
-      <span class="mono" style="font-size:12.5px; color:var(--muted);" id="gameCountLabel" aria-live="polite"></span>
+      <input type="search" id="gameSearchInput" class="search-input" placeholder="Search games, platforms..." aria-label="Search games" />
     </div>
+
+    <p class="section-sub" id="gameCountLabel" aria-live="polite" style="margin-bottom:16px;"></p>
 
     <div class="games-grid" id="gamesGrid"></div>
     <div class="load-more-wrap" id="gameLoadMoreWrap" hidden>
