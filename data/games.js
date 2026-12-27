@@ -2,8 +2,8 @@
 window.PORTFOLIO_GAMES = {
   "totals": {
     "games": 21,
-    "views": 436,
-    "downloads": 89,
+    "views": 462,
+    "downloads": 151,
     "browser_embeds": 7
   },
   "games": [
@@ -13,8 +13,8 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/wolfenstein-3d",
       "short_text": "A fast-paced retro FPS built with Pygame and ModernGL,inspired by classic 90s shooters.",
       "cover_url": "https://img.itch.zone/aW1nLzI5OTM4OTUzLnBuZw==/315x250%23c/XbK9dt.png",
-      "views": 96,
-      "downloads": 34,
+      "views": 101,
+      "downloads": 40,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -31,8 +31,8 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/pydoom",
       "short_text": "The infamous first-person-shooter \"Doom\" made in python",
       "cover_url": "https://img.itch.zone/aW1nLzI1NjkyODE0LmpwZw==/315x250%23c/Na3T0L.jpg",
-      "views": 60,
-      "downloads": 11,
+      "views": 62,
+      "downloads": 13,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -47,8 +47,8 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/roaming-ralph",
       "short_text": "The classic Panda3D example of Ralph running on uneven Terrain. For windows, mac, linux and browser",
       "cover_url": "https://img.itch.zone/aW1nLzI2MDU3OTEzLnBuZw==/315x250%23c/dJNchS.png",
-      "views": 40,
-      "downloads": 3,
+      "views": 42,
+      "downloads": 6,
       "type": "html",
       "classification": "game",
       "platforms": [
@@ -66,8 +66,8 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/fruit-ninja",
       "short_text": "",
       "cover_url": "https://img.itch.zone/aW1nLzI5OTMyOTE0LnBuZw==/315x250%23c/NQgpXT.png",
-      "views": 34,
-      "downloads": 14,
+      "views": 37,
+      "downloads": 19,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -85,8 +85,8 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/monster-battle",
       "short_text": "A turn-based monster battling RPG built with Python.",
       "cover_url": "https://img.itch.zone/aW1nLzI3MTEyMTk0LnBuZw==/315x250%23c/SA56qj.png",
-      "views": 33,
-      "downloads": 4,
+      "views": 34,
+      "downloads": 10,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -99,13 +99,31 @@ window.PORTFOLIO_GAMES = {
       "created_at": "2026-05-06 15:21:34"
     },
     {
+      "id": 5041165,
+      "title": "Rally",
+      "url": "https://shivamkr12.itch.io/rally",
+      "short_text": "",
+      "cover_url": "https://img.itch.zone/aW1nLzMwMTg1MTE2LnBuZw==/315x250%23c/uOY9oU.png",
+      "views": 31,
+      "downloads": 12,
+      "type": "default",
+      "classification": "game",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "published_at": "2026-09-22 19:27:14",
+      "created_at": "2026-09-22 19:26:46"
+    },
+    {
       "id": 4367413,
       "title": "Flippy",
       "url": "https://shivamkr12.itch.io/flippy",
       "short_text": "A classic tile-flipping strategy game inspired by Reversi. Play against the computer and control the board.",
       "cover_url": "https://img.itch.zone/aW1nLzI5Nzc1NjYwLnBuZw==/315x250%23c/iF1osE.png",
-      "views": 30,
-      "downloads": 3,
+      "views": 31,
+      "downloads": 8,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -118,31 +136,13 @@ window.PORTFOLIO_GAMES = {
       "created_at": "2026-03-11 13:50:30"
     },
     {
-      "id": 5041165,
-      "title": "Rally",
-      "url": "https://shivamkr12.itch.io/rally",
-      "short_text": "",
-      "cover_url": "https://img.itch.zone/aW1nLzMwMTg1MTE2LnBuZw==/315x250%23c/uOY9oU.png",
-      "views": 25,
-      "downloads": 7,
-      "type": "default",
-      "classification": "game",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "published_at": "2026-09-22 19:27:14",
-      "created_at": "2026-09-22 19:26:46"
-    },
-    {
       "id": 4303643,
       "title": "Snake",
       "url": "https://shivamkr12.itch.io/snake",
       "short_text": "",
       "cover_url": "https://img.itch.zone/aW1nLzI1NjcxMjkyLnBuZw==/315x250%23c/siSzXD.png",
-      "views": 18,
-      "downloads": 6,
+      "views": 19,
+      "downloads": 9,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -158,8 +158,8 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/four-in-a-row",
       "short_text": "A simple Connect Four–style game with smooth animations and an AI opponent.",
       "cover_url": "https://img.itch.zone/aW1nLzI5OTM4OTI0LnBuZw==/315x250%23c/NOJe6z.png",
-      "views": 15,
-      "downloads": 1,
+      "views": 16,
+      "downloads": 4,
       "type": "html",
       "classification": "game",
       "platforms": [
@@ -188,13 +188,29 @@ window.PORTFOLIO_GAMES = {
       "created_at": "2026-03-10 17:55:20"
     },
     {
+      "id": 4950629,
+      "title": "Arkanoid",
+      "url": "https://shivamkr12.itch.io/arkanoid",
+      "short_text": "Smash bricks, catch power-ups, and survive the bouncing chaos in this fast-paced arcade revival.",
+      "cover_url": "https://img.itch.zone/aW1nLzI5NjE3NTY1LnBuZw==/315x250%23c/EGUFg5.png",
+      "views": 13,
+      "downloads": 0,
+      "type": "html",
+      "classification": "game",
+      "platforms": [
+        "HTML5"
+      ],
+      "published_at": "2026-08-29 19:16:09",
+      "created_at": "2026-08-29 19:04:53"
+    },
+    {
       "id": 4306163,
       "title": "Pong",
       "url": "https://shivamkr12.itch.io/pong",
       "short_text": "The classic arcade game Pong, but with a modern look and experience",
       "cover_url": "https://img.itch.zone/aW1nLzI1Njg2NjczLnBuZw==/315x250%23c/drxt6V.png",
       "views": 12,
-      "downloads": 1,
+      "downloads": 5,
       "type": "html",
       "classification": "game",
       "platforms": [
@@ -213,8 +229,8 @@ window.PORTFOLIO_GAMES = {
       "url": "https://shivamkr12.itch.io/tetromino-tetris",
       "short_text": "",
       "cover_url": "https://img.itch.zone/aW1nLzI1NTYzOTA0LnBuZw==/315x250%23c/CEQv6N.png",
-      "views": 11,
-      "downloads": 1,
+      "views": 12,
+      "downloads": 3,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -225,29 +241,13 @@ window.PORTFOLIO_GAMES = {
       "created_at": "2026-02-13 12:54:53"
     },
     {
-      "id": 4950629,
-      "title": "Arkanoid",
-      "url": "https://shivamkr12.itch.io/arkanoid",
-      "short_text": "Smash bricks, catch power-ups, and survive the bouncing chaos in this fast-paced arcade revival.",
-      "cover_url": "https://img.itch.zone/aW1nLzI5NjE3NTY1LnBuZw==/315x250%23c/EGUFg5.png",
-      "views": 11,
-      "downloads": 0,
-      "type": "html",
-      "classification": "game",
-      "platforms": [
-        "HTML5"
-      ],
-      "published_at": "2026-08-29 19:16:09",
-      "created_at": "2026-08-29 19:04:53"
-    },
-    {
       "id": 5032420,
       "title": "Chess",
       "url": "https://shivamkr12.itch.io/chess",
       "short_text": "A 3D Chess Game",
       "cover_url": "https://img.itch.zone/aW1nLzMwMTI5Mjc2LnBuZw==/315x250%23c/o155e8.png",
-      "views": 9,
-      "downloads": 1,
+      "views": 10,
+      "downloads": 4,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -281,7 +281,7 @@ window.PORTFOLIO_GAMES = {
       "short_text": "",
       "cover_url": "https://img.itch.zone/aW1nLzI5OTM5Mjk2LnBuZw==/315x250%23c/j3%2BQFg.png",
       "views": 7,
-      "downloads": 1,
+      "downloads": 4,
       "type": "html",
       "classification": "game",
       "platforms": [
@@ -300,7 +300,7 @@ window.PORTFOLIO_GAMES = {
       "short_text": "",
       "cover_url": "https://img.itch.zone/aW1nLzMwMTg0OTA0LnBuZw==/315x250%23c/dF0Vlo.png",
       "views": 5,
-      "downloads": 1,
+      "downloads": 7,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -347,7 +347,7 @@ window.PORTFOLIO_GAMES = {
       "short_text": "",
       "cover_url": "https://img.itch.zone/aW1nLzMwOTU3NjExLmdpZg==/original/ZpPJVz.gif",
       "views": 1,
-      "downloads": 1,
+      "downloads": 4,
       "type": "default",
       "classification": "game",
       "platforms": [
@@ -365,7 +365,7 @@ window.PORTFOLIO_GAMES = {
       "short_text": "",
       "cover_url": "https://img.itch.zone/aW1nLzMwOTU3NzE0LnBuZw==/315x250%23c/8SENzK.png",
       "views": 0,
-      "downloads": 0,
+      "downloads": 3,
       "type": "default",
       "classification": "game",
       "platforms": [

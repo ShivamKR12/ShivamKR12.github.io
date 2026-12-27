@@ -2,9 +2,9 @@
 window.PORTFOLIO_REPOS = {
   "username": "ShivamKR12",
   "totals": {
-    "public_repos": 137,
+    "public_repos": 138,
     "stars": 486,
-    "forks": 13,
+    "forks": 14,
     "pages_demos": 45
   },
   "repos": [
@@ -34,7 +34,7 @@ window.PORTFOLIO_REPOS = {
       "desc": "A GTA-like game made in Godot for desktops and mobiles alike",
       "lang": "GDScript",
       "stars": 10,
-      "forks": 9,
+      "forks": 10,
       "topics": [
         "3d",
         "action",
@@ -2067,8 +2067,8 @@ window.PORTFOLIO_REPOS = {
       "homepage": null,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-20T07:55:37Z",
-      "updated_at": "2026-12-08T18:04:39Z"
+      "pushed_at": "2026-12-20T16:48:18Z",
+      "updated_at": "2026-12-20T16:06:32Z"
     },
     {
       "name": "Microsoft-Azure-AI-Fundamentals",
@@ -3011,7 +3011,7 @@ window.PORTFOLIO_REPOS = {
       "homepage": "https://shivamkr12.github.io/",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-18T05:03:53Z",
+      "pushed_at": "2026-12-21T17:27:05Z",
       "updated_at": "2026-12-18T03:01:13Z"
     },
     {
@@ -3051,6 +3051,22 @@ window.PORTFOLIO_REPOS = {
       "archived": false,
       "pushed_at": "2026-10-06T18:42:01Z",
       "updated_at": "2026-11-11T17:28:11Z"
+    },
+    {
+      "name": "CAMPUS-EVENT-EXPLORER",
+      "url": "https://github.com/ShivamKR12/CAMPUS-EVENT-EXPLORER",
+      "desc": "",
+      "lang": "Other",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "has_pages": false,
+      "pages_url": null,
+      "homepage": null,
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-12-20T13:54:17Z",
+      "updated_at": "2026-12-20T13:54:12Z"
     }
   ]
 };

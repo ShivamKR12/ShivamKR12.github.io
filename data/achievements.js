@@ -2,17 +2,17 @@
    Regenerate with: python tools/achievements_manager.py sync */
 window.PORTFOLIO_ACHIEVEMENTS = {
   "schema": "portfolio-achievements/v1",
-  "generated_at": "2026-12-20T09:13:20+00:00",
+  "generated_at": "2026-12-27T10:00:24+00:00",
   "sources": {
     "google_skills": {
       "url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f",
-      "fetched_at": "2026-12-20T09:13:20+00:00",
+      "fetched_at": "2026-12-27T10:00:24+00:00",
       "format": "server-rendered public profile HTML"
     },
     "credly": {
       "url": "https://www.credly.com/users/shivam-kumar.717423cd/badges/credly",
       "json_url": "https://www.credly.com/users/shivam-kumar.717423cd/badges.json",
-      "fetched_at": "2026-12-20T09:13:20+00:00",
+      "fetched_at": "2026-12-27T10:00:24+00:00",
       "format": "public badge wallet JSON"
     },
     "gdev": {
@@ -26,7 +26,7 @@ window.PORTFOLIO_ACHIEVEMENTS = {
     "profile": {
       "name": "Shivam Kumar",
       "member_since": "2026",
-      "league": "Gold League",
+      "league": "Diamond League",
       "points": 6155,
       "profile_url": "https://www.skills.google/public_profiles/606835d0-6378-4cc4-a6c4-ad308a131d4f"
     },
