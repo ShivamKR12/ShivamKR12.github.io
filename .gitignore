@@ -22,6 +22,7 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Logs and temporary files
+# Logs, temporary files, and personal data archives
 *.log
 *.tmp
+*.zip
