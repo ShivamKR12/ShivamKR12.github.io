@@ -14,11 +14,13 @@ from urllib.parse import urlparse
 PROFILE_URL = "https://www.linkedin.com/in/shivam-kumar-45783a430/"
 JSON_PATH = Path("data/posts.json")
 JS_PATH = Path("data/posts.js")
-EXCERPT_LIMIT = 240
+ACHIEVEMENTS_PATH = Path("data/achievements.json")
+EXCERPT_LIMIT = 180
 TITLE_LIMIT = 85
 
 HASHTAG_RE = re.compile(r"(?<!\w)#([A-Za-z][A-Za-z0-9_]{1,40})")
 URN_RE = re.compile(r"urn:li:[a-zA-Z]+:\d+")
+RM_DATE_RE = re.compile(r"on ([A-Za-z]+ \d+, \d{4} at \d+:\d+ [AP]M)")
 
 
 def normalize_url(raw: str | None) -> str | None:
@@ -31,6 +33,24 @@ def normalize_url(raw: str | None) -> str | None:
     if parsed.scheme != "https" or not parsed.netloc:
         return None
     return url
+
+
+def infer_media_type(url: str | None, hint: str | None = None) -> str | None:
+    if not url:
+        return None
+    low = url.lower()
+    path = urlparse(low).path
+    if hint == "badge" or "images.credly.com" in low:
+        return "badge"
+    if path.endswith(".gif") or "format=gif" in low:
+        return "gif"
+    if (
+        hint == "video"
+        or "dms.licdn.com/playlist/vid/" in low
+        or any(path.endswith(ext) for ext in (".mp4", ".webm", ".mov", ".m4v", ".m3u8"))
+    ):
+        return "video"
+    return "image"
 
 
 def extract_post_id(url: str) -> str:
@@ -56,6 +76,40 @@ def clean_date(raw: str | None) -> str:
     return text[:10] if text else ""
 
 
+def parse_timestamp(raw: str | None) -> datetime | None:
+    text = (raw or "").strip()
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y/%m/%d %H:%M:%S"):
+        try:
+            return datetime.strptime(text.split(" UTC")[0].strip(), fmt)
+        except ValueError:
+            continue
+    return None
+
+
+def clean_commentary(raw: str | None) -> str:
+    if not raw:
+        return ""
+    lines: list[str] = []
+    for line in raw.replace("\r\n", "\n").splitlines():
+        s = line.strip()
+        # Strip stray CSV paragraph-wrapper quotes exported by LinkedIn.
+        if s in ('"', '""'):
+            lines.append("")
+            continue
+        if s.startswith('"') and not s.endswith('"') and s.count('"') == 1:
+            s = s[1:].lstrip()
+        if s.endswith('"') and not s.startswith('"') and s.count('"') == 1:
+            s = s[:-1].rstrip()
+        if s.startswith('""') and s.endswith('""') and len(s) >= 4:
+            s = s[2:-2].strip()
+        elif s.startswith('"') and s.endswith('"') and len(s) >= 2:
+            s = s[1:-1].strip()
+        lines.append(s)
+    cleaned = "\n".join(lines)
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+    return cleaned
+
+
 def extract_tags(commentary: str) -> list[str]:
     seen = set()
     tags = []
@@ -71,7 +125,7 @@ def make_title(commentary: str) -> str:
     for line in commentary.splitlines():
         cleaned = re.sub(r"\s+", " ", line).strip()
         if cleaned:
-            cleaned = re.sub(r"(?<!\w)#[A-Za-z][A-Za-z0-9_]+", "", cleaned).strip(" -–—:·|")
+            cleaned = re.sub(r"(?<!\w)#[A-Za-z][A-Za-z0-9_]+", "", cleaned).strip(" -–—:·|\"")
             if not cleaned:
                 continue
             if len(cleaned) > TITLE_LIMIT:
@@ -86,6 +140,16 @@ def make_excerpt(commentary: str) -> str:
     if len(text) > EXCERPT_LIMIT:
         return text[:EXCERPT_LIMIT].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
     return text
+
+
+def load_credly_lookup() -> dict[str, dict]:
+    if not ACHIEVEMENTS_PATH.exists():
+        return {}
+    try:
+        data = json.loads(ACHIEVEMENTS_PATH.read_text(encoding="utf-8"))
+        return {b["id"]: b for b in data.get("credly", {}).get("badges", []) if b.get("id")}
+    except Exception:
+        return {}
 
 
 def load_existing_posts() -> dict[str, dict]:
@@ -129,10 +193,11 @@ def save_outputs(posts_by_id: dict[str, dict]) -> None:
     print(f"Saved {len(posts)} posts -> {JSON_PATH} and {JS_PATH}")
 
 
-def read_shares_rows(source_path: Path) -> list[dict]:
+def read_archive_csvs(source_path: Path) -> tuple[list[dict], list[dict]]:
     if not source_path.exists():
         sys.exit(f"Error: file not found: {source_path}")
 
+    rm_rows: list[dict] = []
     if source_path.suffix.lower() == ".zip":
         with zipfile.ZipFile(source_path, "r") as zf:
             matches = [n for n in zf.namelist() if Path(n).name.lower() == "shares.csv"]
@@ -143,15 +208,87 @@ def read_shares_rows(source_path: Path) -> list[dict]:
                 )
             with zf.open(matches[0], "r") as raw:
                 text = raw.read().decode("utf-8-sig", errors="replace")
+            rm_matches = [n for n in zf.namelist() if Path(n).name.lower() == "rich_media.csv"]
+            if rm_matches:
+                with zf.open(rm_matches[0], "r") as raw:
+                    rm_text = raw.read().decode("utf-8-sig", errors="replace")
+                rm_rows = list(csv.DictReader(io.StringIO(rm_text)))
     else:
         text = source_path.read_text(encoding="utf-8-sig", errors="replace")
+        rm_sibling = source_path.with_name("Rich_Media.csv")
+        if rm_sibling.exists():
+            rm_rows = list(csv.DictReader(io.StringIO(rm_sibling.read_text(encoding="utf-8-sig", errors="replace"))))
 
-    reader = csv.DictReader(io.StringIO(text))
-    return list(reader)
+    return list(csv.DictReader(io.StringIO(text))), rm_rows
+
+
+def index_rich_media(rm_rows: list[dict], share_rows: list[dict]) -> dict[str, list[dict]]:
+    """Correlate Rich_Media.csv uploads (feed photos/videos/docs) to ShareLink IDs."""
+    parsed_shares: list[tuple[str, datetime, str]] = []
+    for row in share_rows:
+        link = normalize_url(row.get("ShareLink"))
+        dt = parse_timestamp(row.get("Date"))
+        if link and dt:
+            parsed_shares.append((extract_post_id(link), dt, clean_commentary(row.get("ShareCommentary"))))
+
+    by_post: dict[str, list[dict]] = {}
+    for row in rm_rows:
+        dt_str = row.get("Date/Time") or ""
+        link = normalize_url(row.get("Media Link"))
+        if not link:
+            continue
+        low = link.lower()
+        # Skip profile avatar uploads and 20px blur placeholders.
+        if "profile-displayphoto" in low or "profile-originalphoto" in low or "shrink_20" in low:
+            continue
+
+        m = RM_DATE_RE.search(dt_str)
+        if not m:
+            continue
+        rm_dt = datetime.strptime(m.group(1), "%B %d, %Y at %I:%M %p")
+
+        best_id = None
+        best_diff = 121.0
+        for pid, sdt, _comm in parsed_shares:
+            diff = abs((sdt - rm_dt).total_seconds())
+            if diff <= best_diff:
+                best_diff = diff
+                best_id = pid
+
+        if not best_id:
+            continue
+
+        hint = "video" if "video" in dt_str.lower() else "image"
+        mtype = infer_media_type(link, hint=hint)
+        bucket = by_post.setdefault(best_id, [])
+        if not any(item["url"] == link for item in bucket):
+            bucket.append({"url": link, "type": mtype})
+
+    # Prefer high-res/video first within a post's media list.
+    for items in by_post.values():
+        items.sort(key=lambda item: (
+            0 if item["type"] == "video" else 1,
+            0 if "high-res" in item["url"] or "shrink_1280" in item["url"] else 1,
+        ))
+    return by_post
+
+
+def enrich_attachment(shared_url: str | None, credly_map: dict[str, dict]) -> tuple[str | None, str | None]:
+    if not shared_url:
+        return None, None
+    match = re.search(r"credly\.com/badges/([0-9a-f-]+)", shared_url, re.IGNORECASE)
+    if match and match.group(1) in credly_map:
+        badge = credly_map[match.group(1)]
+        return badge.get("display_title"), normalize_url(badge.get("image"))
+    parsed = urlparse(shared_url)
+    host = parsed.netloc.removeprefix("www.")
+    return host or shared_url, None
 
 
 def cmd_import(args: argparse.Namespace) -> None:
-    rows = read_shares_rows(Path(args.source))
+    rows, rm_rows = read_archive_csvs(Path(args.source))
+    rich_media_map = index_rich_media(rm_rows, rows)
+    credly_map = load_credly_lookup()
     posts = load_existing_posts()
     added = 0
     updated = 0
@@ -169,24 +306,30 @@ def cmd_import(args: argparse.Namespace) -> None:
         if args.only_visibility and vis.upper() not in {v.upper() for v in args.only_visibility}:
             continue
 
-        commentary = (row.get("ShareCommentary") or "").strip()
+        commentary = clean_commentary(row.get("ShareCommentary"))
         shared_url = normalize_url(row.get("SharedUrl") or row.get("SharedURL"))
-        media_url = normalize_url(row.get("MediaUrl"))
+        csv_media_url = normalize_url(row.get("MediaUrl"))
         date = clean_date(row.get("Date"))
         tags = extract_tags(commentary)
         post_id = extract_post_id(link)
 
+        media_list = list(rich_media_map.get(post_id, []))
+        if csv_media_url and not any(m["url"] == csv_media_url for m in media_list):
+            media_list.insert(0, {"url": csv_media_url, "type": infer_media_type(csv_media_url)})
+
+        att_title, badge_img = enrich_attachment(shared_url, credly_map)
+        if not media_list and badge_img:
+            media_list.append({"url": badge_img, "type": "badge"})
+
+        media_url = media_list[0]["url"] if media_list else None
+        media_type = media_list[0]["type"] if media_list else None
+        media_count = len(media_list)
+
         existing = posts.get(post_id)
-        if existing:
-            # Preserve hand-edited title, featured flag, or custom tags.
+        if existing and existing.get("source") == "manual":
+            # Keep manually curated entries intact unless URL/date needs refresh.
             existing["url"] = link
             existing["date"] = date or existing.get("date", "")
-            if shared_url and not existing.get("shared_url"):
-                existing["shared_url"] = shared_url
-            if commentary:
-                existing["full_text"] = commentary
-            existing["visibility"] = vis
-            existing["has_media"] = bool(media_url or existing.get("has_media"))
             updated += 1
         else:
             posts[post_id] = {
@@ -198,12 +341,19 @@ def cmd_import(args: argparse.Namespace) -> None:
                 "tags": tags,
                 "url": link,
                 "shared_url": shared_url,
+                "attachment_title": att_title,
+                "media_url": media_url,
+                "media_type": media_type,
+                "media_count": media_count,
                 "has_media": bool(media_url),
                 "visibility": vis,
-                "featured": False,
+                "featured": bool(existing.get("featured")) if existing else False,
                 "source": "export",
             }
-            added += 1
+            if existing:
+                updated += 1
+            else:
+                added += 1
 
     print(f"Processed {len(rows)} rows | added: {added}, updated: {updated}, skipped (no link): {skipped_no_link}")
     if vis_counts:
@@ -224,8 +374,11 @@ def cmd_add(_args: argparse.Namespace) -> None:
     raw_tags = input("Tags (comma-separated, optional): ").strip()
     tags = [t.strip().lstrip("#") for t in raw_tags.split(",") if t.strip()]
     shared_url = normalize_url(input("Attached external link (GitHub/itch.io, optional): ").strip())
+    media_url = normalize_url(input("Media URL (image, GIF, or video, optional): ").strip())
+    media_type = infer_media_type(media_url) if media_url else None
     featured = input("Pin to top? (y/N): ").strip().lower() == "y"
 
+    att_title, _ = enrich_attachment(shared_url, load_credly_lookup())
     post_id = extract_post_id(url)
     posts = load_existing_posts()
     posts[post_id] = {
@@ -237,7 +390,11 @@ def cmd_add(_args: argparse.Namespace) -> None:
         "tags": tags,
         "url": url,
         "shared_url": shared_url,
-        "has_media": False,
+        "attachment_title": att_title,
+        "media_url": media_url,
+        "media_type": media_type,
+        "media_count": 1 if media_url else 0,
+        "has_media": bool(media_url),
         "visibility": "MANUAL",
         "featured": featured,
         "source": "manual",
