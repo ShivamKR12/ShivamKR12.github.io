@@ -5,7 +5,10 @@ import csv
 import io
 import json
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import zipfile
 from datetime import datetime
 from pathlib import Path
@@ -15,8 +18,11 @@ PROFILE_URL = "https://www.linkedin.com/in/shivam-kumar-45783a430/"
 JSON_PATH = Path("data/posts.json")
 JS_PATH = Path("data/posts.js")
 ACHIEVEMENTS_PATH = Path("data/achievements.json")
+ASSETS_DIR = Path("assets/posts")
 EXCERPT_LIMIT = 180
 TITLE_LIMIT = 85
+MAX_IMAGE_WIDTH = 960
+HTTP_HEADERS = {"User-Agent": "Mozilla/5.0"}
 
 HASHTAG_RE = re.compile(r"(?<!\w)#([A-Za-z][A-Za-z0-9_]{1,40})")
 URN_RE = re.compile(r"urn:li:[a-zA-Z]+:\d+")
@@ -285,6 +291,96 @@ def enrich_attachment(shared_url: str | None, credly_map: dict[str, dict]) -> tu
     return host or shared_url, None
 
 
+def mirror_media(post_id: str, media_url: str | None, media_type: str | None) -> tuple[str | None, str | None]:
+    """Mirror volatile/ad-blocked LinkedIn CDN media into local assets/posts/."""
+    if not media_url or media_type == "badge":
+        return media_url, media_type
+
+    slug = re.sub(r"[^A-Za-z0-9._-]+", "_", post_id).strip("_") or "media"
+    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    for ext, mtype in ((".mp4", "video"), (".gif", "gif"), (".webp", "image"), (".jpg", "image"), (".png", "image")):
+        existing = ASSETS_DIR / f"{slug}{ext}"
+        if existing.exists() and existing.stat().st_size > 0:
+            return f"assets/posts/{existing.name}", mtype
+
+    is_licdn = "licdn.com" in urlparse(media_url).netloc.lower()
+    if not is_licdn:
+        return media_url, media_type
+
+    try:
+        import requests
+    except ImportError:
+        return (None, "video_fallback" if media_type == "video" else None)
+
+    if media_type == "video":
+        ffmpeg_bin = shutil.which("ffmpeg")
+        if not ffmpeg_bin:
+            return None, "video_fallback"
+        try:
+            master_resp = requests.get(media_url, headers=HTTP_HEADERS, timeout=20)
+            master_resp.raise_for_status()
+            stream_urls = [l.strip() for l in master_resp.text.splitlines() if l.strip().startswith("http")]
+            if not stream_urls:
+                return None, "video_fallback"
+            sub_url = next((u for u in stream_urls if "hls-480p" in u), stream_urls[-1])
+            pl_resp = requests.get(sub_url, headers=HTTP_HEADERS, timeout=20)
+            pl_resp.raise_for_status()
+            parts: list[str] = []
+            m_init = re.search(r'#EXT-X-MAP:URI="([^"]+)"', pl_resp.text)
+            if m_init:
+                parts.append(m_init.group(1))
+            parts.extend([l.strip() for l in pl_resp.text.splitlines() if l.strip().startswith("http")])
+            if not parts:
+                return None, "video_fallback"
+            out_mp4 = ASSETS_DIR / f"{slug}.mp4"
+            with tempfile.TemporaryDirectory() as td:
+                raw_mp4 = Path(td) / "raw.mp4"
+                with raw_mp4.open("wb") as handle:
+                    for part_url in parts:
+                        seg = requests.get(part_url, headers=HTTP_HEADERS, timeout=20)
+                        seg.raise_for_status()
+                        handle.write(seg.content)
+                subprocess.run(
+                    [ffmpeg_bin, "-y", "-i", str(raw_mp4), "-c", "copy", "-movflags", "+faststart", str(out_mp4)],
+                    check=True,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
+            return f"assets/posts/{out_mp4.name}", "video"
+        except Exception as exc:
+            print(f"Warning: failed to mirror video {post_id}: {exc}")
+            return None, "video_fallback"
+
+    try:
+        resp = requests.get(media_url, headers=HTTP_HEADERS, timeout=20)
+        resp.raise_for_status()
+        ctype = (resp.headers.get("Content-Type") or "").lower()
+        if media_type == "gif" or "image/gif" in ctype:
+            out_gif = ASSETS_DIR / f"{slug}.gif"
+            out_gif.write_bytes(resp.content)
+            return f"assets/posts/{out_gif.name}", "gif"
+        try:
+            from PIL import Image, ImageOps
+            with Image.open(io.BytesIO(resp.content)) as img:
+                img = ImageOps.exif_transpose(img)
+                if img.width > MAX_IMAGE_WIDTH:
+                    new_h = max(1, round(img.height * (MAX_IMAGE_WIDTH / img.width)))
+                    img = img.resize((MAX_IMAGE_WIDTH, new_h), Image.Resampling.LANCZOS)
+                if img.mode not in ("RGB", "RGBA"):
+                    img = img.convert("RGB")
+                out_webp = ASSETS_DIR / f"{slug}.webp"
+                img.save(out_webp, format="WEBP", quality=82, method=6)
+                return f"assets/posts/{out_webp.name}", "image"
+        except ImportError:
+            ext = ".png" if "png" in ctype else ".jpg"
+            out_raw = ASSETS_DIR / f"{slug}{ext}"
+            out_raw.write_bytes(resp.content)
+            return f"assets/posts/{out_raw.name}", "image"
+    except Exception as exc:
+        print(f"Warning: failed to mirror image {post_id}: {exc}")
+        return None, None
+
+
 def cmd_import(args: argparse.Namespace) -> None:
     rows, rm_rows = read_archive_csvs(Path(args.source))
     rich_media_map = index_rich_media(rm_rows, rows)
@@ -323,7 +419,9 @@ def cmd_import(args: argparse.Namespace) -> None:
 
         media_url = media_list[0]["url"] if media_list else None
         media_type = media_list[0]["type"] if media_list else None
+        media_url, media_type = mirror_media(post_id, media_url, media_type)
         media_count = len(media_list)
+        has_media = bool(media_url or media_type == "video_fallback")
 
         existing = posts.get(post_id)
         if existing and existing.get("source") == "manual":
@@ -345,7 +443,7 @@ def cmd_import(args: argparse.Namespace) -> None:
                 "media_url": media_url,
                 "media_type": media_type,
                 "media_count": media_count,
-                "has_media": bool(media_url),
+                "has_media": has_media,
                 "visibility": vis,
                 "featured": bool(existing.get("featured")) if existing else False,
                 "source": "export",

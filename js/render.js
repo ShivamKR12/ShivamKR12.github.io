@@ -19,7 +19,9 @@
   function safeUrl(value) {
     if (typeof value !== "string") return null;
     const trimmed = value.trim();
-    return /^https?:\/\//i.test(trimmed) ? trimmed : null;
+    if (/^https?:\/\//i.test(trimmed)) return trimmed;
+    if (/^assets\/posts\/[A-Za-z0-9._-]+$/i.test(trimmed)) return trimmed;
+    return null;
   }
 
   function initials(title) {
@@ -477,9 +479,20 @@
     }
 
     function renderMedia(p, postUrl) {
+      const mtype = p.media_type || "image";
+      if (mtype === "video_fallback") {
+        const watchUrl = postUrl || safeUrl(p.shared_url) || "#";
+        return `
+          <div class="post-media-wrap">
+            <div class="post-media-video-fallback">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span style="font-size:12.5px; color:#d4d4d8;">LinkedIn video clip</span>
+              <a href="${esc(watchUrl)}" target="_blank" rel="noopener noreferrer">Watch on LinkedIn</a>
+            </div>
+          </div>`;
+      }
       const mediaUrl = safeUrl(p.media_url);
       if (!mediaUrl) return "";
-      const mtype = p.media_type || "image";
       const extraCount = p.media_count && p.media_count > 1
         ? `<span class="post-media-badge mono">+${p.media_count - 1} more</span>`
         : "";
