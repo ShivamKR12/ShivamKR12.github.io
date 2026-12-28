@@ -205,6 +205,7 @@ button:focus-visible {
   z-index: 50;
   background-color: var(--surface);
   border-bottom: 1px solid var(--border);
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
   transition: background-color 0.18s ease, border-color 0.18s ease;
 }
 
@@ -212,14 +213,16 @@ button:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 60px;
+  min-height: 60px;
   gap: 16px;
 }
 
 .brand-btn {
   background: transparent;
   border: none;
-  padding: 0;
+  padding: 6px 0;
+  min-height: 44px;
+  min-width: 0;
   color: var(--text);
   font-family: inherit;
   font-size: 15px;
@@ -227,9 +230,10 @@ button:focus-visible {
   letter-spacing: -0.01em;
   cursor: pointer;
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
   white-space: nowrap;
+  touch-action: manipulation;
 }
 
 .brand-handle {
@@ -258,6 +262,7 @@ button:focus-visible {
   padding: 6px 12px;
   cursor: pointer;
   white-space: nowrap;
+  touch-action: manipulation;
   transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
 }
 
@@ -288,21 +293,69 @@ body[data-view="community"] .nav-btn[aria-current="page"] {
 
 .mobile-menu-btn {
   display: none;
-  background: transparent;
-  border: 1px solid var(--border);
-  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  min-width: 44px;
+  background-color: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
   color: var(--text);
-  padding: 6px 10px;
-  font-size: 13px;
-  font-weight: 500;
+  padding: 8px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
   cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.mobile-menu-btn:hover,
+.mobile-menu-btn:active {
+  background-color: var(--surface-hover);
+}
+
+.mobile-menu-btn .menu-ico {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.mobile-menu-btn .menu-ico-close {
+  display: none;
+}
+
+.mobile-menu-btn[aria-expanded="true"] {
+  background-color: var(--nav-active-bg);
+  color: var(--nav-active-text);
+  border-color: var(--accent);
+}
+
+.mobile-menu-btn[aria-expanded="true"] .menu-ico-open {
+  display: none;
+}
+
+.mobile-menu-btn[aria-expanded="true"] .menu-ico-close {
+  display: block;
 }
 
 .mobile-nav {
   display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 49;
   border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border-strong);
   background-color: var(--surface);
-  padding: 10px 24px 14px;
+  max-height: calc(100dvh - 60px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 12px 24px 16px;
 }
 
 .mobile-nav.open {
@@ -312,16 +365,27 @@ body[data-view="community"] .nav-btn[aria-current="page"] {
 .mobile-nav-list {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 6px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .mobile-nav-list .nav-btn {
+  display: flex;
+  align-items: center;
   width: 100%;
+  min-height: 44px;
   text-align: left;
-  padding: 8px 12px;
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+}
+
+.mobile-nav-list .nav-btn[aria-current="page"] {
+  font-weight: 600;
+  border-left-width: 3px;
+  border-left-color: var(--accent);
 }
 
 /* =========================================================
@@ -1609,21 +1673,32 @@ main.container {
 
 }
 
-@media (max-width: 660px) {
-  main.container {
-    padding: 48px 20px 64px;
-  }
-
-  .view-section {
-    padding-top: 6px;
-  }
-
+@media (max-width: 760px) {
   .nav-list {
     display: none;
   }
 
   .mobile-menu-btn {
-    display: inline-block;
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 660px) {
+  main.container {
+    padding: 40px 16px 60px;
+  }
+
+  .header-inner {
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .mobile-nav {
+    padding: 12px 16px 16px;
+  }
+
+  .view-section {
+    padding-top: 6px;
   }
 
   .page-title {
@@ -1645,6 +1720,18 @@ main.container {
 
   .search-input {
     width: 100%;
+  }
+
+  .filter-pill,
+  .load-more-btn {
+    min-height: 40px;
+    touch-action: manipulation;
+  }
+}
+
+@media (max-width: 420px) {
+  .brand-handle {
+    display: none;
   }
 }
 

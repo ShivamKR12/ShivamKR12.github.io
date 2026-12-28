@@ -31,20 +31,53 @@
     document.body.insertAdjacentHTML("afterbegin", SVG_SPRITE);
   }
 
+  const header = document.querySelector(".site-header");
   const menuBtn = document.getElementById("mobileMenuBtn");
   const mobileNav = document.getElementById("mobileNav");
+
+  function setMenuOpen(open, restoreFocus) {
+    if (!menuBtn || !mobileNav) return;
+    mobileNav.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    if (!open && restoreFocus) menuBtn.focus();
+  }
+
   if (menuBtn && mobileNav) {
     menuBtn.addEventListener("click", () => {
-      const open = mobileNav.classList.toggle("open");
-      menuBtn.setAttribute("aria-expanded", String(open));
+      setMenuOpen(!mobileNav.classList.contains("open"), false);
     });
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && mobileNav.classList.contains("open")) {
-        mobileNav.classList.remove("open");
-        menuBtn.setAttribute("aria-expanded", "false");
-        menuBtn.focus();
+
+    mobileNav.addEventListener("click", (e) => {
+      if (e.target.closest("a.nav-btn")) {
+        setMenuOpen(false, false);
       }
     });
+
+    document.addEventListener("click", (e) => {
+      if (mobileNav.classList.contains("open") && header && !header.contains(e.target)) {
+        setMenuOpen(false, false);
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && mobileNav.classList.contains("open")) {
+        setMenuOpen(false, true);
+      }
+    });
+
+    if (typeof window.matchMedia === "function") {
+      const desktopMq = window.matchMedia("(min-width: 761px)");
+      const onMediaChange = (e) => {
+        if (e.matches && mobileNav.classList.contains("open")) {
+          setMenuOpen(false, false);
+        }
+      };
+      if (typeof desktopMq.addEventListener === "function") {
+        desktopMq.addEventListener("change", onMediaChange);
+      } else if (typeof desktopMq.addListener === "function") {
+        desktopMq.addListener(onMediaChange);
+      }
+    }
   }
 
   /* Hydrate live counters on any page via data-stat="..." */
