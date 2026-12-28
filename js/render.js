@@ -19,9 +19,7 @@
   function safeUrl(value) {
     if (typeof value !== "string") return null;
     const trimmed = value.trim();
-    if (/^https?:\/\//i.test(trimmed)) return trimmed;
-    if (/^assets\/posts\/[A-Za-z0-9._-]+$/i.test(trimmed)) return trimmed;
-    return null;
+    return /^https?:\/\//i.test(trimmed) ? trimmed : null;
   }
 
   function initials(title) {
@@ -441,22 +439,6 @@
       render();
     });
 
-    const probeVideo = document.createElement("video");
-    const canPlayHls = Boolean(
-      probeVideo &&
-      typeof probeVideo.canPlayType === "function" &&
-      probeVideo.canPlayType("application/vnd.apple.mpegurl")
-    );
-
-    grid.addEventListener("error", (e) => {
-      const target = e.target;
-      if (!target || (!target.classList.contains("post-media-img") && !target.classList.contains("post-media-video"))) {
-        return;
-      }
-      const wrap = target.closest(".post-media-wrap");
-      if (wrap) wrap.remove();
-    }, true);
-
     if (pillsEl) {
       const pills = [{ key: "all", label: `All (${data.posts.length})` }]
         .concat(topTags.map((t) => ({ key: t, label: `#${t}` })));
@@ -478,86 +460,13 @@
       });
     }
 
-    function renderMedia(p, postUrl) {
-      const mtype = p.media_type || "image";
-      if (mtype === "video_fallback") {
-        const watchUrl = postUrl || safeUrl(p.shared_url) || "#";
-        return `
-          <div class="post-media-wrap">
-            <div class="post-media-video-fallback">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              <span style="font-size:12.5px; color:#d4d4d8;">LinkedIn video clip</span>
-              <a href="${esc(watchUrl)}" target="_blank" rel="noopener noreferrer">Watch on LinkedIn</a>
-            </div>
-          </div>`;
-      }
-      const mediaUrl = safeUrl(p.media_url);
-      if (!mediaUrl) return "";
-      const extraCount = p.media_count && p.media_count > 1
-        ? `<span class="post-media-badge mono">+${p.media_count - 1} more</span>`
-        : "";
-
-      if (mtype === "video") {
-        const isHls = /\.m3u8(\?|$)/i.test(mediaUrl) || mediaUrl.includes("/playlist/vid/");
-        if (!isHls || canPlayHls) {
-          return `
-            <div class="post-media-wrap">
-              <video class="post-media-video" controls playsinline preload="metadata" src="${esc(mediaUrl)}"></video>
-              <span class="post-media-badge mono">Video</span>
-            </div>`;
-        }
-        const watchUrl = postUrl || mediaUrl;
-        return `
-          <div class="post-media-wrap">
-            <div class="post-media-video-fallback">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              <span style="font-size:12.5px; color:#d4d4d8;">LinkedIn video clip</span>
-              <a href="${esc(watchUrl)}" target="_blank" rel="noopener noreferrer">Watch on LinkedIn</a>
-            </div>
-          </div>`;
-      }
-
-      if (mtype === "badge") {
-        return `
-          <div class="post-media-wrap is-badge">
-            <img class="post-media-img" src="${esc(mediaUrl)}" alt="${esc(p.attachment_title || p.title)} badge" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-          </div>`;
-      }
-
-      const typeBadge = mtype === "gif"
-        ? '<span class="post-media-badge mono">GIF</span>'
-        : extraCount;
-      return `
-        <div class="post-media-wrap">
-          <img class="post-media-img" src="${esc(mediaUrl)}" alt="${esc(p.title)} media" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-          ${typeBadge}
-        </div>`;
-    }
-
-    function renderAttachment(p) {
-      const sharedUrl = safeUrl(p.shared_url);
-      if (!sharedUrl) return "";
-      let host = "Link";
-      try {
-        host = new URL(sharedUrl).hostname.replace(/^www\./, "");
-      } catch (_err) {
-        host = "Link";
-      }
-      const label = p.attachment_title || host;
-      return `
-        <a class="post-attachment" href="${esc(sharedUrl)}" target="_blank" rel="noopener noreferrer">
-          <span class="post-attachment-title">${esc(label)}</span>
-          <span class="post-attachment-host mono">${esc(host)} ↗</span>
-        </a>`;
-    }
-
     function render() {
       const q = query.trim().toLowerCase();
       const list = data.posts.filter((p) => {
         const tagOk = activeTag === "all" || (p.tags || []).includes(activeTag);
         if (!tagOk) return false;
         if (!q) return true;
-        return (p.title + " " + p.excerpt + " " + (p.attachment_title || "") + " " + (p.tags || []).join(" ")).toLowerCase().includes(q);
+        return (p.title + " " + p.excerpt + " " + (p.tags || []).join(" ")).toLowerCase().includes(q);
       });
 
       const shown = list.slice(0, visibleCount);
@@ -578,35 +487,31 @@
       }
 
       grid.innerHTML = shown.map((p) => {
-        const tags = (p.tags || []).slice(0, 3).map((t) => `<span class="tag">#${esc(t)}</span>`).join("");
+        const tags = (p.tags || []).slice(0, 4).map((t) => `<span class="tag">#${esc(t)}</span>`).join("");
+        const sharedUrl = safeUrl(p.shared_url);
         const postUrl = safeUrl(p.url);
-        const mediaHtml = renderMedia(p, postUrl);
-        const attachmentHtml = renderAttachment(p);
+        const ext = sharedUrl
+          ? `<a class="game-src-link" href="${esc(sharedUrl)}" target="_blank" rel="noopener noreferrer">Attached Link</a>`
+          : "";
         const liLink = postUrl
           ? `<a class="li-btn" href="${esc(postUrl)}" target="_blank" rel="noopener noreferrer"><svg class="platform-icon" aria-hidden="true"><use href="#ico-linkedin"/></svg><span>View on LinkedIn</span></a>`
           : "";
-        const footerLeft = p.featured
-          ? '<span class="project-badge" style="border-color:#0a66c2; color:#0a66c2;">Pinned</span>'
-          : (p.media_type === "video" ? '<span class="mono">Video</span>' : (p.media_type === "gif" ? '<span class="mono">GIF</span>' : (p.has_media ? '<span class="mono">Media</span>' : "")));
         return `
-          <article class="post-card">
-            ${mediaHtml}
-            <div class="post-body">
-              <div>
-                <div class="project-card-top">
-                  <h3 class="post-title">${esc(p.title)}</h3>
-                  <span class="mono" style="font-size:12px; color:var(--muted); white-space:nowrap;">${esc(p.date)}</span>
-                </div>
-                <p class="post-excerpt">${esc(p.excerpt)}</p>
-                ${attachmentHtml}
-                ${tags ? `<div class="repo-topics">${tags}</div>` : ""}
+          <article class="project-card" style="border-top: 3px solid #0a66c2;">
+            <div>
+              <div class="project-card-top">
+                <h3 class="project-name" style="margin:0; color:var(--text);">${esc(p.title)}</h3>
+                <span class="mono" style="font-size:12px; color:var(--muted); white-space:nowrap;">${esc(p.date)}</span>
               </div>
-              <div class="project-footer">
-                <span>${footerLeft}</span>
-                <span class="repo-meta-right">
-                  ${liLink}
-                </span>
-              </div>
+              <p class="project-desc">${esc(p.excerpt)}</p>
+              ${tags ? `<div class="repo-topics">${tags}</div>` : ""}
+            </div>
+            <div class="project-footer">
+              <span>${p.featured ? '<span class="project-badge" style="border-color:#0a66c2; color:#0a66c2;">Pinned</span>' : (p.has_media ? '<span class="mono">Media post</span>' : "")}</span>
+              <span class="repo-meta-right">
+                ${ext}
+                ${liLink}
+              </span>
             </div>
           </article>`;
       }).join("");

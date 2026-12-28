@@ -24,7 +24,6 @@ jobs:
             --verbose --no-progress
             --root-dir ${{ github.workspace }}
             --exclude "linkedin.com"
-            --exclude "licdn.com"
             --exclude "leetcode.com"
             --exclude "hackerrank.com"
             --exclude "skills.google/course_templates/"
